@@ -1,37 +1,7 @@
 {
-  "generated": "2026-11-28T18:33:47+00:00",
+  "generated": "2026-11-28T20:28:19+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "3953672fb7524fed",
-      "event_id": "football:F1:20261128:le-havre:strasbourg",
-      "league": "F1",
-      "kickoff_utc": "2026-11-28T19:45:00+00:00",
-      "home": "Le Havre",
-      "away": "Strasbourg",
-      "market": "1X2",
-      "selection": "D",
-      "line": null,
-      "odds": 3.9,
-      "bookmaker": "1xBet",
-      "final_prob": 0.2641423072992163,
-      "ev": 0.030154998466943583
-    },
-    {
-      "rec_id": "4663cd0cfe51b36c",
-      "event_id": "football:N1:20261128:cambuur:sparta-rotterdam",
-      "league": "N1",
-      "kickoff_utc": "2026-11-28T20:00:00+00:00",
-      "home": "Cambuur",
-      "away": "Sparta Rotterdam",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 2.3,
-      "bookmaker": "Unibet",
-      "final_prob": 0.4480853296410038,
-      "ev": 0.030596258174308666
-    },
     {
       "rec_id": "559197a56bf609a6",
       "event_id": "football:N1:20261129:den-haag:utrecht",
@@ -275,69 +245,6 @@
   ],
   "upcoming_events": [
     {
-      "event_id": "football:I1:20261128:inter:genoa",
-      "league": "I1",
-      "kickoff_utc": "2026-11-28T19:45:00+00:00",
-      "home": "Inter",
-      "away": "Genoa"
-    },
-    {
-      "event_id": "football:F1:20261128:le-havre:strasbourg",
-      "league": "F1",
-      "kickoff_utc": "2026-11-28T19:45:00+00:00",
-      "home": "Le Havre",
-      "away": "Strasbourg"
-    },
-    {
-      "event_id": "football:F1:20261128:le-mans:lille",
-      "league": "F1",
-      "kickoff_utc": "2026-11-28T19:45:00+00:00",
-      "home": "Le Mans",
-      "away": "Lille"
-    },
-    {
-      "event_id": "football:F1:20261128:nice:troyes",
-      "league": "F1",
-      "kickoff_utc": "2026-11-28T19:45:00+00:00",
-      "home": "Nice",
-      "away": "Troyes"
-    },
-    {
-      "event_id": "football:F1:20261128:paris-sg:lorient",
-      "league": "F1",
-      "kickoff_utc": "2026-11-28T19:45:00+00:00",
-      "home": "Paris SG",
-      "away": "Lorient"
-    },
-    {
-      "event_id": "football:B1:20261128:lommel-sk:waregem",
-      "league": "B1",
-      "kickoff_utc": "2026-11-28T19:45:00+00:00",
-      "home": "Lommel SK",
-      "away": "Waregem"
-    },
-    {
-      "event_id": "football:B1:20261128:charleroi:beveren",
-      "league": "B1",
-      "kickoff_utc": "2026-11-28T19:45:00+00:00",
-      "home": "Charleroi",
-      "away": "Beveren"
-    },
-    {
-      "event_id": "football:SP1:20261128:real-madrid:alaves",
-      "league": "SP1",
-      "kickoff_utc": "2026-11-28T20:00:00+00:00",
-      "home": "Real Madrid",
-      "away": "Alaves"
-    },
-    {
-      "event_id": "football:N1:20261128:cambuur:sparta-rotterdam",
-      "league": "N1",
-      "kickoff_utc": "2026-11-28T20:00:00+00:00",
-      "home": "Cambuur",
-      "away": "Sparta Rotterdam"
-    },
-    {
       "event_id": "football:P1:20261128:guimaraes:estrela",
       "league": "P1",
       "kickoff_utc": "2026-11-28T20:30:00+00:00",
@@ -378,13 +285,6 @@
       "kickoff_utc": "2026-11-29T01:30:00+00:00",
       "home": "Houston Rockets",
       "away": "Philadelphia 76ers"
-    },
-    {
-      "event_id": "tennis:WTA:20261129:186843",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-11-29T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
     },
     {
       "event_id": "football:N1:20261129:den-haag:utrecht",
@@ -518,6 +418,13 @@
       "kickoff_utc": "2026-11-29T15:45:00+00:00",
       "home": "Zwolle",
       "away": "AZ Alkmaar"
+    },
+    {
+      "event_id": "tennis:WTA:20261129:186843",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-11-29T16:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
     },
     {
       "event_id": "football:F1:20261129:toulouse:rennes",
@@ -994,6 +901,34 @@
       "kickoff_utc": "2026-11-30T17:30:00+00:00",
       "home": "Lecce",
       "away": "Atalanta"
+    },
+    {
+      "event_id": "football:I1:20261130:cagliari:milan",
+      "league": "I1",
+      "kickoff_utc": "2026-11-30T19:45:00+00:00",
+      "home": "Cagliari",
+      "away": "Milan"
+    },
+    {
+      "event_id": "football:SP1:20261130:espanol:getafe",
+      "league": "SP1",
+      "kickoff_utc": "2026-11-30T20:00:00+00:00",
+      "home": "Espanol",
+      "away": "Getafe"
+    },
+    {
+      "event_id": "football:P1:20261130:casa-pia:sp-braga",
+      "league": "P1",
+      "kickoff_utc": "2026-11-30T20:15:00+00:00",
+      "home": "Casa Pia",
+      "away": "Sp Braga"
+    },
+    {
+      "event_id": "football:P1:20261130:benfica:famalicao",
+      "league": "P1",
+      "kickoff_utc": "2026-11-30T20:15:00+00:00",
+      "home": "Benfica",
+      "away": "Famalicao"
     }
   ]
 }
