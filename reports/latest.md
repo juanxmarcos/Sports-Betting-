@@ -1,7 +1,7 @@
-# Sports Betting Doyen — Daily Report, 2026-11-28
+# Sports Betting Doyen — Daily Report, 2026-11-29
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sat 28 Nov 22:20 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sun 29 Nov 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -32,16 +32,6 @@ No pick is better than a weak pick.
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Man City v Leeds (E0) | 1X2 A | 5.60 LeoVegas | 19.5% | +9.4% | +9.4% | ok |
-| Telstar v Groningen (N1) | 1X2 H | 3.00 Unibet | 36.0% | +8.0% | +8.0% | ok |
-| Cardiff v Lincoln (E1) | 1X2 A | 4.30 LeoVegas | 25.1% | +7.8% | +7.8% | ok |
-| For Sittard v Zwolle (N1) | 1X2 A | 3.80 Unibet | 28.3% | +7.4% | +7.4% | ok |
-| Bristol City v Swansea (E1) | 1X2 A | 3.05 LeoVegas | 35.1% | +7.1% | +7.1% | ok |
-| Bayern Munich v Paderborn (D1) | 1X2 H | 1.17 DraftKings | 91.4% | +6.7% | +6.7% | insufficient team history |
-| Zwolle v AZ Alkmaar (N1) | 1X2 H | 6.40 Unibet | 16.6% | +6.3% | +6.3% | odds outside range |
-| Sparta Rotterdam v Nijmegen (N1) | 1X2 H | 2.90 Unibet | 36.6% | +6.0% | +6.0% | ok |
-| Portsmouth v West Brom (E1) | 1X2 A | 2.45 LeoVegas | 43.3% | +6.0% | +6.0% | ok |
-| AZ Alkmaar v PSV Eindhoven (N1) | OU under 3.5 | 2.17 1xBet | 48.6% | +5.5% | +5.5% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)

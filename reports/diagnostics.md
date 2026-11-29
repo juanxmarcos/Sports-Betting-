@@ -1,10 +1,10 @@
-# Sports Betting Doyen — diagnostics (2026-11-29 03:22 UTC)
+# Sports Betting Doyen — diagnostics (2026-11-29 14:03 UTC)
 
 ## Opportunity funnel (next 7 days)
 
-**SOCCER**: events discovered 111 → complete history 103 → valid forecast 111 → fresh odds available 94 → stale odds only 0 → three plus bookmakers 67 → fully evaluated 62 → markets evaluated 528 → markets positive ev 72 → events positive ev 48 → events passing all rules 17 → final recommendations 14
-  - market rejections: too few bookmakers (227), EV below threshold (222), insufficient team history (36), odds outside range (24), extreme disagreement (review) (2)
-  - primary blocker per event: prices are in line with the sharp market (38), too few bookmakers price these markets (27), no bookmaker prices yet (17), qualified (17), not enough history on one side (6), value only at long odds outside the allowed range (4), extreme disagreement (review) (2)
+**SOCCER**: events discovered 101 → complete history 93 → valid forecast 101 → fresh odds available 84 → stale odds only 0 → three plus bookmakers 59 → fully evaluated 54 → markets evaluated 474 → markets positive ev 65 → events positive ev 42 → events passing all rules 15 → final recommendations 9
+  - market rejections: too few bookmakers (207), EV below threshold (190), insufficient team history (36), odds outside range (24), extreme disagreement (review) (2)
+  - primary blocker per event: prices are in line with the sharp market (32), too few bookmakers price these markets (25), no bookmaker prices yet (17), qualified (15), not enough history on one side (6), value only at long odds outside the allowed range (4), extreme disagreement (review) (2)
 
 **NFL**: events discovered 12 → complete history 12 → valid forecast 12 → fresh odds available 12 → stale odds only 0 → three plus bookmakers 12 → fully evaluated 12 → markets evaluated 132 → markets positive ev 7 → events positive ev 5 → events passing all rules 1 → final recommendations 2
   - market rejections: EV below threshold (72), too few bookmakers (56), odds outside range (3)
@@ -19,9 +19,9 @@
 
 ## Odds freshness (events in next 48h)
 
-- soccer: {'events_with_odds': 94, 'median_odds_age_h': 0.0, 'median_bookmakers': 19.0, 'share_3plus_books': 0.84}
-- nfl: {'events_with_odds': 12, 'median_odds_age_h': 0.0, 'median_bookmakers': 22.0, 'share_3plus_books': 1.0}
-- nba: {'events_with_odds': 14, 'median_odds_age_h': 0.0, 'median_bookmakers': 1.0, 'share_3plus_books': 0.14}
+- soccer: {'events_with_odds': 88, 'median_odds_age_h': 10.7, 'median_bookmakers': 17.0, 'share_3plus_books': 0.78}
+- nfl: {'events_with_odds': 12, 'median_odds_age_h': 10.7, 'median_bookmakers': 22.0, 'share_3plus_books': 1.0}
+- nba: {'events_with_odds': 14, 'median_odds_age_h': 10.7, 'median_bookmakers': 1.0, 'share_3plus_books': 0.14}
 - tennis: {'events_with_odds': 0, 'median_odds_age_h': None, 'median_bookmakers': None, 'share_3plus_books': None}
 
 ## The Odds API
