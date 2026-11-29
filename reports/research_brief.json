@@ -1,5 +1,5 @@
 {
-  "generated": "2026-11-28T20:28:19+00:00",
+  "generated": "2026-11-29T03:22:05+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -244,48 +244,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:P1:20261128:guimaraes:estrela",
-      "league": "P1",
-      "kickoff_utc": "2026-11-28T20:30:00+00:00",
-      "home": "Guimaraes",
-      "away": "Estrela"
-    },
-    {
-      "event_id": "nba:NBA:20261128:401910046",
-      "league": "NBA",
-      "kickoff_utc": "2026-11-28T22:00:00+00:00",
-      "home": "Washington Wizards",
-      "away": "Orlando Magic"
-    },
-    {
-      "event_id": "nba:NBA:20261128:401910047",
-      "league": "NBA",
-      "kickoff_utc": "2026-11-28T23:00:00+00:00",
-      "home": "Charlotte Hornets",
-      "away": "Brooklyn Nets"
-    },
-    {
-      "event_id": "nba:NBA:20261129:401910048",
-      "league": "NBA",
-      "kickoff_utc": "2026-11-29T01:00:00+00:00",
-      "home": "Chicago Bulls",
-      "away": "Indiana Pacers"
-    },
-    {
-      "event_id": "nba:NBA:20261129:401910049",
-      "league": "NBA",
-      "kickoff_utc": "2026-11-29T01:00:00+00:00",
-      "home": "Milwaukee Bucks",
-      "away": "Oklahoma City Thunder"
-    },
-    {
-      "event_id": "nba:NBA:20261129:401910050",
-      "league": "NBA",
-      "kickoff_utc": "2026-11-29T01:30:00+00:00",
-      "home": "Houston Rockets",
-      "away": "Philadelphia 76ers"
-    },
     {
       "event_id": "football:N1:20261129:den-haag:utrecht",
       "league": "N1",
@@ -929,6 +887,62 @@
       "kickoff_utc": "2026-11-30T20:15:00+00:00",
       "home": "Benfica",
       "away": "Famalicao"
+    },
+    {
+      "event_id": "nba:NBA:20261201:401910061",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T00:00:00+00:00",
+      "home": "Charlotte Hornets",
+      "away": "Washington Wizards"
+    },
+    {
+      "event_id": "nba:NBA:20261201:401910062",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T00:00:00+00:00",
+      "home": "Detroit Pistons",
+      "away": "Denver Nuggets"
+    },
+    {
+      "event_id": "nba:NBA:20261201:401910063",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T00:30:00+00:00",
+      "home": "Brooklyn Nets",
+      "away": "Oklahoma City Thunder"
+    },
+    {
+      "event_id": "nba:NBA:20261201:401910064",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T00:30:00+00:00",
+      "home": "Houston Rockets",
+      "away": "Los Angeles Lakers"
+    },
+    {
+      "event_id": "nba:NBA:20261201:401910065",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T01:00:00+00:00",
+      "home": "Dallas Mavericks",
+      "away": "Boston Celtics"
+    },
+    {
+      "event_id": "nba:NBA:20261201:401910066",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T01:00:00+00:00",
+      "home": "Milwaukee Bucks",
+      "away": "San Antonio Spurs"
+    },
+    {
+      "event_id": "nfl:NFL:20261201:401873094",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-01T01:15:00+00:00",
+      "home": "Tampa Bay Buccaneers",
+      "away": "Carolina Panthers"
+    },
+    {
+      "event_id": "nba:NBA:20261201:401910067",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T03:00:00+00:00",
+      "home": "Sacramento Kings",
+      "away": "New Orleans Pelicans"
     }
   ]
 }
