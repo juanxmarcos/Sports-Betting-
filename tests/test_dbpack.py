@@ -54,3 +54,14 @@ def test_git_tracks_the_packed_database_not_the_raw_file():
     assert ignored and (ROOT / "data" / "sbi.sqlite.gz").exists()
     wf = (ROOT / ".github" / "workflows" / "daily.yml").read_text()
     assert "python -m sbi pack-db" in wf and "git add data/sbi.sqlite.gz" in wf and "git add data/sbi.sqlite " not in wf
+
+
+def test_workflow_warns_on_size_and_guards_odds_during_an_outage():
+    wf = (ROOT / ".github" / "workflows" / "daily.yml").read_text()
+    assert "Warn when the database file gets large" in wf and 'WARN_MB: "80"' in wf
+    assert "label database-size" in wf
+    guard = wf[wf.index("- name: Outage guard"):wf.index("- name: Daily pipeline")]
+    # backups only: the primaries (47 10 / 47 22) and manual runs always fetch
+    assert "github.event.schedule != '47 10 * * *'" in guard and "github.event.schedule != '47 22 * * *'" in guard
+    assert "--label data-run-failed --state open" in guard and "pause_odds=true" in guard
+    assert "steps.outage.outputs.pause_odds != 'true' && secrets.ODDS_API_KEY || ''" in wf
