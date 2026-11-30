@@ -713,6 +713,30 @@ def select(cands: list[dict], limit: int | None = None, blocked_events: set | No
     return out
 
 
+# Owner request 2026-11-30: one 0-10 rating per parlay, the "Doyen Score". It sums up what the
+# algorithm thinks of the parlay: 60% how likely it is to win (estimated hit chance, 20% -> 0 and
+# 65% -> full marks) and 40% its value at the typical price (Doyen's probability x typical odds - 1,
+# -10% -> 0 and +10% -> full marks). Computed from the numbers published with the card; never edited.
+SCORE_NAME = "Doyen Score"
+SCORE_TIERS = ((8.0, "Excellent"), (6.5, "Strong"), (5.0, "Solid"), (3.5, "Fair"), (0.0, "Long shot"))
+
+
+def doyen_score(hit, ev) -> float | None:
+    try:
+        hit, ev = float(hit), float(ev)
+    except (TypeError, ValueError):
+        return None
+    h = min(1.0, max(0.0, (hit - 0.20) / 0.45))
+    v = min(1.0, max(0.0, (ev + 0.10) / 0.20))
+    return round(10 * (0.6 * h + 0.4 * v), 1)
+
+
+def score_label(score) -> str | None:
+    if score is None:
+        return None
+    return next(lab for cut, lab in SCORE_TIERS if score >= cut)
+
+
 def card(c: dict, day: str, preview: bool = False) -> dict:
     """A card at the typical price (issue #112): no bookmaker is named. Each leg carries its typical
     price, the number of bookmakers it was taken from (`price_books`) and the probability used."""
@@ -727,6 +751,8 @@ def card(c: dict, day: str, preview: bool = False) -> dict:
             "stake": DEFAULT_STAKE, "gross_payout": str(parlays.gross_payout(DEFAULT_STAKE, odds)),
             "est_hit_chance": round(c["joint_prob"], 4), "est_hit_chance_label": "Model estimate, unvalidated",
             "estimated_ev": round(c["estimated_ev"], 4), "size": size_bucket(len(legs)),
+            "doyen_score": doyen_score(c["joint_prob"], c["estimated_ev"]),
+            "doyen_label": score_label(doyen_score(c["joint_prob"], c["estimated_ev"])),
             "min_odds": min_odds(len(legs)),
             "legs": [{"event_id": x["event_id"], "sport": x["sport"], "league": x["league"], "title": x["title"],
                       "market": x["market"], "market_label": MARKET_LABELS.get(x["market"], x["market"]),
@@ -1182,6 +1208,9 @@ def ledger_rows(con, path=None, day: str | None = None) -> list[dict]:
                         "estimated_odds": float(odds), "stake": str(stake),
                         "gross_payout": str(parlays.gross_payout(stake, settled if st == "won" and settled else odds)),
                         "est_hit_chance": float(r["est_hit_chance"]) if r.get("est_hit_chance") else None,
+                        "estimated_ev": float(r["estimated_ev"]) if r.get("estimated_ev") else None,
+                        "doyen_score": doyen_score(r.get("est_hit_chance") or None, r.get("estimated_ev") or None),
+                        "doyen_label": score_label(doyen_score(r.get("est_hit_chance") or None, r.get("estimated_ev") or None)),
                         "result": st, "paper_pl": str(parlays._money(pl)), "_order": i,
                         **({"settled_odds": settled} if st == "won" and settled is not None
                            and abs(settled - float(odds)) > 1e-9 else {}),

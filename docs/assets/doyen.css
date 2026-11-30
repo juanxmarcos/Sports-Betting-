@@ -328,3 +328,15 @@ table[data-by-legs] th, table[data-by-legs] td { padding: 4px 14px 4px 0; text-a
 .ph-legs li::after{content:"";display:table;clear:both}.ph-legs .lg-p{float:right;margin-left:10px;margin-top:0;font-size:inherit}
 .ph-f{display:flex;flex-wrap:wrap;gap:4px 16px;color:var(--muted)}
 .ph-note{margin:6px 2px 0;line-height:1.4}
+
+/* Doyen Score ring (owner request 2026-11-30) */
+.dscore{display:flex;align-items:center;gap:12px;margin:10px 0 4px}
+.dscore svg{flex:0 0 auto}
+.dscore .trk{fill:none;stroke:var(--line-2);stroke-width:4}
+.dscore .arc{fill:none;stroke-width:4;stroke-linecap:round;stroke:var(--gold)}
+.dscore text{font:700 14px var(--sans);fill:var(--ivory)}
+.dscore .k{font-size:11px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.dscore .lab{font-weight:600;font-size:14px;color:var(--gold-2)}
+.dscore.hi .arc{stroke:var(--pos)} .dscore.hi .lab{color:var(--pos)}
+.dscore.lo .arc{stroke:var(--warn)} .dscore.lo .lab{color:var(--warn)}
+.dscore.low .arc{stroke:var(--neg)} .dscore.low .lab{color:var(--neg)}

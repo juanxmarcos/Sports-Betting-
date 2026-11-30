@@ -443,6 +443,19 @@
       : (won / n < said - 0.08 ? "Winning less often than it says." : (won / n > said + 0.08 ? "Winning more often than it says." : "On track with what it says."));
     return `<p class="small trust" data-trust-check><b>Trust check</b> since 24 Nov: said ${esc(pct(said))} would win, actually won ${esc(pct(won / n))} (${won} of ${n} parlays). ${esc(verdict)}</p>`;
   }
+  // Owner request 2026-11-30: the Doyen Score, one 0-10 rating per parlay computed by the site build
+  // (sbi/parlay_estimated.doyen_score): 60% how likely it is to win, 40% value at the typical price.
+  const SCORE_TIP = "Doyen Score (0–10): 60% how likely the parlay is to win, 40% its value at the typical odds. Model estimate, unvalidated.";
+  function scoreTier(v) { return v >= 6.5 ? "hi" : (v >= 5 ? "mid" : (v >= 3.5 ? "lo" : "low")); }
+  const scoreOf = (r) => { const v = r && r.doyen_score != null ? Number(r.doyen_score) : NaN; return isFinite(v) && v >= 0 && v <= 10 ? v : null; };
+  function scoreRing(r) {
+    const v = scoreOf(r);
+    if (v == null) return "";
+    const C = 2 * Math.PI * 21, dash = (v / 10) * C;
+    return `<div class="dscore ${scoreTier(v)}" data-doyen-score="${esc(v.toFixed(1))}" title="${esc(SCORE_TIP)}">
+        <svg viewBox="0 0 50 50" width="56" height="56" aria-hidden="true"><circle cx="25" cy="25" r="21" class="trk"/><circle cx="25" cy="25" r="21" class="arc" stroke-dasharray="${dash.toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 25 25)"/><text x="25" y="29.5" text-anchor="middle">${esc(v.toFixed(1))}</text></svg>
+        <div><div class="k">Doyen Score</div><div class="lab">${esc(str(r.doyen_label) ? r.doyen_label : "")}</div></div></div>`;
+  }
   function estCard(r, i) {
     const odds = r.estimated_odds;
     // Issue #68: an open injury/lineup note is shown on the leg (muted), never used to hide it.
@@ -456,6 +469,7 @@
     return `<article class="card parlay est" data-parlay="${esc(r.parlay_id)}" data-odds="${esc(odds)}" data-kind="estimate">
       <div class="pc-h"><span class="pc-n">Parlay ${i + 1} · ${r.legs.length} legs</span><span class="pill estimate">Estimate</span>${r.mock ? '<span class="pill mock">Mock data · testing only</span>' : ""}</div>
       ${r.preview === true ? `<div class="pc-note preview-note" data-preview><span class="pill preview">${esc(EC.previewBadge)}</span></div>` : ""}
+      ${scoreRing(r)}
       <ol class="legs">${legs}</ol>
       <div class="pc-foot">
         <div><div class="k">${esc(EC.typical)}</div><div class="v" data-typical-odds>${esc(american(odds))} (${dec(odds)})</div></div>
@@ -513,6 +527,7 @@
     return `<article class="card parlay est recorded" data-parlay="${esc(r.parlay_id)}" data-kind="recorded" data-state="${esc(cls)}" data-odds="${esc(r.estimated_odds)}"${FINAL[r.result] ? ` data-result="${esc(r.result)}"` : ""}>
       <div class="pc-h"><span class="pc-n">Parlay ${i + 1} · ${r.legs.length} legs</span><span class="pill estimate">Estimate</span>${r.mock ? '<span class="pill mock">Mock data · testing only</span>' : ""}</div>
       <div class="pc-state ${esc(cls)}" data-state-line>${esc(state)}</div>
+      ${scoreRing(r)}
       <ol class="legs">${legs}</ol>
       <div class="pc-foot">
         ${r.price_basis === EC.basis
@@ -737,6 +752,7 @@
         <li>Picked per size: the best 3-leg and 2-leg parlay, then more while room remains (five at most). A size with nothing qualifying is skipped, never padded.</li>
         <li>Within a size, ranked by estimated hit chance (the leg probabilities multiplied as if the legs were independent; unvalidated).</li>
         <li>Each open card shows a <b>fair price</b>: the combined odds with the sportsbooks' margin removed (each leg's de-vigged market consensus, multiplied). If your sportsbook pays more than the fair price, the parlay is paying more than it should.</li>
+        <li><b>Doyen Score</b> (0–10) on every parlay: 60% how likely it is to win (estimated hit chance; 20% scores 0, 65% or more full marks) and 40% its value at the typical odds (Doyen's probability × typical odds − 1; −10% scores 0, +10% full marks). 8+ Excellent, 6.5+ Strong, 5+ Solid, 3.5+ Fair, below that Long shot. A model estimate, not a guarantee.</li>
         <li>The trust check compares how often Doyen said its parlays would win with how often they did, for parlays since 24 Nov 2026 (the current rules).</li>
         <li>A verified bookmaker quote always replaces an estimate on the same games.</li></ul>
       ${line ? `<p class="small"><b>${esc(line)}</b>${typeof r.open === "number" ? ` · ${esc(r.open)} open, ${esc(r.void || 0)} void` : ""}. Paper results at the $${PC.stake} display stake and the estimated price, settled from final scores; a void game voids the whole parlay here, a pushed leg counts at odds 1.00.</p>${byLegs}` : ""}`;
@@ -850,7 +866,7 @@
       const legs = r.legs.map((l) => `<li>${legPrice(l, "span")}${compName(l) ? `<span class="ph-c" data-comp>${esc(compName(l))} · </span>` : ""}${vs(l.title)}: ${esc(l.selection_text || l.selection)}${mk[l.result] || ""}</li>`).join("");
       const res = RES[r.result] || "Open";
       return `<div class="card ph" data-ph="${esc(r.parlay_id)}" data-result="${esc(r.result || "open")}">
-        <div class="ph-h"><span class="t">${esc(fmtDay(r.date))}</span><span>${r.price_basis === EC.basis ? esc(EC.typical) : esc(r.bookmaker)} · ${esc(r.n_legs || r.legs.length)} legs</span><span class="pill ${esc(r.result || "open")}">${esc(res)}</span></div>
+        <div class="ph-h"><span class="t">${esc(fmtDay(r.date))}</span><span>${r.price_basis === EC.basis ? esc(EC.typical) : esc(r.bookmaker)} · ${esc(r.n_legs || r.legs.length)} legs${scoreOf(r) != null ? ` · <span data-doyen-score="${esc(scoreOf(r).toFixed(1))}" title="${esc(SCORE_TIP)}">Doyen Score <b>${esc(scoreOf(r).toFixed(1))}</b></span>` : ""}</span><span class="pill ${esc(r.result || "open")}">${esc(res)}</span></div>
         <ul class="ph-legs small">${legs}</ul>
         <div class="ph-f small"><span>${r.price_basis === EC.basis ? esc(EC.typical) : "Estimated odds"} <b>${dec(r.estimated_odds)}</b>${typeof r.settled_odds === "number" && r.settled_odds > 1 ? ` (settled at ${dec(r.settled_odds)} after a push)` : ""}</span><span>$${esc(Number(r.stake) || PC.stake)} bet pays <b>${usd(Number(r.gross_payout))}</b></span><span>Paper P/L <b>${r.result === "open" ? "–" : signed(r.paper_pl)}</b></span></div></div>`;
     }).join("");
