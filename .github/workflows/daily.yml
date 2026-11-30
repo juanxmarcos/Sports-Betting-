@@ -56,11 +56,24 @@ jobs:
           restore-keys: http-cache-
       - if: steps.gate.outputs.skip != 'true'
         run: python -m pytest -q
+      # Outage guard (owner request 2026-11-30): while a 'data-run-failed' alert is open, BACKUP runs
+      # fetch no new odds, because results that cannot be saved would only drain the free monthly
+      # allowance (29-30 Nov 2026: failed runs and their backups used ~3x the normal credits).
+      # The two primary runs and manual runs still fetch, so a fixed site recovers on its own.
+      - name: Outage guard
+        id: outage
+        if: steps.gate.outputs.skip != 'true' && github.event_name == 'schedule' && github.event.schedule != '47 10 * * *' && github.event.schedule != '47 22 * * *'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          n=$(gh issue list --repo "$GITHUB_REPOSITORY" --label data-run-failed --state open --json number --jq 'length' || echo 0)
+          if [ "${n:-0}" -gt 0 ]; then echo "pause_odds=true" >> "$GITHUB_OUTPUT"; echo "Open failure alert: this backup run fetches no new odds."; fi
       - name: Daily pipeline
         if: steps.gate.outputs.skip != 'true'
         env:
           SBI_TIMEZONE: ${{ vars.SBI_TIMEZONE || 'America/New_York' }}
-          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}   # optional; connector skips itself if empty
+          # optional; the connector skips itself when empty (also during an outage, see the guard above)
+          ODDS_API_KEY: ${{ steps.outage.outputs.pause_odds != 'true' && secrets.ODDS_API_KEY || '' }}
         run: python -m sbi daily
       - name: Commit results
         if: steps.gate.outputs.skip != 'true'
@@ -73,6 +86,24 @@ jobs:
           git add data/sbi.sqlite.gz data/*.json data/analysis data/backtest reports docs/dev docs/data ledger || true
           git diff --cached --quiet || git commit -m "Doyen research run $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
+      # Size warning (owner request 2026-11-30): GitHub refuses files over 100 MB. Weeks before the
+      # packed database gets there, open (or comment on) a 'database-size' issue so the owner gets an
+      # email. Never fails the run.
+      - name: Warn when the database file gets large
+        if: success() && steps.gate.outputs.skip != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          WARN_MB: "80"
+        run: |
+          mb=$(( $(stat -c %s data/sbi.sqlite.gz) / 1000000 ))
+          echo "Packed database: ${mb} MB (warning at ${WARN_MB} MB, GitHub limit 100 MB)"
+          if [ "$mb" -ge "$WARN_MB" ]; then
+            gh label create database-size --color FBCA04 --description "Automatic alert: database file near GitHub's limit" --force --repo "$GITHUB_REPOSITORY" || true
+            n=$(gh issue list --repo "$GITHUB_REPOSITORY" --label database-size --state open --json number --jq '.[0].number // empty')
+            msg="The packed database is ${mb} MB. GitHub refuses files over 100 MB, which would stop the site updating. Time to slim it down."
+            if [ -n "$n" ]; then gh issue comment "$n" --repo "$GITHUB_REPOSITORY" --body "$msg" || true
+            else gh issue create --repo "$GITHUB_REPOSITORY" --label database-size --title "Database file is getting large" --body "$msg" || true; fi
+          fi
       # Failure alert (owner request 2026-11-23): GitHub emails the owner when this issue is opened or
       # commented on. Built-in GITHUB_TOKEN only; no secret, no cost. Never labelled ready-for-claude.
       - name: Alert the owner when the data run fails
