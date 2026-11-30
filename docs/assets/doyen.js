@@ -446,7 +446,9 @@
   // Owner request 2026-11-30: the Doyen Score, one 0-10 rating per parlay computed by the site build
   // (sbi/parlay_estimated.doyen_score): 60% how likely it is to win, 40% value at the typical price.
   const SCORE_TIP = "Doyen Score (0–10): 60% how likely the parlay is to win, 40% its value at the typical odds. Model estimate, unvalidated.";
-  function scoreTier(v) { return v >= 6.5 ? "hi" : (v >= 5 ? "mid" : (v >= 3.5 ? "lo" : "low")); }
+  function scoreTier(v) { return v >= 8 ? "hi" : (v >= 7 ? "mid" : (v >= 5.5 ? "lo" : "low")); }
+  // Same tiers as sbi/parlay_estimated.SCORE_TIERS; derived from the score so older data shows the current labels.
+  function scoreLabel(v) { return v >= 9 ? "Elite" : (v >= 8 ? "Strong" : (v >= 7 ? "Good" : (v >= 5.5 ? "Fair" : "Risky"))); }
   const scoreOf = (r) => { const v = r && r.doyen_score != null ? Number(r.doyen_score) : NaN; return isFinite(v) && v >= 0 && v <= 10 ? v : null; };
   function scoreRing(r) {
     const v = scoreOf(r);
@@ -454,7 +456,7 @@
     const C = 2 * Math.PI * 21, dash = (v / 10) * C;
     return `<div class="dscore ${scoreTier(v)}" data-doyen-score="${esc(v.toFixed(1))}" title="${esc(SCORE_TIP)}">
         <svg viewBox="0 0 50 50" width="56" height="56" aria-hidden="true"><circle cx="25" cy="25" r="21" class="trk"/><circle cx="25" cy="25" r="21" class="arc" stroke-dasharray="${dash.toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 25 25)"/><text x="25" y="29.5" text-anchor="middle">${esc(v.toFixed(1))}</text></svg>
-        <div><div class="k">Doyen Score</div><div class="lab">${esc(str(r.doyen_label) ? r.doyen_label : "")}</div></div></div>`;
+        <div><div class="k">Doyen Score</div><div class="lab">${esc(scoreLabel(v))}</div></div></div>`;
   }
   function estCard(r, i) {
     const odds = r.estimated_odds;
@@ -752,7 +754,7 @@
         <li>Picked per size: the best 3-leg and 2-leg parlay, then more while room remains (five at most). A size with nothing qualifying is skipped, never padded.</li>
         <li>Within a size, ranked by estimated hit chance (the leg probabilities multiplied as if the legs were independent; unvalidated).</li>
         <li>Each open card shows a <b>fair price</b>: the combined odds with the sportsbooks' margin removed (each leg's de-vigged market consensus, multiplied). If your sportsbook pays more than the fair price, the parlay is paying more than it should.</li>
-        <li><b>Doyen Score</b> (0–10) on every parlay: 60% how likely it is to win (estimated hit chance; 20% scores 0, 65% or more full marks) and 40% its value at the typical odds (Doyen's probability × typical odds − 1; −10% scores 0, +10% full marks). 8+ Excellent, 6.5+ Strong, 5+ Solid, 3.5+ Fair, below that Long shot. A model estimate, not a guarantee.</li>
+        <li><b>Doyen Score</b> (0–10) on every parlay: 60% how likely it is to win (estimated hit chance; 20% scores 0, 65% or more full marks) and 40% its value at the typical odds (Doyen's probability × typical odds − 1; −10% scores 0, +10% full marks). 9+ Elite, 8+ Strong, 7+ Good, 5.5+ Fair, below that Risky. A model estimate, not a guarantee.</li>
         <li>The trust check compares how often Doyen said its parlays would win with how often they did, for parlays since 24 Nov 2026 (the current rules).</li>
         <li>A verified bookmaker quote always replaces an estimate on the same games.</li></ul>
       ${line ? `<p class="small"><b>${esc(line)}</b>${typeof r.open === "number" ? ` · ${esc(r.open)} open, ${esc(r.void || 0)} void` : ""}. Paper results at the $${PC.stake} display stake and the estimated price, settled from final scores; a void game voids the whole parlay here, a pushed leg counts at odds 1.00.</p>${byLegs}` : ""}`;
