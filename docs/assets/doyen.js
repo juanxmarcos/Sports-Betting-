@@ -565,14 +565,14 @@
       `<button class="${sel === n ? "on" : ""}" data-f="hday" data-v="${n}" aria-pressed="${sel === n}" data-day="${esc(k)}">${label(n)} · ${esc(shortDay(k))}</button>`).join("")}</div>`;
     if (sel > 0) {
       const day = future[sel - 1], prev = shownPreview(E, day);
-      let p = `<div class="eyebrow">${esc(fmtDay(day))}</div><h1 style="margin-top:6px">Preview Parlays</h1>${seg}`;
+      let p = `<div class="eyebrow">${esc(fmtDay(day))}</div><h1 style="margin-top:6px">Preview <span class="hot">parlays</span></h1>${seg}`;
       p += `<section class="section first" id="parlays" data-preview-day="${esc(day)}">`;
       if (prev.length) p += `<p class="small muted">Estimates for ${esc(fmtDay(day))}, built from the latest stored prices. Previews are replaced at every daily update and are not recorded; this day's parlays become final on the day itself.</p><div class="grid parlays">${prev.map((r, i) => estCard(r, i)).join("")}</div>${oddsNote()}`;
       else p += `<p class="zero" data-preview-empty>${esc(EC.previewEmpty)}</p>`;
       return p + `</section>` + singlesSection(day, true);
     }
     const rec = recordedToday(E, est.map((r) => r.parlay_id));     // issue #57: started and settled cards stay
-    let h = `<div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Recommended Parlays of the Day</h1>${yesterdayLine(E)}${seg}`;
+    let h = `<div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's <span class="hot">top</span> parlays</h1>${yesterdayLine(E)}${seg}`;
     h += `<section class="section first" id="parlays">${trustLine()}`;
     // Issue #98: every parlay for today has started or settled and none is open: point to the next day.
     const openRec = rec.some((r) => !FINAL[r.result] && Math.min(...r.legs.map((l) => isoT(l.start_utc))) > Date.now());
@@ -724,7 +724,7 @@
     const risk = `<div class="risk">${WARN}<span>${esc(P.disclosure || "Parlays are higher-variance and win less often than single picks. Any parlay shown here would be paper-traded research, never a guarantee.")}</span></div>
       <p class="small muted">Every leg has to win. A small error in each leg's probability compounds across legs, and the bookmaker's margin is paid on every leg.</p>`;
     return `<div class="sheet"><button class="back" data-go="#/">← Back</button>
-      <div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Recommended Parlays of the Day</h1>
+      <div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's <span class="hot">top</span> parlays</h1>
       <div style="margin:10px 0 4px"><span class="pill monitor">No verified parlays today</span></div>
       ${estSection()}${sec("Today's check", check)}${sec("Why none is published", why)}${sec("What a parlay would need", needs)}
       ${sec("How the numbers work", math, false)}${sec("Risk", risk)}

@@ -1,24 +1,28 @@
 /* Sports Betting Doyen — premium, restrained, mobile-first */
 :root{
-  --bg:#0B1220; --bg-2:#0E172A; --surface:#121B2E; --surface-2:#17223A; --line:rgba(201,169,97,.16); --line-2:rgba(243,237,226,.08);
-  --gold:#C9A961; --gold-2:#E2C988; --gold-dim:#8E7740; --ivory:#F3EDE2; --text:#E9E3D7; --muted:#9BA4B4; --faint:#6B7486;
-  --pos:#7FC49A; --neg:#E08A7E; --warn:#DDB872; --info:#8FB3E0;
-  --radius:16px; --radius-s:10px; --shadow:0 1px 0 rgba(255,255,255,.03) inset, 0 18px 40px -24px rgba(0,0,0,.65);
-  --serif:"Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  /* Redesign 2026-11-30 (owner): near-black, heavy sans headlines, big rounded cards, green ratings,
+     amber/orange highlights. Token names kept so every component follows. */
+  --bg:#0A0A0B; --bg-2:#0F0F11; --surface:#151517; --surface-2:#1D1D21; --line:rgba(255,255,255,.11); --line-2:rgba(255,255,255,.065);
+  --gold:#22C55E; --gold-2:#FBBF24; --gold-dim:#15803D; --ivory:#FFFFFF; --text:#E7E7EA; --muted:#A1A1AA; --faint:#71717A;
+  --pos:#22C55E; --neg:#F87171; --warn:#F59E0B; --info:#93C5FD;
+  --hot:linear-gradient(90deg,#84CC16 0%,#FACC15 45%,#F97316 80%,#EF4444 100%);
+  --cta:linear-gradient(90deg,#FBBF24,#F59E0B);
+  --radius:22px; --radius-s:12px; --shadow:0 1px 0 rgba(255,255,255,.03) inset, 0 24px 48px -28px rgba(0,0,0,.8);
+  --serif:"Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   --sans:"Inter", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
   color-scheme: dark;
 }
 *{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--text);font:15px/1.55 var(--sans);font-feature-settings:"tnum" 1,"cv11" 1;
-  background-image:radial-gradient(1200px 500px at 50% -200px, rgba(201,169,97,.08), transparent 60%);min-height:100vh}
+  background-image:radial-gradient(900px 420px at 15% -180px, rgba(132,204,22,.07), transparent 60%),radial-gradient(900px 420px at 95% -160px, rgba(249,115,22,.06), transparent 60%);min-height:100vh}
 a{color:var(--gold-2);text-decoration:none} a:hover{text-decoration:underline}
 button{font:inherit;color:inherit}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
 :focus-visible{outline:2px solid var(--gold);outline-offset:2px;border-radius:6px}
 
 /* ---------- header ---------- */
-.top{position:sticky;top:0;z-index:20;background:rgba(11,18,32,.86);backdrop-filter:saturate(140%) blur(14px);border-bottom:1px solid var(--line-2)}
+.top{position:sticky;top:0;z-index:20;background:rgba(10,10,11,.86);backdrop-filter:saturate(140%) blur(14px);border-bottom:1px solid var(--line-2)}
 .top-in{max-width:1120px;margin:0 auto;display:flex;align-items:center;gap:16px;padding:12px 16px}
 .brand{display:flex;align-items:center;gap:12px;color:var(--ivory);text-decoration:none!important}
 .brand img{width:38px;height:38px}
@@ -340,3 +344,39 @@ table[data-by-legs] th, table[data-by-legs] td { padding: 4px 14px 4px 0; text-a
 .dscore.hi .arc{stroke:var(--pos)} .dscore.hi .lab{color:var(--pos)}
 .dscore.lo .arc{stroke:var(--warn)} .dscore.lo .lab{color:var(--warn)}
 .dscore.low .arc{stroke:var(--neg)} .dscore.low .lab{color:var(--neg)}
+
+/* ---------- Redesign 2026-11-30 (owner): bold, dark, rounded ---------- */
+h1,h2,h3,.event,.lg-t,.cc-title,details.sec summary{font-family:var(--sans);letter-spacing:-.02em}
+h1{font-weight:800;font-size:46px;line-height:1.02;letter-spacing:-.035em}
+h2{font-weight:800;font-size:28px;letter-spacing:-.025em}
+h3{font-weight:700;font-size:20px}
+@media (max-width:620px){h1{font-size:36px}h2{font-size:24px}}
+.hot{background:var(--hot);-webkit-background-clip:text;background-clip:text;color:transparent}
+.eyebrow{color:var(--muted);letter-spacing:.16em}
+.brand .wm b{font:800 22px/1 var(--sans);letter-spacing:.02em}
+.brand .wm small{color:var(--muted)}
+.nav a.on{background:var(--surface-2);box-shadow:inset 0 0 0 1px var(--line)}
+.card{background:var(--surface);border:1px solid var(--line-2);border-radius:var(--radius)}
+.card.parlay{padding:20px}
+.grid{gap:16px}
+.chip.on{color:#0A0A0B;background:#fff;border-color:#fff}
+.seg{background:var(--surface);border-color:var(--line)}
+.seg button.on{background:#fff;color:#0A0A0B;box-shadow:none}
+.btn{background:var(--cta);border:0;color:#1A1205;font-weight:700}
+.btn.ghost{background:transparent;border:1px solid var(--line);color:var(--ivory)}
+.pc-n{color:var(--muted);letter-spacing:.14em}
+.lg-t{font-weight:700;font-size:16.5px}
+.pc-foot{border-top-color:var(--line-2)}
+.pc-foot .v.pay{font:800 24px/1.1 var(--sans);color:var(--gold-2);letter-spacing:-.02em}
+.pill.estimate{color:var(--ivory);border-color:var(--line)}
+.odds .o,.cc .odds .o{font-family:var(--sans);font-weight:800;letter-spacing:-.02em}
+.trust{background:var(--surface);border:1px solid var(--line-2);border-radius:var(--radius-s);padding:10px 14px}
+.trust b{color:var(--gold)}
+/* Doyen Score ring: bigger, bolder, green by default like a rating badge */
+.dscore{gap:14px;margin:12px 0 6px}
+.dscore svg{width:64px;height:64px;filter:drop-shadow(0 6px 14px rgba(0,0,0,.45))}
+.dscore .trk{stroke:rgba(255,255,255,.09);stroke-width:5}
+.dscore .arc{stroke-width:5}
+.dscore text{font:800 15px var(--sans)}
+.dscore .lab{font-weight:800;font-size:15px}
+.dscore.mid .arc{stroke:var(--gold-2)} .dscore.mid .lab{color:var(--gold-2)}
