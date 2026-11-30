@@ -56,9 +56,11 @@ def test_unknown_codes_fall_back_to_the_raw_name_never_blank():
 
 
 def test_every_league_in_the_database_maps_to_a_readable_name():
+    from sbi import dbpack
     path = ROOT / "data" / "sbi.sqlite"
-    assert path.exists(), "data/sbi.sqlite is tracked in the repository"
-    con = sqlite3.connect(path)
+    assert dbpack.packed(path).exists(), "data/sbi.sqlite.gz is tracked in the repository"
+    dbpack.unpack(path)                  # committed compressed since 2026-11-30
+    con = sqlite3.connect(f"file:{path}?mode=ro", uri=True)
     leagues = [r[0] for r in con.execute("SELECT DISTINCT league FROM events")]
     assert leagues
     for lg in leagues:

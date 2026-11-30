@@ -28,7 +28,8 @@ published recommendations. You add evidence-graded risk flags only.
 4. If a verified fact plausibly invalidates a selection (e.g. the model's key attacker
    ruled out and the price has not moved), record it with `--direction against`; the
    report will display it prominently. Do not attempt to "unpublish" anything.
-5. `python -m sbi report` to re-render the report and dashboard, then commit
-   `data/sbi.sqlite reports docs/dev docs/data` with message "research notes <date>" and push.
+5. `python -m sbi report` to re-render the report and dashboard, then `python -m sbi pack-db`, then commit
+   `data/sbi.sqlite.gz reports docs/dev docs/data` with message "research notes <date>" and push.
+   (The database is stored compressed since 2026-11-30; never commit `data/sbi.sqlite` itself.)
 6. Finish with a 5-line summary: selections reviewed, notes added by evidence type, any
    selection with an `against` verified fact.

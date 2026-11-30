@@ -3,6 +3,9 @@ __pycache__/
 .pytest_cache/
 data/cache/
 data/backtest/predictions.csv
+data/sbi.sqlite
+data/sbi.sqlite.unpacking
+data/sbi.sqlite.gz.tmp
 data/*.sqlite-wal
 data/*.sqlite-shm
 .env
