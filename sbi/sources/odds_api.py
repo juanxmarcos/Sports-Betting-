@@ -309,7 +309,10 @@ def budget(remaining: int | None, now: datetime, spent_today: int = 0, slot: str
         daily = UNKNOWN_REMAINING_CAP
     else:
         days_left = calendar.monthrange(now.year, now.month)[1] - now.day + 1
-        daily = min(MAX_CREDITS_PER_DAY, (remaining + spent_today - RESERVE) / max(days_left, 1))
+        # The free allowance renews on the 1st: on the month's last day the reserve has nothing left
+        # to protect, so it may be spent (owner fix 2026-11-30; it held back today's only 20 credits).
+        reserve = RESERVE if days_left > 1 else 0
+        daily = min(MAX_CREDITS_PER_DAY, (remaining + spent_today - reserve) / max(days_left, 1))
     share = MORNING_SHARE if slot == "morning" else 1.0
     return int(max(0, min(MAX_CREDITS_PER_RUN, daily * share - spent_today)))
 
