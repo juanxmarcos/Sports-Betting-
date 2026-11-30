@@ -16,6 +16,7 @@ def main(argv=None) -> int:
     a = sub.add_parser("analyse", help="model upcoming fixtures and publish qualifying selections")
     a.add_argument("--horizon", type=float, default=48)
     sub.add_parser("daily", help="ingest + settle + analyse + report + dashboard")
+    sub.add_parser("pack-db", help="checkpoint data/sbi.sqlite and write data/sbi.sqlite.gz for git (2026-11-30)")
     sub.add_parser("report", help="re-render today's report and dashboard (e.g. after research notes)")
     sub.add_parser("dashboard", help="rebuild the static dashboard")
     sub.add_parser("brief", help="write reports/research_brief.json for Claude's contextual research")
@@ -95,8 +96,12 @@ def main(argv=None) -> int:
                                                  "market (#83, read-only DB); writes data/backtest/parlay_lines.json")
     args = ap.parse_args(argv)
 
-    from . import config, db
+    from . import config, db, dbpack
     now = datetime.now(timezone.utc).replace(microsecond=0)
+    if args.cmd == "pack-db":
+        print(f"packed {dbpack.pack()}")
+        return 0
+    dbpack.unpack()                   # the database is committed compressed (data/sbi.sqlite.gz)
     if args.cmd == "coverage":      # read-only: must not open the database for writing
         from . import coverage
         at = datetime.fromisoformat(args.as_of) if args.as_of else now

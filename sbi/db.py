@@ -216,6 +216,9 @@ def utcnow() -> str:
 def connect(path: Path | str | None = None) -> sqlite3.Connection:
     path = Path(path or config.DB_PATH)
     path.parent.mkdir(parents=True, exist_ok=True)
+    if path == Path(config.DB_PATH):  # committed compressed since 2026-11-30 (sbi/dbpack.py)
+        from . import dbpack
+        dbpack.unpack(path)
     con = sqlite3.connect(path)
     con.row_factory = sqlite3.Row
     con.executescript(SCHEMA)
