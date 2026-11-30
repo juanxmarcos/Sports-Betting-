@@ -295,7 +295,11 @@ def _due(con, sport_key: str, soonest: datetime, now: datetime) -> bool:
 
 
 def run_slot(now: datetime) -> str:
-    """"morning" before 14:00 New York time, otherwise "evening" (same rule as sbi/run_marker.py)."""
+    """"morning" before 14:00 New York time, otherwise "evening" (same rule as sbi/run_marker.py,
+    including the SBI_SLOT override for a manual run)."""
+    forced = os.environ.get("SBI_SLOT", "").strip().lower()
+    if forced in ("morning", "evening"):
+        return forced
     return "morning" if now.astimezone(NY).hour < EVENING_FROM_HOUR else "evening"
 
 

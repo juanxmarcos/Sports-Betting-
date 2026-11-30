@@ -41,7 +41,11 @@ def ny_day(t: datetime) -> str:
 
 
 def slot(t: datetime) -> str:
-    """"morning" before 14:00 New York time, "evening" from 14:00 to midnight."""
+    """"morning" before 14:00 New York time, "evening" from 14:00 to midnight. A manual run may force
+    its slot with SBI_SLOT=morning|evening (owner 2026-11-30: run the evening update early)."""
+    forced = os.environ.get("SBI_SLOT", "").strip().lower()
+    if forced in ("morning", "evening"):
+        return forced
     return "morning" if t.astimezone(NY).hour < EVENING_FROM_HOUR else "evening"
 
 
