@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:40:39+00:00",
+ "generated": "2026-11-30T23:42:45+00:00",
  "date": "2026-11-30",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,50 +15,38 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 21,
+  "events_today": 8,
   "by_sport": {
    "nba": {
     "events": 7,
     "fresh_prices": 7,
-    "stored_model": 7,
-    "events_with_candidate_legs": 6
+    "stored_model": 7
    },
    "nfl": {
     "events": 1,
     "fresh_prices": 1,
-    "stored_model": 1,
-    "events_with_candidate_legs": 1
-   },
-   "soccer": {
-    "events": 5,
-    "fresh_prices": 5,
-    "stored_model": 5,
-    "events_with_candidate_legs": 5
-   },
-   "tennis": {
-    "events": 8
+    "stored_model": 1
    }
   },
-  "candidate_legs": 19,
-  "events_with_candidate_legs": 12,
-  "pool_legs": 3,
+  "candidate_legs": 0,
+  "events_with_candidate_legs": 0,
+  "pool_legs": 0,
   "excluded": {
-   "event: no fresh result-market prices": 8,
-   "event: probability outside research band": 1,
-   "leg: no bookmaker at or above fair value": 9
+   "event: too few independent bookmakers": 8,
+   "leg: no bookmaker at or above fair value": 0
   }
  },
  "search": {
-  "evaluated": 1,
+  "evaluated": 0,
   "by_size": {
-   "2": 1,
+   "2": 0,
    "3": 0,
    "4": 0,
    "5": 0,
    "6": 0
   },
   "passing_by_size": {
-   "2": 1,
+   "2": 0,
    "3": 0,
    "4": 0,
    "5": 0,
@@ -66,52 +54,10 @@
   },
   "rejected_linked": 0,
   "truncated": false,
-  "bookmakers": 1
+  "bookmakers": 0
  },
- "candidates_found": 1,
- "shortlist": [
-  {
-   "id": "pc-081e80372b0e",
-   "bookmaker": "Marathon Bet",
-   "n_legs": 2,
-   "price_kind": "computed_product_not_a_quote",
-   "computed_product_odds": 10.7584,
-   "joint_prob_independent": 0.096264,
-   "computed_ev": 0.035644,
-   "production_blockers": [
-    "no verified bookmaker combined quote (price shown is a computed product)",
-    "joint calibration criteria not met"
-   ],
-   "legs": [
-    {
-     "event_id": "football:SP1:20261130:espanol:getafe",
-     "sport": "soccer",
-     "league": "SP1",
-     "title": "Espanol v Getafe",
-     "market": "1X2",
-     "selection": "D",
-     "start_utc": "2026-11-30T20:00:00+00:00",
-     "price": 3.28,
-     "fair_prob_ex_book": 0.310069,
-     "model_prob": 0.311073,
-     "odds_updated": "2026-11-30T15:42:00+00:00"
-    },
-    {
-     "event_id": "nba:NBA:20261201:401910064",
-     "sport": "nba",
-     "league": "NBA",
-     "title": "Houston Rockets v Los Angeles Lakers",
-     "market": "ML",
-     "selection": "away",
-     "start_utc": "2026-12-01T00:30:00+00:00",
-     "price": 3.28,
-     "fair_prob_ex_book": 0.310459,
-     "model_prob": 0.364377,
-     "odds_updated": "2026-11-30T15:42:00+00:00"
-    }
-   ]
-  }
- ],
+ "candidates_found": 0,
+ "shortlist": [],
  "baseline_straight_picks": {
   "straight_picks_seen": 0,
   "usable_legs_today": 0,
@@ -119,8 +65,8 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-11-30T15:42:10+00:00",
-  "credits_spent_last_run": 10,
+  "at": "2026-11-30T23:44:48+00:00",
+  "credits_spent_last_run": 0,
   "credits_remaining": "0"
  },
  "ledger_rows_added": 0,
@@ -147,7 +93,8 @@
   }
  },
  "why_not_3_to_5": [
-  "Legs cluster in few competitions, and two legs from one competition are never combined.",
+  "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
+  "Only 0 leg(s) are at or above fair value at any bookmaker.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]

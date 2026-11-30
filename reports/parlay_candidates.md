@@ -1,4 +1,4 @@
-# Parlay candidates (shadow) — 2026-11-30 10:40 New York
+# Parlay candidates (shadow) — 2026-11-30 18:42 New York
 
 Developer-only. **Nothing here is published.** Prices are computed products of single-market quotes (`computed_product_not_a_quote`), not bookmaker combined quotes. Method `parlay-fullslate-shadow-v1`; no network request, no API credit.
 
@@ -6,35 +6,31 @@ Developer-only. **Nothing here is published.** Prices are computed products of s
 
 | Measure | Stage-1 (published picks) | Full-slate engine |
 |---|---|---|
-| Legs considered today | 0 picks | 21 events |
-| Usable legs | 0 | 3 (candidate legs 19, events with a leg 12) |
-| Combinations checked | 0 | 1 (bounded; truncated: False) |
-| Passed leg/combination screens | 0 | 1 |
+| Legs considered today | 0 picks | 8 events |
+| Usable legs | 0 | 0 (candidate legs 0, events with a leg 0) |
+| Combinations checked | 0 | 0 (bounded; truncated: False) |
+| Passed leg/combination screens | 0 | 0 |
 
 | Sport | Events today | Fresh prices | Stored model prob | Events with candidate legs |
 |---|---|---|---|---|
-| nba | 7 | 7 | 7 | 6 |
-| nfl | 1 | 1 | 1 | 1 |
-| soccer | 5 | 5 | 5 | 5 |
-| tennis | 8 | 0 | 0 | 0 |
+| nba | 7 | 7 | 7 | 0 |
+| nfl | 1 | 1 | 1 | 0 |
 
-Excluded: {"event: no fresh result-market prices": 8, "event: probability outside research band": 1, "leg: no bookmaker at or above fair value": 9}
+Excluded: {"event: too few independent bookmakers": 8, "leg: no bookmaker at or above fair value": 0}
 
 | Legs | Combinations evaluated | Kept (positive computed EV, beam-capped) |
 |---|---|---|
-| 2 | 1 | 1 |
+| 2 | 0 | 0 |
 | 3 | 0 | 0 |
 | 4 | 0 | 0 |
 | 5 | 0 | 0 |
 | 6 | 0 | 0 |
 
-The Odds API (read from job log, not called here): last run 2026-11-30T15:42:10+00:00, spent 10, remaining 0.
+The Odds API (read from job log, not called here): last run 2026-11-30T23:44:48+00:00, spent 0, remaining 0.
 
 ## 2. Shadow shortlist (not shown on the homepage)
 
-- `pc-081e80372b0e` 2 legs at **Marathon Bet**: computed product 10.7584, joint prob (if independent) 0.096, computed EV +3.6%. Blocked: no verified bookmaker combined quote (price shown is a computed product); joint calibration criteria not met
-  - Espanol v Getafe (SP1) — 1X2 D @ 3.28 (fair ex-book 0.310; model 0.311073; 2026-11-30T20:00:00+00:00)
-  - Houston Rockets v Los Angeles Lakers (NBA) — ML away @ 3.28 (fair ex-book 0.310; model 0.364377; 2026-12-01T00:30:00+00:00)
+- none
 
 ## 3. Shadow settlement (`ledger/parlay_candidates_shadow.csv`, read-only from final scores)
 
@@ -44,6 +40,7 @@ The Odds API (read from job log, not called here): last run 2026-11-30T15:42:10+
 
 ## 4. Why not 3–5 recommended parlays today
 
-- Legs cluster in few competitions, and two legs from one competition are never combined.
+- No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.
+- Only 0 leg(s) are at or above fair value at any bookmaker.
 - Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.
 - Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only).

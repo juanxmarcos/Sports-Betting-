@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-11-30
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 30 Nov 10:40 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 30 Nov 18:42 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 217 |
-| Events with fresh odds | 125 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 98 |
-| Markets evaluated | 1114 |
-| Events passing all rules | 17 |
+| Events discovered | 209 |
+| Events with fresh odds | 124 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 85 |
+| Markets evaluated | 933 |
+| Events passing all rules | 16 |
 | Published today | **4** |
 | Highest estimated EV | +4.6% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -165,7 +165,7 @@ Sources:
 | Villarreal v Sociedad (SP1) | 1X2 A | 4.36 1xBet | 24.1% | +4.9% | +4.9% | ok |
 | Barcelona v Ath Madrid (SP1) | OU over 3.5 | 1.77 Coolbet | 58.9% | +4.3% | +4.3% | ok |
 | Freiburg v Hoffenheim (D1) | 1X2 H | 2.02 1xBet | 51.6% | +4.2% | +4.2% | ok |
-| Lecce v Atalanta (I1) | 1X2 D | 4.22 1xBet | 24.7% | +4.2% | +4.2% | ok |
+| AZ Alkmaar v PSV Eindhoven (N1) | 1X2 A | 2.38 BetOnline.ag | 43.5% | +3.5% | +3.5% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -189,8 +189,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 87 · W 30 / L 56 / P 1 ·
-profit -19.82u · yield -22.8%
-(95% CI -47.1% to +1.0%) ·
-avg CLV +0.5% · max drawdown 19.82u.
-*Only 87 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+Settled 88 · W 31 / L 56 / P 1 ·
+profit -19.07u · yield -21.7%
+(95% CI -44.7% to +2.8%) ·
+avg CLV +0.4% · max drawdown 19.82u.
+*Only 88 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
