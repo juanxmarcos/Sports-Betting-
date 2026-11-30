@@ -22,7 +22,13 @@ on:
     - cron: "13 14 * * *"
     - cron: "29 23 * * *"
     - cron: "13 1 * * *"
-  workflow_dispatch: {}
+  workflow_dispatch:
+    inputs:
+      slot:
+        description: "Which daily run this counts as (auto = by New York time)"
+        type: choice
+        options: [auto, morning, evening]
+        default: auto
 permissions:
   contents: write
   issues: write      # failure alert: open/close the 'data-run-failed' issue (built-in token only)
@@ -72,6 +78,7 @@ jobs:
         if: steps.gate.outputs.skip != 'true'
         env:
           SBI_TIMEZONE: ${{ vars.SBI_TIMEZONE || 'America/New_York' }}
+          SBI_SLOT: ${{ github.event_name == 'workflow_dispatch' && inputs.slot != 'auto' && inputs.slot || '' }}   # manual run: force the slot
           # optional; the connector skips itself when empty (also during an outage, see the guard above)
           ODDS_API_KEY: ${{ steps.outage.outputs.pause_odds != 'true' && secrets.ODDS_API_KEY || '' }}
         run: python -m sbi daily
