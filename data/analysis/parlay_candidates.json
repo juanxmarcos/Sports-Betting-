@@ -1,6 +1,6 @@
 {
- "generated": "2026-11-29T03:20:12+00:00",
- "date": "2026-11-28",
+ "generated": "2026-11-30T14:36:08+00:00",
+ "date": "2026-11-30",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
  "price_kind": "computed_product_not_a_quote",
@@ -15,12 +15,33 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 0,
-  "by_sport": {},
+  "events_today": 24,
+  "by_sport": {
+   "nba": {
+    "events": 7,
+    "fresh_prices": 7,
+    "stored_model": 7
+   },
+   "nfl": {
+    "events": 1,
+    "fresh_prices": 1,
+    "stored_model": 1
+   },
+   "soccer": {
+    "events": 5,
+    "fresh_prices": 4,
+    "stored_model": 5
+   },
+   "tennis": {
+    "events": 11
+   }
+  },
   "candidate_legs": 0,
   "events_with_candidate_legs": 0,
   "pool_legs": 0,
   "excluded": {
+   "event: no fresh result-market prices": 12,
+   "event: too few independent bookmakers": 12,
    "leg: no bookmaker at or above fair value": 0
   }
  },
@@ -47,15 +68,15 @@
  "candidates_found": 0,
  "shortlist": [],
  "baseline_straight_picks": {
-  "straight_picks_seen": 3,
+  "straight_picks_seen": 0,
   "usable_legs_today": 0,
   "combinations_checked": 0,
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-11-29T03:21:44+00:00",
-  "credits_spent_last_run": 10,
-  "credits_remaining": "70"
+  "at": "2026-11-30T14:37:56+00:00",
+  "credits_spent_last_run": 0,
+  "credits_remaining": "20"
  },
  "ledger_rows_added": 0,
  "shadow_settlement": {
