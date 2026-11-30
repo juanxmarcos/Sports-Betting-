@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-11-30
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 30 Nov 10:24 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 30 Nov 10:40 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 216 |
-| Events with fresh odds | 116 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 46 |
-| Markets evaluated | 879 |
-| Events passing all rules | 9 |
+| Events discovered | 217 |
+| Events with fresh odds | 125 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 98 |
+| Markets evaluated | 1114 |
+| Events passing all rules | 17 |
 | Published today | **4** |
 | Highest estimated EV | +4.6% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -156,16 +156,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Willem II v Feyenoord (N1) | 1X2 H | 15.00 Unibet | 8.0% | +20.3% | +20.3% | odds outside range |
+| Heerenveen v Cambuur (N1) | 1X2 A | 5.80 Unibet | 20.6% | +19.3% | +19.3% | ok |
 | Barcelona v Celta (SP1) | 1X2 A | 24.00 1xBet | 4.7% | +12.2% | +12.2% | odds outside range |
+| Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.7% | +10.7% | +10.7% | odds outside range |
+| For Sittard v Zwolle (N1) | 1X2 D | 3.90 Unibet | 27.4% | +6.8% | +6.8% | ok |
+| Brentford v Arsenal (E0) | 1X2 H | 4.40 Unibet | 24.3% | +6.8% | +6.8% | ok |
 | Villarreal v Sociedad (SP1) | 1X2 A | 4.36 1xBet | 24.1% | +4.9% | +4.9% | ok |
 | Barcelona v Ath Madrid (SP1) | OU over 3.5 | 1.77 Coolbet | 58.9% | +4.3% | +4.3% | ok |
+| Freiburg v Hoffenheim (D1) | 1X2 H | 2.02 1xBet | 51.6% | +4.2% | +4.2% | ok |
 | Lecce v Atalanta (I1) | 1X2 D | 4.22 1xBet | 24.7% | +4.2% | +4.2% | ok |
-| Santander v La Coruna (SP1) | 1X2 H | 2.44 1xBet | 42.4% | +3.5% | +3.5% | ok |
-| Getafe v Valencia (SP1) | 1X2 D | 3.16 1xBet | 32.7% | +3.3% | +3.3% | ok |
-| Espanol v Getafe (SP1) | 1X2 D | 3.33 1xBet | 31.0% | +3.3% | +3.3% | ok |
-| Barcelona v Ath Madrid (SP1) | 1X2 H | 1.47 1xBet | 70.0% | +3.0% | +3.0% | EV below threshold |
-| Monza v Como (I1) | 1X2 A | 1.49 1xBet | 68.9% | +2.6% | +2.6% | EV below threshold |
-| Barcelona v Ath Madrid (SP1) | OU over 2.5 | 1.28 Betsson | 79.6% | +1.9% | +1.9% | too few bookmakers |
 
 
 ## International fixtures — model monitoring (not recommendations)

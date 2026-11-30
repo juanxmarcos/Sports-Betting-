@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-30T15:24:03+00:00",
+ "generated": "2026-11-30T15:40:39+00:00",
  "date": "2026-11-30",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,7 +15,7 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 20,
+  "events_today": 21,
   "by_sport": {
    "nba": {
     "events": 7,
@@ -31,22 +31,21 @@
    },
    "soccer": {
     "events": 5,
-    "fresh_prices": 4,
+    "fresh_prices": 5,
     "stored_model": 5,
-    "events_with_candidate_legs": 3
+    "events_with_candidate_legs": 5
    },
    "tennis": {
-    "events": 7
+    "events": 8
    }
   },
-  "candidate_legs": 17,
-  "events_with_candidate_legs": 10,
+  "candidate_legs": 19,
+  "events_with_candidate_legs": 12,
   "pool_legs": 3,
   "excluded": {
    "event: no fresh result-market prices": 8,
    "event: probability outside research band": 1,
-   "event: too few independent bookmakers": 1,
-   "leg: no bookmaker at or above fair value": 7
+   "leg: no bookmaker at or above fair value": 9
   }
  },
  "search": {
@@ -94,8 +93,8 @@
      "start_utc": "2026-11-30T20:00:00+00:00",
      "price": 3.28,
      "fair_prob_ex_book": 0.310069,
-     "model_prob": 0.311074,
-     "odds_updated": "2026-11-30T15:24:50+00:00"
+     "model_prob": 0.311073,
+     "odds_updated": "2026-11-30T15:42:00+00:00"
     },
     {
      "event_id": "nba:NBA:20261201:401910064",
@@ -107,24 +106,24 @@
      "start_utc": "2026-12-01T00:30:00+00:00",
      "price": 3.28,
      "fair_prob_ex_book": 0.310459,
-     "model_prob": 0.364376,
-     "odds_updated": "2026-11-30T15:24:50+00:00"
+     "model_prob": 0.364377,
+     "odds_updated": "2026-11-30T15:42:00+00:00"
     }
    ]
   }
  ],
  "baseline_straight_picks": {
-  "straight_picks_seen": 4,
-  "usable_legs_today": 4,
-  "combinations_checked": 11,
-  "passed_leg_screens": 3
+  "straight_picks_seen": 0,
+  "usable_legs_today": 0,
+  "combinations_checked": 0,
+  "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-11-30T15:24:50+00:00",
+  "at": "2026-11-30T15:42:10+00:00",
   "credits_spent_last_run": 10,
-  "credits_remaining": "10"
+  "credits_remaining": "0"
  },
- "ledger_rows_added": 1,
+ "ledger_rows_added": 0,
  "shadow_settlement": {
   "rows": 11,
   "won": 2,
