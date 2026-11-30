@@ -194,7 +194,7 @@ def test_home_renders_zero_one_three_five_cards(n):
     html = render(block([rec(f"p{i}", mock=True) for i in range(n)]))
     assert len(articles(html)) == n
     assert ("No verified parlays today." in html) == (n == 0)
-    assert "Today's <span class=\"hot\">top</span> parlays</h1>" in html and "Friday, November 13" in html
+    assert "Today's top parlays</h1>" in html and "Friday, November 13" in html
 
 
 @needs_node
