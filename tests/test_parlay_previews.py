@@ -142,7 +142,7 @@ def test_home_preview_day_shows_badge_and_price_time():
     card = html[html.index("<article"):html.index("</article>")]
     assert f'<span class="pill preview">{pe.PREVIEW_BADGE}</span>' in card and "Estimate</span>" in card
     assert "check your book" not in card      # footnotes removed (owner, 2026-11-18)
-    assert "Preview <span class=\"hot\">parlays</span>" in html and 'class="on" data-f="hday" data-v="1"' in html
+    assert "Preview parlays" in html and 'class="on" data-f="hday" data-v="1"' in html
 
 
 @needs_node

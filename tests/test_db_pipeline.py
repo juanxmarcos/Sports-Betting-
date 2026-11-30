@@ -124,7 +124,7 @@ def test_reassess_withdraw_and_site(con, monkeypatch, tmp_path):
     # site data
     p = site.build(con, later)
     d = json.loads(p.read_text())
-    assert d["brand"] == "Sports Betting Doyen"
+    assert d["brand"] == "SB Doyen"
     assert d["picks"] == []                      # withdrawn picks leave Today's Picks
     h = d["history"][0]
     assert h["status"]["state"] == "withdrawn" and h["odds"] == 4.8 and h["why"] and h["risk"]

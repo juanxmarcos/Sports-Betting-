@@ -234,7 +234,7 @@ def test_home_is_parlays_only_and_shows_the_honest_one_line_empty_state():
     picks = [_pick("a", "2026-11-13T20:00:00+00:00"), _pick("b", "2026-11-13T23:30:00+00:00")]
     html = _render(parlays.build([], NOW, TZ), picks=picks)
     par = _section(html)
-    assert "Today's <span class=\"hot\">top</span> parlays</h1>" in html and "Friday, November 13" in html
+    assert "Today's top parlays</h1>" in html and "Friday, November 13" in html
     assert par and "No verified parlays today." in par and 'href="#/parlays"' in par
     assert "<article" not in par and not re.search(r"\d\.\d\d", par) and "%" not in par and "$" not in par
     # issue #27: no single picks, filters, close-to-value or watching widgets on the homepage
@@ -264,7 +264,7 @@ def test_the_front_end_cannot_render_a_parlay_card_even_if_the_data_contains_one
 def test_details_page_explains_the_check_the_blockers_and_the_risk():
     legs = [_leg(1), _leg(2, comp="League 1"), _leg(3, state="withdrawn")]
     html = _render(parlays.build(legs, NOW, TZ), "#/parlays")
-    assert "Today's <span class=\"hot\">top</span> parlays</h1>" in html and "No verified parlays today" in html
+    assert "Today's top parlays</h1>" in html and "No verified parlays today" in html
     for title in ("Today's check", "Why none is published", "What a parlay would need", "How the numbers work", "Risk"):
         assert f"<summary>{title.replace(chr(39), '&#39;')}</summary>" in html
     assert "No bookmaker-quoted parlay price" in html and "No validated joint-probability estimate" in html

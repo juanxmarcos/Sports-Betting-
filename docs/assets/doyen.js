@@ -1,4 +1,4 @@
-/* Sports Betting Doyen — static front end. Reads data/doyen.json. No tracking, no secrets. */
+/* SB Doyen — static front end. Reads data/doyen.json. No tracking, no secrets. */
 (function () {
   "use strict";
   const $app = document.getElementById("app");
@@ -565,14 +565,14 @@
       `<button class="${sel === n ? "on" : ""}" data-f="hday" data-v="${n}" aria-pressed="${sel === n}" data-day="${esc(k)}">${label(n)} · ${esc(shortDay(k))}</button>`).join("")}</div>`;
     if (sel > 0) {
       const day = future[sel - 1], prev = shownPreview(E, day);
-      let p = `<div class="eyebrow">${esc(fmtDay(day))}</div><h1 style="margin-top:6px">Preview <span class="hot">parlays</span></h1>${seg}`;
+      let p = `<div class="eyebrow">${esc(fmtDay(day))}</div><h1 style="margin-top:6px">Preview parlays</h1>${seg}`;
       p += `<section class="section first" id="parlays" data-preview-day="${esc(day)}">`;
       if (prev.length) p += `<p class="small muted">Estimates for ${esc(fmtDay(day))}, built from the latest stored prices. Previews are replaced at every daily update and are not recorded; this day's parlays become final on the day itself.</p><div class="grid parlays">${prev.map((r, i) => estCard(r, i)).join("")}</div>${oddsNote()}`;
       else p += `<p class="zero" data-preview-empty>${esc(EC.previewEmpty)}</p>`;
       return p + `</section>` + singlesSection(day, true);
     }
     const rec = recordedToday(E, est.map((r) => r.parlay_id));     // issue #57: started and settled cards stay
-    let h = `<div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's <span class="hot">top</span> parlays</h1>${yesterdayLine(E)}${seg}`;
+    let h = `<div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's top parlays</h1>${yesterdayLine(E)}${seg}`;
     h += `<section class="section first" id="parlays">${trustLine()}`;
     // Issue #98: every parlay for today has started or settled and none is open: point to the next day.
     const openRec = rec.some((r) => !FINAL[r.result] && Math.min(...r.legs.map((l) => isoT(l.start_utc))) > Date.now());
@@ -724,7 +724,7 @@
     const risk = `<div class="risk">${WARN}<span>${esc(P.disclosure || "Parlays are higher-variance and win less often than single picks. Any parlay shown here would be paper-traded research, never a guarantee.")}</span></div>
       <p class="small muted">Every leg has to win. A small error in each leg's probability compounds across legs, and the bookmaker's margin is paid on every leg.</p>`;
     return `<div class="sheet"><button class="back" data-go="#/">← Back</button>
-      <div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's <span class="hot">top</span> parlays</h1>
+      <div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's top parlays</h1>
       <div style="margin:10px 0 4px"><span class="pill monitor">No verified parlays today</span></div>
       ${estSection()}${sec("Today's check", check)}${sec("Why none is published", why)}${sec("What a parlay would need", needs)}
       ${sec("How the numbers work", math, false)}${sec("Risk", risk)}
@@ -1055,7 +1055,7 @@
   // ---------- Ask Doyen (handoff to Claude; no embedded AI, no secrets) ----------
   function askContext(kind, id) {
     const D = S.data;
-    const lines = [`Sports Betting Doyen data snapshot generated ${D.generated} (times UTC).`];
+    const lines = [`SB Doyen data snapshot generated ${D.generated} (times UTC).`];
     const pk = (p) => `- [${sportName(p.sport)} · ${p.competition}] ${p.title}, ${p.start_utc}: ${p.market} — ${p.selection} @ ${p.odds} (${p.bookmaker}); Doyen probability ${pct(p.prob, 1)}, fair odds ${dec(p.fair_odds)}, EV ${pct(p.ev, 1)}; model's own view ${pct(p.model_prob, 1)}; status ${p.status.label}. Why: ${p.why} Main risk: ${p.risk}`;
     if (kind === "pick") { const p = D.history.find((x) => x.id === id); if (p) { lines.push("Selected pick:", pk(p)); if (p.detail && p.detail.prices) lines.push("Prices: " + JSON.stringify(p.detail.prices)); } }
     else if (kind === "event") { const r = D.events.find((x) => x.event_id === id); if (r) lines.push(`Selected event: [${sportName(r.sport)} · ${r.competition}] ${r.title} at ${r.start_utc}. Model view ${JSON.stringify(r.model_view)}; bookmakers ${JSON.stringify(r.book_view)}; closest candidate ${JSON.stringify(r.closest || null)}; waiting for: ${r.waiting_for}.`); }
@@ -1075,7 +1075,7 @@
     setTimeout(() => {
       const q = document.getElementById("q"), go = document.getElementById("go"), cp = document.getElementById("cp");
       document.querySelectorAll(".sugg button").forEach((b) => b.addEventListener("click", () => { q.value = b.textContent; q.focus(); }));
-      const prompt = () => `You are the research assistant for "Sports Betting Doyen", my personal sports betting research site. Answer my question using ONLY the data snapshot below, plus any web research you do yourself, labelled clearly as such. If the snapshot doesn't contain what's needed, say so plainly rather than guessing. Never describe a bet as safe or guaranteed. Express uncertainty honestly.\n\nQUESTION: ${q.value.trim() || "Give me a short briefing on today's picks and risks."}\n\nDATA SNAPSHOT:\n${ctx}`.slice(0, 7000);
+      const prompt = () => `You are the research assistant for "SB Doyen", my personal sports betting research site. Answer my question using ONLY the data snapshot below, plus any web research you do yourself, labelled clearly as such. If the snapshot doesn't contain what's needed, say so plainly rather than guessing. Never describe a bet as safe or guaranteed. Express uncertainty honestly.\n\nQUESTION: ${q.value.trim() || "Give me a short briefing on today's picks and risks."}\n\nDATA SNAPSHOT:\n${ctx}`.slice(0, 7000);
       go.addEventListener("click", () => { window.open("https://claude.ai/new?q=" + encodeURIComponent(prompt()), "_blank", "noopener"); });
       cp.addEventListener("click", async () => { try { await navigator.clipboard.writeText(prompt()); cp.textContent = "Copied ✓"; } catch (e) { q.select(); cp.textContent = "Copy failed — select manually"; } });
     }, 0);
@@ -1110,7 +1110,7 @@
     else if (r === "event") html = eventDetail(parts[1]);
     else html = picksView();
     $app.innerHTML = html;
-    document.title = (TITLES[r] ? TITLES[r] + " · " : "") + "Sports Betting Doyen";
+    document.title = (TITLES[r] ? TITLES[r] + " · " : "") + "SB Doyen";
   }
   window.addEventListener("hashchange", () => { render(); window.scrollTo(0, 0); });
   $app.addEventListener("keydown", (e) => { if ((e.key === "Enter" || e.key === " ") && e.target.matches("[data-go]")) { e.preventDefault(); location.hash = e.target.dataset.go; } });

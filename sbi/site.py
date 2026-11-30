@@ -316,7 +316,7 @@ def build(con, now: datetime | None = None, write_shadow: bool = False):
     if write_shadow:                          # scheduled run only: unpublished, append-only research ledger
         parlays.record_shadow(shadow, now)
     estimated = estimated_block(con, now, parlay_block, record=write_shadow)
-    data = {"brand": "Sports Betting Doyen", "briefing": {"sentence": diag["briefing"]}, "generated": now.isoformat(), "default_timezone": config.TIMEZONE,
+    data = {"brand": "SB Doyen", "briefing": {"sentence": diag["briefing"]}, "generated": now.isoformat(), "default_timezone": config.TIMEZONE,
             "pick_of_the_day": potd, "picks": current, "history": picks_all, "record": rec,
             "parlays": parlay_block, "estimated_parlays": estimated,
             "parlay_history": pe_history(con), "singles": singles_block(con, now, picks_all),
