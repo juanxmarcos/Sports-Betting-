@@ -1,47 +1,171 @@
 # Sports Betting Doyen — Daily Report, 2026-11-30
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 30 Nov 09:36 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 30 Nov 10:24 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 220 |
+| Events discovered | 216 |
 | Events with fresh odds | 116 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 0 |
-| Markets evaluated | 661 |
-| Events passing all rules | 0 |
-| Published today | **0** |
-| Highest estimated EV | — |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 46 |
+| Markets evaluated | 879 |
+| Events passing all rules | 9 |
+| Published today | **4** |
+| Highest estimated EV | +4.6% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
 
 
 
-## No qualifying opportunities today
+## Ranked selections
 
-Nothing passed the selection rules (minimum EV 3%, positive EV at
-the pessimistic 10th-percentile probability, at least 3 bookmakers, odds
-1.3–6.0, at least 12 matches per team, fresh odds).
-No pick is better than a weak pick.
+Ranking: by **pessimistic EV** (EV computed with the 10th-percentile model probability from
+parameter uncertainty), so that thinly estimated edges rank below robust ones.
+
+
+### 1. Charlotte Hornets to win — Charlotte Hornets v Washington Wizards
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Mon 30 Nov 19:00 EST |
+| Market / selection | ML — **Charlotte Hornets to win** |
+| Best price | **1.61** @ consensus |
+| Model probability (raw) | 68.3% |
+| Market no-vig probability | 60.0% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 65.0% |
+| Fair odds | 1.54 |
+| Expected value | **+4.6%** (pessimistic +4.6%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 20 |
+| Odds snapshot | Mon 30 Nov 10:24 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.61) exceeds the estimated fair
+price (1.54). The
+model rates this outcome 8.3 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 2. Boston Celtics to win — Dallas Mavericks v Boston Celtics
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Mon 30 Nov 20:00 EST |
+| Market / selection | ML — **Boston Celtics to win** |
+| Best price | **1.68** @ consensus |
+| Model probability (raw) | 65.2% |
+| Market no-vig probability | 56.8% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 61.8% |
+| Fair odds | 1.62 |
+| Expected value | **+3.9%** (pessimistic +3.9%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 20 |
+| Odds snapshot | Mon 30 Nov 10:24 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.68) exceeds the estimated fair
+price (1.62). The
+model rates this outcome 8.4 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 3. Detroit Pistons to win — Detroit Pistons v Denver Nuggets
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Mon 30 Nov 19:00 EST |
+| Market / selection | ML — **Detroit Pistons to win** |
+| Best price | **1.77** @ consensus |
+| Model probability (raw) | 61.9% |
+| Market no-vig probability | 53.8% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 58.8% |
+| Fair odds | 1.70 |
+| Expected value | **+4.1%** (pessimistic +4.1%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 20 |
+| Odds snapshot | Mon 30 Nov 10:24 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.77) exceeds the estimated fair
+price (1.70). The
+model rates this outcome 8.0 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 4. Milan to win — Cagliari v Milan
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — I1 |
+| Kick-off | Mon 30 Nov 14:45 EST |
+| Market / selection | 1X2 — **Milan to win** |
+| Best price | **1.75** @ consensus |
+| Model probability (raw) | 58.1% |
+| Market no-vig probability | 54.8% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 58.1% |
+| Fair odds | 1.72 |
+| Expected value | **+1.6%** (pessimistic +1.6%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 21 |
+| Odds snapshot | Mon 30 Nov 10:24 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.75) exceeds the estimated fair
+price (1.72). The
+model rates this outcome 3.3 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
 
 
 ## Closest candidates (transparency)
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Bayern Munich v Paderborn (D1) | 1X2 H | 1.17 DraftKings | 81.9% | -100.0% | -100.0% | insufficient team history |
-| Bayern Munich v Paderborn (D1) | 1X2 D | 7.50 DraftKings | 11.5% | -100.0% | -100.0% | insufficient team history |
-| Bayern Munich v Paderborn (D1) | 1X2 A | 9.50 DraftKings | 6.6% | -100.0% | -100.0% | insufficient team history |
-| Union Berlin v Hamburg (D1) | 1X2 H | 2.40 DraftKings | 41.9% | -100.0% | -100.0% | too few bookmakers |
-| Union Berlin v Hamburg (D1) | 1X2 D | 3.30 DraftKings | 28.4% | -100.0% | -100.0% | too few bookmakers |
-| Union Berlin v Hamburg (D1) | 1X2 A | 2.70 DraftKings | 29.7% | -100.0% | -100.0% | too few bookmakers |
-| Union Berlin v Hamburg (D1) | OU over 2.5 | 1.74 DraftKings | 44.9% | -100.0% | -100.0% | too few bookmakers |
-| Union Berlin v Hamburg (D1) | OU under 2.5 | 2.00 DraftKings | 55.1% | -100.0% | -100.0% | too few bookmakers |
-| Union Berlin v Hamburg (D1) | AH home -0.5 | 2.30 DraftKings | 41.9% | -100.0% | -100.0% | too few bookmakers |
-| Union Berlin v Hamburg (D1) | AH away -0.5 | 1.53 DraftKings | 58.1% | -100.0% | -100.0% | too few bookmakers |
+| Barcelona v Celta (SP1) | 1X2 A | 24.00 1xBet | 4.7% | +12.2% | +12.2% | odds outside range |
+| Villarreal v Sociedad (SP1) | 1X2 A | 4.36 1xBet | 24.1% | +4.9% | +4.9% | ok |
+| Barcelona v Ath Madrid (SP1) | OU over 3.5 | 1.77 Coolbet | 58.9% | +4.3% | +4.3% | ok |
+| Lecce v Atalanta (I1) | 1X2 D | 4.22 1xBet | 24.7% | +4.2% | +4.2% | ok |
+| Santander v La Coruna (SP1) | 1X2 H | 2.44 1xBet | 42.4% | +3.5% | +3.5% | ok |
+| Getafe v Valencia (SP1) | 1X2 D | 3.16 1xBet | 32.7% | +3.3% | +3.3% | ok |
+| Espanol v Getafe (SP1) | 1X2 D | 3.33 1xBet | 31.0% | +3.3% | +3.3% | ok |
+| Barcelona v Ath Madrid (SP1) | 1X2 H | 1.47 1xBet | 70.0% | +3.0% | +3.0% | EV below threshold |
+| Monza v Como (I1) | 1X2 A | 1.49 1xBet | 68.9% | +2.6% | +2.6% | EV below threshold |
+| Barcelona v Ath Madrid (SP1) | OU over 2.5 | 1.28 Betsson | 79.6% | +1.9% | +1.9% | too few bookmakers |
 
 
 ## International fixtures — model monitoring (not recommendations)

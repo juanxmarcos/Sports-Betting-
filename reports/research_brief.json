@@ -1,7 +1,67 @@
 {
-  "generated": "2026-11-30T14:38:13+00:00",
+  "generated": "2026-11-30T15:25:13+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
+    {
+      "rec_id": "bdbe8a7af4d6e40a",
+      "event_id": "football:I1:20261130:cagliari:milan",
+      "league": "I1",
+      "kickoff_utc": "2026-11-30T19:45:00+00:00",
+      "home": "Cagliari",
+      "away": "Milan",
+      "market": "1X2",
+      "selection": "A",
+      "line": null,
+      "odds": 1.75,
+      "bookmaker": "consensus",
+      "final_prob": 0.5805689625606372,
+      "ev": 0.015995684481115102
+    },
+    {
+      "rec_id": "7d339d0091d485e5",
+      "event_id": "nba:NBA:20261201:401910061",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T00:00:00+00:00",
+      "home": "Charlotte Hornets",
+      "away": "Washington Wizards",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.61,
+      "bookmaker": "consensus",
+      "final_prob": 0.6498451766799662,
+      "ev": 0.04625073445474559
+    },
+    {
+      "rec_id": "dcc819e360f94686",
+      "event_id": "nba:NBA:20261201:401910062",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T00:00:00+00:00",
+      "home": "Detroit Pistons",
+      "away": "Denver Nuggets",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.77,
+      "bookmaker": "consensus",
+      "final_prob": 0.588280146835171,
+      "ev": 0.04125585989825287
+    },
+    {
+      "rec_id": "f20dea4fff3d917e",
+      "event_id": "nba:NBA:20261201:401910065",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-01T01:00:00+00:00",
+      "home": "Dallas Mavericks",
+      "away": "Boston Celtics",
+      "market": "ML",
+      "selection": "away",
+      "line": null,
+      "odds": 1.68,
+      "bookmaker": "consensus",
+      "final_prob": 0.618471715057677,
+      "ev": 0.03903248129689718
+    },
     {
       "rec_id": "945c641dfe0f6b29",
       "event_id": "nfl:NFL:20261201:401873094",
@@ -19,34 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261130:186862",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-11-30T15:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261130:187621",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-11-30T15:00:00+00:00",
-      "home": "Ana Isabel Martin Morales",
-      "away": "Alexandra Osborne"
-    },
-    {
-      "event_id": "tennis:WTA:20261130:187620",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-11-30T15:00:00+00:00",
-      "home": "Tania Varela",
-      "away": "Marie Vogt"
-    },
-    {
-      "event_id": "tennis:WTA:20261130:187619",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-11-30T15:00:00+00:00",
-      "home": "Rafaella Bernal",
-      "away": "Fernanda Labrana"
-    },
     {
       "event_id": "tennis:WTA:20261130:186904",
       "league": "TENNIS:WTA",
