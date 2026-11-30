@@ -13,7 +13,7 @@ def test_score_formula_and_tiers():
     assert pe.doyen_score(0.4389, 0.0343) == 5.9            # 0.6 x 0.531 + 0.4 x 0.672
     assert pe.doyen_score(0.9, 0.5) == 10.0 and pe.doyen_score(0.05, -0.5) == 0.0   # clamped
     assert pe.doyen_score(None, 0.1) is None and pe.doyen_score("", 0.1) is None
-    assert [pe.score_label(x) for x in (9, 7, 5.5, 4, 1)] == ["Excellent", "Strong", "Solid", "Fair", "Long shot"]
+    assert [pe.score_label(x) for x in (9.2, 8.4, 7.0, 6.5, 5.5, 4)] == ["Elite", "Strong", "Good", "Fair", "Fair", "Risky"]
     assert pe.score_label(None) is None
 
 
@@ -29,10 +29,12 @@ def test_card_carries_the_score_from_its_own_numbers():
 @needs_node
 def test_open_card_shows_the_ring_and_history_shows_the_number():
     later = [("A v B", "A to win", NOW + timedelta(hours=1)), ("C v D", "C to win", NOW + timedelta(hours=2))]
-    r = dict(_rec("pe-open", legs=later), doyen_score=7.2, doyen_label="Strong")
+    r = dict(_rec("pe-open", legs=later), doyen_score=8.2, doyen_label="Strong")
     html = _run({"data": _data([r]), "now": ph._iso(NOW)})
     card = _card(html, "pe-open")
-    assert 'class="dscore hi" data-doyen-score="7.2"' in card and ">7.2</text>" in card and ">Strong<" in card
+    assert 'class="dscore hi" data-doyen-score="8.2"' in card and ">8.2</text>" in card and ">Strong<" in card
+    old = _run({"data": _data([dict(_rec("pe-o", legs=later), doyen_score=6.5, doyen_label="Strong")]), "now": ph._iso(NOW)})
+    assert ">Fair<" in _card(old, "pe-o") and ">Strong<" not in _card(old, "pe-o")   # label follows the current tiers
     plain = _run({"data": _data([_rec("pe-x", legs=later)]), "now": ph._iso(NOW)})
     assert "dscore" not in _card(plain, "pe-x")                    # no score published: no ring
     hist = _run({"data": _data([], history=[dict(_rec("pe-h", result="lost"), doyen_score=3.1)]),

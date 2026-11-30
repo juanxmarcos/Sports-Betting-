@@ -718,7 +718,7 @@ def select(cands: list[dict], limit: int | None = None, blocked_events: set | No
 # 65% -> full marks) and 40% its value at the typical price (Doyen's probability x typical odds - 1,
 # -10% -> 0 and +10% -> full marks). Computed from the numbers published with the card; never edited.
 SCORE_NAME = "Doyen Score"
-SCORE_TIERS = ((8.0, "Excellent"), (6.5, "Strong"), (5.0, "Solid"), (3.5, "Fair"), (0.0, "Long shot"))
+SCORE_TIERS = ((9.0, "Elite"), (8.0, "Strong"), (7.0, "Good"), (5.5, "Fair"), (0.0, "Risky"))   # stricter, owner 2026-11-30
 
 
 def doyen_score(hit, ev) -> float | None:
