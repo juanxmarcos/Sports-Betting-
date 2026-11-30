@@ -1,0 +1,40 @@
+"""Owner request 2026-11-30: the Doyen Score, one 0-10 rating per parlay (60% likelihood, 40% value).
+Every game, price and probability here is test data."""
+import re
+from datetime import timedelta
+
+from sbi import parlay_estimated as pe
+from tests import test_parlay_history as ph
+from tests.test_parlay_history import NOW, _card, _data, _rec, _run, needs_node
+
+
+def test_score_formula_and_tiers():
+    assert pe.doyen_score(0.65, 0.10) == 10.0 and pe.doyen_score(0.20, -0.10) == 0.0
+    assert pe.doyen_score(0.4389, 0.0343) == 5.9            # 0.6 x 0.531 + 0.4 x 0.672
+    assert pe.doyen_score(0.9, 0.5) == 10.0 and pe.doyen_score(0.05, -0.5) == 0.0   # clamped
+    assert pe.doyen_score(None, 0.1) is None and pe.doyen_score("", 0.1) is None
+    assert [pe.score_label(x) for x in (9, 7, 5.5, 4, 1)] == ["Excellent", "Strong", "Solid", "Fair", "Long shot"]
+    assert pe.score_label(None) is None
+
+
+def test_card_carries_the_score_from_its_own_numbers():
+    from tests.test_parlay_estimated import _pool_leg
+    legs = [_pool_leg(1, {"B": (1.5, 0.7)}), _pool_leg(2, {"B": (1.6, 0.66)})]
+    c = pe.combo(legs)
+    rec = pe.card(c, "2026-11-13")
+    assert rec["doyen_score"] == pe.doyen_score(c["joint_prob"], c["estimated_ev"])
+    assert rec["doyen_label"] == pe.score_label(rec["doyen_score"])
+
+
+@needs_node
+def test_open_card_shows_the_ring_and_history_shows_the_number():
+    later = [("A v B", "A to win", NOW + timedelta(hours=1)), ("C v D", "C to win", NOW + timedelta(hours=2))]
+    r = dict(_rec("pe-open", legs=later), doyen_score=7.2, doyen_label="Strong")
+    html = _run({"data": _data([r]), "now": ph._iso(NOW)})
+    card = _card(html, "pe-open")
+    assert 'class="dscore hi" data-doyen-score="7.2"' in card and ">7.2</text>" in card and ">Strong<" in card
+    plain = _run({"data": _data([_rec("pe-x", legs=later)]), "now": ph._iso(NOW)})
+    assert "dscore" not in _card(plain, "pe-x")                    # no score published: no ring
+    hist = _run({"data": _data([], history=[dict(_rec("pe-h", result="lost"), doyen_score=3.1)]),
+                 "now": ph._iso(NOW), "hash": "#/history"})
+    assert re.search(r'data-doyen-score="3.1"[^>]*>Doyen Score <b>3.1</b>', hist)
