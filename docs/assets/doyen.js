@@ -356,7 +356,8 @@
       if (at == null || at > now) return "leg price has no valid time";
       if (!preview && nyKey(new Date(at)) !== day) return "leg price is stale";
       if (at >= t) return "leg price read after the start";
-      if (typeof l.price_books !== "number" || !isFinite(l.price_books) || l.price_books < EC.minBooks) return "leg price from fewer than 2 bookmakers";
+      // Owner 2026-12-01: a leg backed by Doyen's model may be priced by one sportsbook (sbi MIN_PRICE_BOOKS_MODEL).
+      if (typeof l.price_books !== "number" || !isFinite(l.price_books) || l.price_books < (l.prob_source === "model" ? 1 : EC.minBooks)) return "leg price from fewer than 2 bookmakers";
       product *= l.price;
     }
     const o = rec.estimated_odds;
@@ -754,7 +755,7 @@
         <li>Picked per size: the best 3-leg and 2-leg parlay, then more while room remains (five at most). A size with nothing qualifying is skipped, never padded.</li>
         <li>Within a size, ranked by estimated hit chance (the leg probabilities multiplied as if the legs were independent; unvalidated).</li>
         <li>Each open card shows a <b>fair price</b>: the combined odds with the sportsbooks' margin removed (each leg's de-vigged market consensus, multiplied). If your sportsbook pays more than the fair price, the parlay is paying more than it should.</li>
-        <li><b>Doyen Score</b> (0–10) on every parlay: 60% how likely it is to win (estimated hit chance; 20% scores 0, 65% or more full marks) and 40% its value at the typical odds (Doyen's probability × typical odds − 1; −10% scores 0, +10% full marks). 9+ Elite, 8+ Strong, 7+ Good, 5.5+ Fair, below that Risky. A model estimate, not a guarantee.</li>
+        <li><b>Doyen Score</b> (0–10) on every parlay: 60% how likely it is to win, judged against what is realistic for its size (2 legs: 30% scores 0, 62% full marks; 3 legs: 18% scores 0, 50% full marks) and 40% its value at the typical odds (Doyen's probability × typical odds − 1; −15% scores 0, +5% full marks, since typical odds include the sportsbooks' margin). 9+ Elite, 8+ Strong, 7+ Good, 5.5+ Fair, below that Risky. A model estimate, not a guarantee.</li>
         <li>The trust check compares how often Doyen said its parlays would win with how often they did, for parlays since 24 Nov 2026 (the current rules).</li>
         <li>A verified bookmaker quote always replaces an estimate on the same games.</li></ul>
       ${line ? `<p class="small"><b>${esc(line)}</b>${typeof r.open === "number" ? ` · ${esc(r.open)} open, ${esc(r.void || 0)} void` : ""}. Paper results at the $${PC.stake} display stake and the estimated price, settled from final scores; a void game voids the whole parlay here, a pushed leg counts at odds 1.00.</p>${byLegs}` : ""}`;

@@ -372,7 +372,7 @@ def test_ingest_spends_the_budget_on_todays_games_first(monkeypatch, tmp_path):
     out = oa.ingest(con, now)
     assert out["planned"] == ["soccer_epl", "basketball_nba"] and out["planned_today_first"] == ["soccer_epl"]
     assert [path for path, _ in calls if path.endswith("/odds")] == ["/sports/soccer_epl/odds"]
-    assert out["credits_spent"] == 2 <= out["budget_credits"] == 3
+    assert out["credits_spent"] == 1 <= out["budget_credits"] == 3      # soccer h2h only: 1 credit (2026-12-01)
     assert out["today"] == {"events_in_responses": 1, "events_priced": 1}
 
 

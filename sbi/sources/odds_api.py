@@ -5,7 +5,7 @@ every stored URL has the key stripped. Without a key the connector is skipped.
 
 Credit model (v4): /sports and /sports/{key}/events are free; /sports/{key}/odds costs
 len(markets) x len(regions) credits. We query regions=eu (includes Pinnacle and Betfair
-Exchange - the sharp references) and markets h2h,totals = 2 credits per competition.
+Exchange - the sharp references) and markets h2h = 1 credit per competition (h2h,totals until 2026-12-01).
 
 Budgeting: daily allowance = (remaining - RESERVE) / days left this month, capped at
 MAX_CREDITS_PER_DAY (UNKNOWN_REMAINING_CAP when the remaining credits are unknown). Since issue #63
@@ -45,7 +45,10 @@ from .. import config, db
 BASE = "https://api.the-odds-api.com/v4"
 SOURCE = "the-odds-api.com"
 REGIONS = "eu"
-MARKETS = "h2h,totals"   # btts is not offered on the bulk /odds endpoint (HTTP 422), only per event
+# Owner 2026-12-01: soccer asks for the match result only (1 credit per league instead of 2), so the
+# free monthly allowance prices every league each day. Over/Under goals still come free from ESPN's
+# scoreboard (DraftKings). btts is not offered on the bulk /odds endpoint (HTTP 422), only per event.
+MARKETS = "h2h"
 MAX_CREDITS_PER_RUN = 40   # hard per-run cap; the DAILY allowance below is the real limit
 MAX_CREDITS_PER_DAY = 40   # the single daily run's old cap (#53): two runs a day share it (#63)
 UNKNOWN_REMAINING_CAP = 12  # remaining credits unknown: at most this many per New York day
