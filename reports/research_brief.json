@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T11:18:31+00:00",
+  "generated": "2026-12-01T14:18:21+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,20 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261201:186851",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-01T12:00:00+00:00",
-      "home": "Greet Minnen",
-      "away": "Lidia Encheva"
-    },
-    {
-      "event_id": "tennis:WTA:20261201:186858",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-01T13:30:00+00:00",
-      "home": "Liv Boulard",
-      "away": "Elsa Jacquemot"
-    },
     {
       "event_id": "tennis:WTA:20261201:186856",
       "league": "TENNIS:WTA",
