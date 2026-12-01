@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-01
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 01 Dec 09:16 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 01 Dec 09:20 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -9,10 +9,10 @@ All times America/New_York. Generated Tue 01 Dec 09:16 EST. Model `dc-0.1`.*
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
 | Events discovered | 202 |
-| Events with fresh odds | 126 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 94 |
-| Markets evaluated | 1050 |
-| Events passing all rules | 11 |
+| Events with fresh odds | 127 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 106 |
+| Markets evaluated | 1115 |
+| Events passing all rules | 9 |
 | Published today | **5** |
 | Highest estimated EV | -1.4% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Willem II v Feyenoord (N1) | 1X2 H | 15.00 Unibet | 8.0% | +20.3% | +20.3% | odds outside range |
-| Heerenveen v Cambuur (N1) | 1X2 A | 5.80 Unibet | 20.6% | +19.3% | +19.3% | ok |
-| Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.7% | +10.7% | +10.7% | odds outside range |
-| For Sittard v Zwolle (N1) | 1X2 D | 3.90 Unibet | 27.4% | +6.8% | +6.8% | ok |
+| Willem II v Feyenoord (N1) | 1X2 H | 15.00 Unibet | 7.8% | +17.2% | +17.2% | odds outside range |
+| Heerenveen v Cambuur (N1) | 1X2 A | 5.50 Unibet | 20.4% | +12.1% | +12.1% | ok |
+| Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.3% | +6.9% | +6.9% | odds outside range |
 | Villarreal v Sociedad (SP1) | 1X2 A | 4.36 1xBet | 24.1% | +4.9% | +4.9% | ok |
-| Freiburg v Hoffenheim (D1) | 1X2 H | 2.02 1xBet | 51.6% | +4.2% | +4.2% | ok |
+| Hibernian v Rangers (SC0) | 1X2 A | 1.71 Unibet | 60.9% | +4.1% | +4.1% | ok |
+| Paris FC v Le Mans (F1) | 1X2 A | 7.50 LeoVegas | 13.9% | +4.0% | +4.0% | odds outside range |
+| Sparta Rotterdam v Nijmegen (N1) | 1X2 A | 2.23 Unibet | 46.4% | +3.6% | +3.6% | ok |
 | Liverpool v Sunderland (E0) | 1X2 H | 1.38 GTbets | 75.0% | +3.5% | +3.5% | ok |
-| AZ Alkmaar v PSV Eindhoven (N1) | 1X2 A | 2.38 BetOnline.ag | 43.5% | +3.5% | +3.5% | ok |
-| Willem II v Feyenoord (N1) | 1X2 D | 8.00 Unibet | 12.9% | +3.2% | +3.2% | odds outside range |
-| Elversberg v Stuttgart (D1) | 1X2 H | 3.80 1xBet | 27.1% | +3.1% | +3.1% | insufficient team history |
+| Marseille v Nice (F1) | 1X2 A | 3.85 LeoVegas | 26.8% | +3.3% | +3.3% | ok |
+| Getafe v Valencia (SP1) | OU over 2.5 | 2.72 Betsson | 37.9% | +3.0% | +3.0% | too few bookmakers |
 
 
 ## International fixtures — model monitoring (not recommendations)
