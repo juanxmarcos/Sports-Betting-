@@ -71,3 +71,17 @@ def test_why_lines_come_only_from_stored_data(tmp_path, monkeypatch):
     bare = {"event_id": "nope", "sport": "tennis", "market_prob": 0.8, "price_books": 5, "prob_source": "market"}
     assert pe.leg_why(con, bare) == ["5 sportsbooks: 80% likely"]
 
+
+
+def test_browser_shows_a_v5_parlay_below_the_old_minimums():
+    """2026-12-01: the browser still had the v4 minimums (2.2 for 2 legs) and hid every new parlay."""
+    import shutil
+    if not shutil.which("node"):
+        pytest.skip("node is not installed")
+    from tests.test_parlay_estimated import cards, ecard, eblock, render
+    r = ecard(prices=[1.3, 1.3])                                    # 1.69 combined: fine under v5 (1.6)
+    assert pe.card_problem(r, NOW) is None
+    assert len(cards(render(eblock([r])))) == 1
+    b = eblock([r])
+    del b["min_combined_odds"]                                      # older data: the v5 defaults apply
+    assert len(cards(render(b))) == 1

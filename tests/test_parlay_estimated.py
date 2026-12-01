@@ -312,7 +312,9 @@ def ecard(pid="pe-1", n_legs=2, prices=None, price_age_min=30, **over):
 
 def eblock(recs, **over):
     b = {"status": "estimated", "kind": pe.ESTIMATE_KIND, "date": DAY, "recommendations": recs,
-         "record": {"rows": 3, "won": 1, "lost": 2, "void": 0, "open": 0, "paper_pl": "-2.10", "staked": "30.00"}}
+         "record": {"rows": 3, "won": 1, "lost": 2, "void": 0, "open": 0, "paper_pl": "-2.10", "staked": "30.00"},
+         # as the site build publishes it (sbi/site.py): the rule the Python contract uses right now
+         "min_combined_odds": {str(n): pe.min_odds(n) for n in range(2, 7) if pe.min_odds(n) is not None}}
     b.update(over)
     return b
 
