@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-01T14:22:01+00:00",
+  "generated": "2026-12-01T14:31:20+00:00",
   "funnel_7d": {
     "soccer": {
       "funnel": {
@@ -184,82 +184,82 @@
   },
   "providers": {
     "football-data:fixtures": {
-      "last_success": "2026-12-01T14:20:58+00:00",
+      "last_success": "2026-12-01T14:30:20+00:00",
       "last_error": null,
       "rows": 18
     },
     "football-data:E0": {
-      "last_success": "2026-12-01T14:20:58+00:00",
+      "last_success": "2026-12-01T14:30:20+00:00",
       "last_error": null,
       "rows": 120
     },
     "football-data:E1": {
-      "last_success": "2026-12-01T14:20:58+00:00",
+      "last_success": "2026-12-01T14:30:20+00:00",
       "last_error": null,
       "rows": 216
     },
     "football-data:SP1": {
-      "last_success": "2026-12-01T14:20:59+00:00",
+      "last_success": "2026-12-01T14:30:20+00:00",
       "last_error": null,
       "rows": 139
     },
     "football-data:D1": {
-      "last_success": "2026-12-01T14:20:59+00:00",
+      "last_success": "2026-12-01T14:30:20+00:00",
       "last_error": null,
       "rows": 99
     },
     "football-data:I1": {
-      "last_success": "2026-12-01T14:20:59+00:00",
+      "last_success": "2026-12-01T14:30:21+00:00",
       "last_error": null,
       "rows": 130
     },
     "football-data:F1": {
-      "last_success": "2026-12-01T14:20:59+00:00",
+      "last_success": "2026-12-01T14:30:21+00:00",
       "last_error": null,
       "rows": 108
     },
     "football-data:N1": {
-      "last_success": "2026-12-01T14:20:59+00:00",
+      "last_success": "2026-12-01T14:30:21+00:00",
       "last_error": null,
       "rows": 126
     },
     "football-data:P1": {
-      "last_success": "2026-12-01T14:20:59+00:00",
+      "last_success": "2026-12-01T14:30:21+00:00",
       "last_error": null,
       "rows": 107
     },
     "football-data:B1": {
-      "last_success": "2026-12-01T14:20:59+00:00",
+      "last_success": "2026-12-01T14:30:21+00:00",
       "last_error": null,
       "rows": 117
     },
     "football-data:SC0": {
-      "last_success": "2026-12-01T14:20:59+00:00",
+      "last_success": "2026-12-01T14:30:21+00:00",
       "last_error": null,
       "rows": 89
     },
     "espn:international": {
-      "last_success": "2026-12-01T14:21:43+00:00",
+      "last_success": "2026-12-01T14:31:05+00:00",
       "last_error": null,
       "rows": 54
     },
     "the-odds-api": {
-      "last_success": "2026-12-01T14:21:48+00:00",
+      "last_success": "2026-12-01T14:31:08+00:00",
       "last_error": "2026-11-26T05:17:11+00:00 The Odds API quota/rate limit reached (HTTP 429)",
-      "rows": 4137
+      "rows": 0
     },
     "espn:nfl": {
-      "last_success": "2026-12-01T14:21:43+00:00",
+      "last_success": "2026-12-01T14:31:05+00:00",
       "last_error": null,
       "rows": 25
     },
     "espn:nba": {
-      "last_success": "2026-12-01T14:21:43+00:00",
+      "last_success": "2026-12-01T14:31:05+00:00",
       "last_error": null,
       "rows": 56
     },
     "espn:tennis": {
-      "last_success": "2026-12-01T14:22:00+00:00",
+      "last_success": "2026-12-01T14:31:19+00:00",
       "last_error": null,
       "rows": 47
     },
@@ -269,12 +269,12 @@
       "rows": 2
     },
     "espn:context": {
-      "last_success": "2026-12-01T14:21:43+00:00",
+      "last_success": "2026-12-01T14:31:05+00:00",
       "last_error": null,
       "rows": 18
     },
     "espn:club-fixtures": {
-      "last_success": "2026-12-01T14:21:19+00:00",
+      "last_success": "2026-12-01T14:30:41+00:00",
       "last_error": null,
       "rows": 0
     }
@@ -308,21 +308,10 @@
   "odds_api": {
     "skipped": null,
     "credits_remaining_after": "485",
-    "credits_spent": 8,
-    "fetched": [
-      "americanfootball_nfl",
-      "soccer_spl",
-      "soccer_netherlands_eredivisie",
-      "soccer_germany_bundesliga",
-      "soccer_france_ligue_one",
-      "soccer_italy_serie_a"
-    ],
-    "matched": 60,
-    "unmatched": [
-      "americanfootball_nfl: Denver Broncos v Miami Dolphins",
-      "soccer_germany_bundesliga: Bayer Leverkusen v Borussia Monchengladbach",
-      "soccer_france_ligue_one: Toulouse v Paris Saint Germain"
-    ],
+    "credits_spent": 0,
+    "fetched": [],
+    "matched": 0,
+    "unmatched": [],
     "skipped_no_matching_event": [],
     "bookmakers_requested": null,
     "bookmakers_ignored": null,

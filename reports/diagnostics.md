@@ -1,4 +1,4 @@
-# Sports Betting Doyen — diagnostics (2026-12-01 14:22 UTC)
+# Sports Betting Doyen — diagnostics (2026-12-01 14:31 UTC)
 
 ## Opportunity funnel (next 7 days)
 
@@ -26,26 +26,26 @@
 
 ## The Odds API
 
-{'skipped': None, 'credits_remaining_after': '485', 'credits_spent': 8, 'fetched': ['americanfootball_nfl', 'soccer_spl', 'soccer_netherlands_eredivisie', 'soccer_germany_bundesliga', 'soccer_france_ligue_one', 'soccer_italy_serie_a'], 'matched': 60, 'unmatched': ['americanfootball_nfl: Denver Broncos v Miami Dolphins', 'soccer_germany_bundesliga: Bayer Leverkusen v Borussia Monchengladbach', 'soccer_france_ligue_one: Toulouse v Paris Saint Germain'], 'skipped_no_matching_event': [], 'bookmakers_requested': None, 'bookmakers_ignored': None, 'cost_mismatch': None}
+{'skipped': None, 'credits_remaining_after': '485', 'credits_spent': 0, 'fetched': [], 'matched': 0, 'unmatched': [], 'skipped_no_matching_event': [], 'bookmakers_requested': None, 'bookmakers_ignored': None, 'cost_mismatch': None}
 
 ## Providers
 
-- football-data:fixtures: last success 2026-12-01T14:20:58+00:00
-- football-data:E0: last success 2026-12-01T14:20:58+00:00
-- football-data:E1: last success 2026-12-01T14:20:58+00:00
-- football-data:SP1: last success 2026-12-01T14:20:59+00:00
-- football-data:D1: last success 2026-12-01T14:20:59+00:00
-- football-data:I1: last success 2026-12-01T14:20:59+00:00
-- football-data:F1: last success 2026-12-01T14:20:59+00:00
-- football-data:N1: last success 2026-12-01T14:20:59+00:00
-- football-data:P1: last success 2026-12-01T14:20:59+00:00
-- football-data:B1: last success 2026-12-01T14:20:59+00:00
-- football-data:SC0: last success 2026-12-01T14:20:59+00:00
-- espn:international: last success 2026-12-01T14:21:43+00:00
-- the-odds-api: last success 2026-12-01T14:21:48+00:00 · last error 2026-11-26T05:17:11+00:00 The Odds API quota/rate limit reached (HTTP 429)
-- espn:nfl: last success 2026-12-01T14:21:43+00:00
-- espn:nba: last success 2026-12-01T14:21:43+00:00
-- espn:tennis: last success 2026-12-01T14:22:00+00:00
+- football-data:fixtures: last success 2026-12-01T14:30:20+00:00
+- football-data:E0: last success 2026-12-01T14:30:20+00:00
+- football-data:E1: last success 2026-12-01T14:30:20+00:00
+- football-data:SP1: last success 2026-12-01T14:30:20+00:00
+- football-data:D1: last success 2026-12-01T14:30:20+00:00
+- football-data:I1: last success 2026-12-01T14:30:21+00:00
+- football-data:F1: last success 2026-12-01T14:30:21+00:00
+- football-data:N1: last success 2026-12-01T14:30:21+00:00
+- football-data:P1: last success 2026-12-01T14:30:21+00:00
+- football-data:B1: last success 2026-12-01T14:30:21+00:00
+- football-data:SC0: last success 2026-12-01T14:30:21+00:00
+- espn:international: last success 2026-12-01T14:31:05+00:00
+- the-odds-api: last success 2026-12-01T14:31:08+00:00 · last error 2026-11-26T05:17:11+00:00 The Odds API quota/rate limit reached (HTTP 429)
+- espn:nfl: last success 2026-12-01T14:31:05+00:00
+- espn:nba: last success 2026-12-01T14:31:05+00:00
+- espn:tennis: last success 2026-12-01T14:31:19+00:00
 - espn:golf: last success 2026-11-12T20:55:40+00:00
-- espn:context: last success 2026-12-01T14:21:43+00:00
-- espn:club-fixtures: last success 2026-12-01T14:21:19+00:00
+- espn:context: last success 2026-12-01T14:31:05+00:00
+- espn:club-fixtures: last success 2026-12-01T14:30:41+00:00
