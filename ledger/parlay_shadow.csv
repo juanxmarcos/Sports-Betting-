@@ -438,3 +438,5 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2026-11-30T15:25:08+00:00,2026-11-30,"[""bdbe8a7af4d6e40a"", ""f20dea4fff3d917e""]",Unibet,computed_product_not_a_quote,2.6228,0.359065,-0.058243
 2026-11-30T15:25:08+00:00,2026-11-30,"[""bdbe8a7af4d6e40a"", ""f20dea4fff3d917e""]",William Hill,computed_product_not_a_quote,2.9225,0.359065,0.049369
 2026-11-30T15:25:08+00:00,2026-11-30,"[""bdbe8a7af4d6e40a"", ""f20dea4fff3d917e""]",Winamax,computed_product_not_a_quote,2.6544,0.359065,-0.046897
+2026-12-01T11:18:28+00:00,2026-12-01,"[""25ca138cbee0d6fe"", ""9d83da4a60b7f647""]",1xBet,computed_product_not_a_quote,3.3108,0.302961,0.003044
+2026-12-01T11:18:28+00:00,2026-12-01,"[""25ca138cbee0d6fe"", ""9d83da4a60b7f647""]",MyBookie.ag,computed_product_not_a_quote,3.2088,0.302961,-0.027858
