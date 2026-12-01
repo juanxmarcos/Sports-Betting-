@@ -319,7 +319,9 @@
   // Issue #112: new cards are priced at the typical odds (median across sportsbooks), name no bookmaker,
   // and must reach a minimum combined price per size.
   const EC = { kind: "estimated_product", basis: "consensus", minBooks: 2,
-               minOdds: { 2: 2.2, 3: 3.5, 4: 6.0, 5: 6.0 },
+               // Minimum combined odds per leg count. The site build publishes the current rule
+               // (estimated_parlays.min_combined_odds); these defaults are the v5 rules (2026-11-26).
+               minOdds: { 2: 1.6, 3: 1.9 },
                typical: "Typical odds", note: "Typical odds across sportsbooks; your sportsbook's price may differ slightly.",
                empty: "No parlays today: no verified quotes, and no games later today meet the estimate rules.",
                previewBadge: "Preview: may change at the next daily update", previewEmpty: "No preview yet for this day" };
@@ -363,7 +365,8 @@
     const o = rec.estimated_odds;
     if (typeof o !== "number" || !isFinite(o) || o <= 1) return "invalid estimated odds";
     if (Math.abs(o - product) > 0.005 * o) return "estimated odds are not the product of the leg prices";
-    const m = EC.minOdds[legs.length];
+    const pub = ((D0() || {}).estimated_parlays || {}).min_combined_odds;
+    const m = (pub && typeof pub === "object" && typeof pub[legs.length] === "number") ? pub[legs.length] : EC.minOdds[legs.length];
     if (typeof m !== "number" || o < m - 0.005) return "combined odds below the minimum for its size";
     return null;
   }

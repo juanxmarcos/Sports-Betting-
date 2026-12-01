@@ -428,6 +428,10 @@ def estimated_block(con, now: datetime, parlay_block: dict, record: bool = False
                  "empty_text": pe.EMPTY_TEXT, "error": type(e).__name__}
     if record and block.get("status") == "estimated":
         block["ledger_rows_added"] = pe.record(block, now)
+    # The browser re-checks every card against the same minimum combined odds (2026-12-01: it still had
+    # the v4 minimums and hid every new preview parlay).
+    block["min_combined_odds"] = {str(n): pe.min_odds(n) for n in range(pe.MIN_LEGS, pe.MAX_LEGS + 1)
+                                  if pe.min_odds(n) is not None}
     block["record"] = pe.settle(con)
     block["record_line"] = pe.record_line(block["record"])
     try:                                      # owner request 2026-11-26: the trust check
