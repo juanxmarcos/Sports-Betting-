@@ -101,6 +101,10 @@ MIN_CONSENSUS_BOOKS = 2                      # independent bookmakers for a de-v
 CONSENSUS = "consensus"                      # pseudo-bookmaker key of the typical price (never a sportsbook)
 PRICE_BASIS = "consensus"
 MIN_PRICE_BOOKS = 2                          # bookmakers that must price a leg for its typical price
+# Owner 2026-12-01 ("we have to add more parlays"): a leg backed by Doyen's own model (which must agree
+# with that sportsbook's de-vigged price) may be priced by ONE sportsbook, e.g. ESPN's free DraftKings and
+# Bet365 lines. Market-only legs (no model) still need a 2-bookmaker consensus.
+MIN_PRICE_BOOKS_MODEL = 1
 MAX_MODEL_BELOW_MARKET = 0.02                # model must be >= de-vigged market - 0.02 where a model exists
 # Owner decision 2026-11-26 ("good, sensible parlays, professionally studied; not the ones that pay the
 # most"): every leg must be clearly likely by the whole market (de-vigged consensus >= 60%), Doyen's model
@@ -181,11 +185,12 @@ def consensus_price(prices) -> float | None:
     return xs[n // 2] if n % 2 else (xs[n // 2 - 1] + xs[n // 2]) / 2.0
 
 
-def consensus_entry(book: dict, pricing: list[str], s: str, prob: float, raw: float, src: str) -> dict | None:
+def consensus_entry(book: dict, pricing: list[str], s: str, prob: float, raw: float, src: str,
+                    min_books: int | None = None) -> dict | None:
     """The leg's single price entry {price, prob, ...} at the typical price, or None when fewer than
     `MIN_PRICE_BOOKS` bookmakers price the selection (issue #112)."""
     prices = {bk: float(book[bk][s]) for bk in pricing if book.get(bk, {}).get(s) and float(book[bk][s]) > 1.0}
-    if len(prices) < MIN_PRICE_BOOKS:
+    if len(prices) < (MIN_PRICE_BOOKS if min_books is None else min_books):
         return None
     price = round(consensus_price(prices.values()), 4)
     return {"price": price, "prob": prob, "raw_prob": raw, "value": prob * price - 1.0, "prob_source": src,
@@ -334,7 +339,8 @@ def _screen_market(event: dict, sport: str, raw_book: dict, market: str, line, s
             reasons["no model probability and no 2-bookmaker consensus"] += 1
             continue
         used = used_prob(market, p, q) if adjust else p      # issue #106: capped at the market consensus + 0.05
-        entry = consensus_entry(book, pricing, s, used, p, src)
+        entry = consensus_entry(book, pricing, s, used, p, src,
+                                MIN_PRICE_BOOKS_MODEL if src == "model" else MIN_PRICE_BOOKS)
         if entry is None:
             reasons["fewer than 2 bookmakers price this leg"] += 1
             continue
@@ -416,7 +422,7 @@ def extra_market_legs(event: dict, books: dict, model: dict | None,
                 reasons["model below the market"] += 1
                 continue
             used = used_prob(market, float(mp), q) if adjust else float(mp)   # issue #106: shrunk, then capped
-            entry = consensus_entry(book, pricing, s, used, float(mp), "model")
+            entry = consensus_entry(book, pricing, s, used, float(mp), "model", MIN_PRICE_BOOKS_MODEL)
             if entry is None:
                 reasons["fewer than 2 bookmakers price this leg"] += 1
                 continue
@@ -713,21 +719,29 @@ def select(cands: list[dict], limit: int | None = None, blocked_events: set | No
     return out
 
 
-# Owner request 2026-11-30: one 0-10 rating per parlay, the "Doyen Score". It sums up what the
-# algorithm thinks of the parlay: 60% how likely it is to win (estimated hit chance, 20% -> 0 and
-# 65% -> full marks) and 40% its value at the typical price (Doyen's probability x typical odds - 1,
-# -10% -> 0 and +10% -> full marks). Computed from the numbers published with the card; never edited.
+# Owner request 2026-11-30: one 0-10 rating per parlay, the "Doyen Score": 60% how likely it is to
+# win and 40% its value at the typical price. Rescaled 2026-12-01 (owner: a sensible 3-leg parlay should
+# not read as a long shot): likelihood is judged against what is realistic for the parlay's size
+# (SCORE_HIT_RANGE: hit chance that scores 0 -> full marks), and value runs from -15% (0) to +5% (full
+# marks), because the typical price includes the sportsbooks' margin. Never edited after publication.
+SCORE_HIT_RANGE = {2: (0.30, 0.62), 3: (0.18, 0.50), 4: (0.10, 0.35), 5: (0.06, 0.25)}
+SCORE_EV_RANGE = (-0.15, 0.05)
 SCORE_NAME = "Doyen Score"
 SCORE_TIERS = ((9.0, "Elite"), (8.0, "Strong"), (7.0, "Good"), (5.5, "Fair"), (0.0, "Risky"))   # stricter, owner 2026-11-30
 
 
-def doyen_score(hit, ev) -> float | None:
+def doyen_score(hit, ev, n_legs=None) -> float | None:
     try:
         hit, ev = float(hit), float(ev)
     except (TypeError, ValueError):
         return None
-    h = min(1.0, max(0.0, (hit - 0.20) / 0.45))
-    v = min(1.0, max(0.0, (ev + 0.10) / 0.20))
+    try:
+        lo, hi = SCORE_HIT_RANGE.get(int(n_legs), SCORE_HIT_RANGE[2])
+    except (TypeError, ValueError):
+        lo, hi = SCORE_HIT_RANGE[2]
+    elo, ehi = SCORE_EV_RANGE
+    h = min(1.0, max(0.0, (hit - lo) / (hi - lo)))
+    v = min(1.0, max(0.0, (ev - elo) / (ehi - elo)))
     return round(10 * (0.6 * h + 0.4 * v), 1)
 
 
@@ -751,8 +765,8 @@ def card(c: dict, day: str, preview: bool = False) -> dict:
             "stake": DEFAULT_STAKE, "gross_payout": str(parlays.gross_payout(DEFAULT_STAKE, odds)),
             "est_hit_chance": round(c["joint_prob"], 4), "est_hit_chance_label": "Model estimate, unvalidated",
             "estimated_ev": round(c["estimated_ev"], 4), "size": size_bucket(len(legs)),
-            "doyen_score": doyen_score(c["joint_prob"], c["estimated_ev"]),
-            "doyen_label": score_label(doyen_score(c["joint_prob"], c["estimated_ev"])),
+            "doyen_score": doyen_score(c["joint_prob"], c["estimated_ev"], len(legs)),
+            "doyen_label": score_label(doyen_score(c["joint_prob"], c["estimated_ev"], len(legs))),
             "min_odds": min_odds(len(legs)),
             "legs": [{"event_id": x["event_id"], "sport": x["sport"], "league": x["league"], "title": x["title"],
                       "market": x["market"], "market_label": MARKET_LABELS.get(x["market"], x["market"]),
@@ -825,7 +839,7 @@ def leg_why(con, leg: dict) -> list[str]:
     out = []
     q, nb = leg.get("market_prob"), leg.get("price_books")
     if isinstance(q, (int, float)):
-        out.append(f"{nb} sportsbooks: {round(q * 100)}% likely" if nb else f"Market: {round(q * 100)}% likely")
+        out.append(f"{nb} sportsbook{'s' if nb != 1 else ''}: {round(q * 100)}% likely" if nb else f"Market: {round(q * 100)}% likely")
     raw = leg.get("raw_prob")
     if leg.get("prob_source") == "model" and isinstance(raw, (int, float)):
         out.append(f"Doyen's model: {round(raw * 100)}%")
@@ -921,7 +935,8 @@ def card_problem(rec, now: datetime, day: str | None = None, preview: bool = Fal
         if at >= start:
             return "leg price read after the start"
         nb = parlays._num(leg.get("price_books"))
-        if nb is None or nb < MIN_PRICE_BOOKS:
+        need = MIN_PRICE_BOOKS_MODEL if leg.get("prob_source") == "model" else MIN_PRICE_BOOKS
+        if nb is None or nb < need:
             return "leg price from fewer than 2 bookmakers"
         prices.append(p)
     odds = parlays._num(rec.get("estimated_odds"))
@@ -1209,8 +1224,10 @@ def ledger_rows(con, path=None, day: str | None = None) -> list[dict]:
                         "gross_payout": str(parlays.gross_payout(stake, settled if st == "won" and settled else odds)),
                         "est_hit_chance": float(r["est_hit_chance"]) if r.get("est_hit_chance") else None,
                         "estimated_ev": float(r["estimated_ev"]) if r.get("estimated_ev") else None,
-                        "doyen_score": doyen_score(r.get("est_hit_chance") or None, r.get("estimated_ev") or None),
-                        "doyen_label": score_label(doyen_score(r.get("est_hit_chance") or None, r.get("estimated_ev") or None)),
+                        "doyen_score": doyen_score(r.get("est_hit_chance") or None, r.get("estimated_ev") or None,
+                                                   r.get("n_legs") or len(legs)),
+                        "doyen_label": score_label(doyen_score(r.get("est_hit_chance") or None, r.get("estimated_ev") or None,
+                                                               r.get("n_legs") or len(legs))),
                         "result": st, "paper_pl": str(parlays._money(pl)), "_order": i,
                         **({"settled_odds": settled} if st == "won" and settled is not None
                            and abs(settled - float(odds)) > 1e-9 else {}),

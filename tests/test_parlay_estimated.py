@@ -101,10 +101,11 @@ def test_a_leg_below_its_probability_bar_is_still_a_candidate():
     assert why is None and leg["books"][pe.CONSENSUS]["value"] < 0
 
 
-def test_a_leg_needs_at_least_two_bookmakers():
+def test_a_model_leg_may_use_one_bookmaker_a_market_only_leg_may_not():
     one = {("ML", None): {"Bet365": {"home": 2.0, "away": 1.85}}}
-    assert pe.legs_for_event(_event(1), one, {("ML", "home"): 0.52, ("ML", "away"): 0.48}) == (
-        None, "fewer than 2 bookmakers price this leg")
+    # Owner 2026-12-01: Doyen's model (agreeing with the price) may back a one-sportsbook leg.
+    leg, why = pe.legs_for_event(_event(1), one, {("ML", "home"): 0.49, ("ML", "away"): 0.51})
+    assert why is None and leg["books"][pe.CONSENSUS]["n_books"] == 1 and leg["prob_source"] == "model"
     # No model (tennis): one bookmaker alone gives no consensus either.
     assert pe.legs_for_event(_event(1, "tennis", "TENNIS:ATP"), one, None) == (
         None, "no model probability and no 2-bookmaker consensus")
@@ -344,7 +345,9 @@ ECASES = [
     ("yesterday", lambda r: r.update(date="2026-11-12"), "not today's parlay"),
     # Issue #112: a card is priced at the typical odds, from at least 2 bookmakers per leg.
     ("one bookmaker's price", lambda r: r.update(price_basis=None, bookmaker="BookA"), "not priced at the typical odds"),
-    ("leg from one bookmaker", _leg_set(0, "price_books", 1), "leg price from fewer than 2 bookmakers"),
+    ("market-only leg from one bookmaker", lambda r: (r["legs"][0].update(price_books=1, prob_source="market_consensus")),
+     "leg price from fewer than 2 bookmakers"),
+    ("model leg from one bookmaker", lambda r: r["legs"][0].update(price_books=1, prob_source="model"), None),
     ("leg without a book count", _leg_set(0, "price_books", None), "leg price from fewer than 2 bookmakers"),
     ("below the size's minimum odds", lambda r: r.update(**ecard(prices=[1.4, 1.5])),
      "combined odds below the minimum for its size"),

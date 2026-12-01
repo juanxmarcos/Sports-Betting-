@@ -181,9 +181,10 @@ def test_extra_market_leg_needs_a_model_probability_and_a_half_line():
     assert {"Over 2.5 goals", "Arsenal or draw", "Arsenal (draw no bet)"} <= texts
     cands, why = pe.candidate_legs(ev, books, full)
     assert why is None and len({(x["market"], x.get("line")) for x in cands}) == len(cands)   # best per market/line
-    # Issue #112: a leg priced by one bookmaker only gets no typical price, so no leg.
+    # Owner 2026-12-01: these legs are model-backed, so one bookmaker's price (e.g. ESPN's Bet365 DC) is enough.
     one = {**books, ("DC", None): {"Bet365": {"HD": 1.33, "DA": 1.95, "HA": 1.30}}}
-    assert not any(x["market"] == "DC" for x in pe.extra_market_legs(ev, one, full)[0])
+    dc = [x for x in pe.extra_market_legs(ev, one, full)[0] if x["market"] == "DC"]
+    assert dc and all(x["books"][pe.CONSENSUS]["n_books"] == 1 for x in dc)
 
 
 def test_leg_texts():

@@ -9,8 +9,12 @@ from tests.test_parlay_history import NOW, _card, _data, _rec, _run, needs_node
 
 
 def test_score_formula_and_tiers():
-    assert pe.doyen_score(0.65, 0.10) == 10.0 and pe.doyen_score(0.20, -0.10) == 0.0
-    assert pe.doyen_score(0.4389, 0.0343) == 5.9            # 0.6 x 0.531 + 0.4 x 0.672
+    assert pe.doyen_score(0.62, 0.05, 2) == 10.0 and pe.doyen_score(0.30, -0.15, 2) == 0.0
+    assert pe.doyen_score(0.50, 0.05, 3) == 10.0 and pe.doyen_score(0.18, -0.15, 3) == 0.0
+    # 2026-12-01: a 45% three-leg parlay is judged as a three-leg parlay, not against a 2-leg bar
+    assert pe.doyen_score(0.4518, -0.1286, 3) == 5.5        # 0.6 x 0.849 + 0.4 x 0.107
+    assert pe.doyen_score(0.4518, -0.1286, 3) > pe.doyen_score(0.4518, -0.1286, 2)
+    assert pe.doyen_score(0.5, 0.0) == pe.doyen_score(0.5, 0.0, 2)        # unknown size: the 2-leg range
     assert pe.doyen_score(0.9, 0.5) == 10.0 and pe.doyen_score(0.05, -0.5) == 0.0   # clamped
     assert pe.doyen_score(None, 0.1) is None and pe.doyen_score("", 0.1) is None
     assert [pe.score_label(x) for x in (9.2, 8.4, 7.0, 6.5, 5.5, 4)] == ["Elite", "Strong", "Good", "Fair", "Fair", "Risky"]
@@ -22,7 +26,7 @@ def test_card_carries_the_score_from_its_own_numbers():
     legs = [_pool_leg(1, {"B": (1.5, 0.7)}), _pool_leg(2, {"B": (1.6, 0.66)})]
     c = pe.combo(legs)
     rec = pe.card(c, "2026-11-13")
-    assert rec["doyen_score"] == pe.doyen_score(c["joint_prob"], c["estimated_ev"])
+    assert rec["doyen_score"] == pe.doyen_score(c["joint_prob"], c["estimated_ev"], 2)
     assert rec["doyen_label"] == pe.score_label(rec["doyen_score"])
 
 

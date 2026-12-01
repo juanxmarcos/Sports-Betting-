@@ -70,10 +70,11 @@ def test_future_scoreboards_fill_the_odds_table_and_the_previews(con, monkeypatc
         cov = p["coverage"]
         assert cov["events_today"] == 2 and cov["events_with_fresh_prices"] == 2
         assert cov["by_sport"] == {"nba": {"events": 2, "with_prices": 2}}
-        # Issue #112: a leg needs a typical price from at least 2 bookmakers; the ESPN scoreboard
-        # carries one (DraftKings), so these games are covered but give no parlay. Never one book's price.
-        assert p["recommendations"] == []
-        assert cov["excluded"] == {"fewer than 2 bookmakers price this leg": 2}
+        # Owner 2026-12-01: a leg backed by Doyen's model may be priced by one sportsbook, so the ESPN
+        # scoreboard's DraftKings line is enough; every such leg is model-backed and says so.
+        assert all(l["prob_source"] == "model" and l["price_books"] >= 1
+                   for r in p["recommendations"] for l in r["legs"])
+        assert "fewer than 2 bookmakers price this leg" not in cov["excluded"]
 
 
 def test_inserting_again_never_rewrites_a_stored_quote(con, monkeypatch):

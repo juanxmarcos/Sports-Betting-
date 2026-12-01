@@ -100,10 +100,10 @@ def test_kept_screens_minimum_odds_and_two_bookmakers(con):
     _game(con, 3, home_price=2.40, model_home=0.62)       # model 0.62 vs market ~0.45: disagreement > 0.12
     _game(con, 4, at=NOW - timedelta(hours=16))           # priced yesterday (New York): not same-day
     _game(con, 5, hours=-1)                               # already started
-    _game(con, 6, books=("Bet365",))                      # one bookmaker: no typical price
+    _game(con, 6, books=("Bet365",))                      # one bookmaker, model-backed: allowed (owner 2026-12-01)
     con.commit()
     s = sl.publish(con, NOW)
-    assert s["published"] == 0
+    assert s["published"] == 1
     assert s["excluded"].get("typical odds below 1.60") == 1
 
 
