@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-02
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Wed 02 Dec 09:04 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 02 Dec 12:53 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 186 |
+| Events discovered | 179 |
 | Events with fresh odds | 131 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 103 |
-| Markets evaluated | 874 |
-| Events passing all rules | 10 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 40 |
+| Markets evaluated | 520 |
+| Events passing all rules | 3 |
 | Published today | **5** |
 | Highest estimated EV | +4.0% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -142,9 +142,7 @@ Sources:
 price (1.84). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · neutral] Heavy's 2 Dec 2026 Nuggets injury report (released 1 Dec) lists Christian Braun questionable (illness) and Spencer Jones out (left thumb sprain) for the 2 Dec game at Philadelphia; Whitmore, Hopkins and Holmes II out on G League assignment; no Jokic or Murray designation listed. ([source](https://heavy.com/sports/nba/denver-nuggets/injury-report-vs-76ers-december-2/), 2026-12-02T14:03:58+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -189,6 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Heerenveen v Cambuur (N1) | 1X2 A | 5.50 Unibet | 21.0% | +15.6% | +15.6% | ok |
+| Barcelona v Celta (SP1) | 1X2 A | 23.00 Unibet | 4.7% | +7.4% | +7.4% | odds outside range |
+| Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.3% | +6.9% | +6.9% | odds outside range |
+| Willem II v Feyenoord (N1) | 1X2 H | 15.00 Unibet | 7.1% | +6.8% | +6.8% | odds outside range |
+| Villarreal v Sociedad (SP1) | 1X2 A | 4.36 1xBet | 24.1% | +4.9% | +4.9% | ok |
+| Man United v Coventry (E0) | 1X2 A | 6.57 1xBet | 15.8% | +3.6% | +3.6% | odds outside range |
+| Getafe v Valencia (SP1) | 1X2 D | 3.16 1xBet | 32.6% | +3.1% | +3.1% | ok |
+| For Sittard v Zwolle (N1) | 1X2 A | 3.40 Unibet | 30.2% | +2.7% | +2.7% | EV below threshold |
+| Newcastle v Sunderland (E0) | 1X2 H | 1.92 1xBet | 53.5% | +2.6% | +2.6% | EV below threshold |
+| Ath Madrid v Betis (SP1) | 1X2 A | 5.18 1xBet | 19.8% | +2.6% | +2.6% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

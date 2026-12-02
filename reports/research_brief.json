@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T14:03:22+00:00",
+  "generated": "2026-12-02T17:55:17+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -80,41 +80,6 @@
   ],
   "upcoming_events": [
     {
-      "event_id": "tennis:WTA:20261202:186865",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-02T14:30:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261202:186911",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-02T15:30:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261202:186905",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-02T15:30:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261202:186914",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-02T17:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261202:186912",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-02T17:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
       "event_id": "football:SP1:20261202:sociedad:real-madrid",
       "league": "SP1",
       "kickoff_utc": "2026-12-02T18:00:00+00:00",
@@ -123,6 +88,13 @@
     },
     {
       "event_id": "tennis:WTA:20261202:186873",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-02T18:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261202:186914",
       "league": "TENNIS:WTA",
       "kickoff_utc": "2026-12-02T18:00:00+00:00",
       "home": "TBD",
@@ -318,34 +290,6 @@
       "away": "Minnesota Timberwolves"
     },
     {
-      "event_id": "tennis:WTA:20261203:186863",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T05:00:00+00:00",
-      "home": "Clara Burel",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186861",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T05:00:00+00:00",
-      "home": "Weronika Falkowska",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186857",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T05:00:00+00:00",
-      "home": "Aliona Falei",
-      "away": "Elsa Jacquemot"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186874",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T05:00:00+00:00",
-      "home": "Mina Hodzic",
-      "away": "Oceane Dodin"
-    },
-    {
       "event_id": "tennis:WTA:20261203:186913",
       "league": "TENNIS:WTA",
       "kickoff_utc": "2026-12-03T05:00:00+00:00",
@@ -372,6 +316,34 @@
       "kickoff_utc": "2026-12-03T05:00:00+00:00",
       "home": "Darja Semenistaja",
       "away": "Fernanda Labrana"
+    },
+    {
+      "event_id": "tennis:WTA:20261203:186861",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-03T10:00:00+00:00",
+      "home": "Weronika Falkowska",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261203:186874",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-03T12:00:00+00:00",
+      "home": "Mina Hodzic",
+      "away": "Oceane Dodin"
+    },
+    {
+      "event_id": "tennis:WTA:20261203:186863",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-03T18:00:00+00:00",
+      "home": "Clara Burel",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261203:186857",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-03T19:30:00+00:00",
+      "home": "Aliona Falei",
+      "away": "Elsa Jacquemot"
     },
     {
       "event_id": "football:E0:20261203:tottenham:fulham",
