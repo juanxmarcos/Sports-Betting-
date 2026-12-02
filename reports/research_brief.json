@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-02T08:18:30+00:00",
+  "generated": "2026-12-02T14:03:22+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,27 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261202:186866",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-02T09:30:00+00:00",
-      "home": "Mariam Bolkvadze",
-      "away": "Veronika Podrez"
-    },
-    {
-      "event_id": "tennis:WTA:20261202:186870",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-02T11:00:00+00:00",
-      "home": "Diana Martynov",
-      "away": "Katarina Zavatska"
-    },
-    {
-      "event_id": "tennis:WTA:20261202:186859",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-02T13:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
     {
       "event_id": "tennis:WTA:20261202:186865",
       "league": "TENNIS:WTA",

@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-02
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Wed 02 Dec 03:16 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 02 Dec 09:04 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -142,7 +142,9 @@ Sources:
 price (1.84). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · neutral] Heavy's 2 Dec 2026 Nuggets injury report (released 1 Dec) lists Christian Braun questionable (illness) and Spencer Jones out (left thumb sprain) for the 2 Dec game at Philadelphia; Whitmore, Hopkins and Holmes II out on G League assignment; no Jokic or Murray designation listed. ([source](https://heavy.com/sports/nba/denver-nuggets/injury-report-vs-76ers-december-2/), 2026-12-02T14:03:58+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +189,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Heerenveen v Cambuur (N1) | 1X2 A | 5.50 Unibet | 21.0% | +15.6% | +15.6% | ok |
-| Barcelona v Celta (SP1) | 1X2 A | 23.00 Unibet | 4.7% | +7.4% | +7.4% | odds outside range |
-| Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.3% | +6.9% | +6.9% | odds outside range |
-| Willem II v Feyenoord (N1) | 1X2 H | 15.00 Unibet | 7.1% | +6.8% | +6.8% | odds outside range |
-| Villarreal v Sociedad (SP1) | 1X2 A | 4.36 1xBet | 24.1% | +4.9% | +4.9% | ok |
-| Paris FC v Le Mans (F1) | 1X2 A | 7.50 LeoVegas | 13.9% | +4.0% | +4.0% | odds outside range |
-| Man United v Coventry (E0) | 1X2 A | 6.57 1xBet | 15.8% | +3.6% | +3.6% | odds outside range |
-| Chelsea v Crystal Palace (E0) | 1X2 D | 4.80 Unibet | 21.6% | +3.5% | +3.5% | ok |
-| Man City v Leeds (E0) | 1X2 A | 5.30 Unibet | 19.5% | +3.3% | +3.3% | ok |
-| Marseille v Nice (F1) | 1X2 A | 3.85 LeoVegas | 26.8% | +3.3% | +3.3% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
