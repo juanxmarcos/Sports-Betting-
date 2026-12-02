@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-01T14:30:19+00:00",
- "date": "2026-12-01",
+ "generated": "2026-12-02T08:16:43+00:00",
+ "date": "2026-12-02",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
  "price_kind": "computed_product_not_a_quote",
@@ -15,73 +15,129 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 24,
+  "events_today": 37,
   "by_sport": {
    "nba": {
-    "events": 8,
-    "fresh_prices": 8,
-    "stored_model": 8,
-    "events_with_candidate_legs": 6
+    "events": 11,
+    "fresh_prices": 11,
+    "stored_model": 11,
+    "events_with_candidate_legs": 10
    },
    "soccer": {
-    "events": 1,
-    "fresh_prices": 1,
-    "stored_model": 1,
-    "events_with_candidate_legs": 1
+    "events": 16,
+    "fresh_prices": 16,
+    "stored_model": 16,
+    "events_with_candidate_legs": 15
    },
    "tennis": {
-    "events": 15
+    "events": 10
    }
   },
-  "candidate_legs": 12,
-  "events_with_candidate_legs": 7,
-  "pool_legs": 3,
+  "candidate_legs": 31,
+  "events_with_candidate_legs": 25,
+  "pool_legs": 6,
   "excluded": {
-   "event: model and market disagree strongly": 2,
-   "event: no fresh result-market prices": 15,
-   "leg: no bookmaker at or above fair value": 4
+   "event: model and market disagree strongly": 1,
+   "event: no fresh result-market prices": 10,
+   "event: probability outside research band": 1,
+   "leg: no bookmaker at or above fair value": 19
   }
  },
  "search": {
-  "evaluated": 0,
+  "evaluated": 7,
   "by_size": {
-   "2": 0,
-   "3": 0,
+   "2": 6,
+   "3": 1,
    "4": 0,
    "5": 0,
    "6": 0
   },
   "passing_by_size": {
-   "2": 0,
-   "3": 0,
+   "2": 4,
+   "3": 1,
    "4": 0,
    "5": 0,
    "6": 0
   },
-  "rejected_linked": 0,
+  "rejected_linked": 2,
   "truncated": false,
-  "bookmakers": 0
+  "bookmakers": 4
  },
- "candidates_found": 0,
- "shortlist": [],
+ "candidates_found": 5,
+ "shortlist": [
+  {
+   "id": "pc-56f64cb5208f",
+   "bookmaker": "1xBet",
+   "n_legs": 3,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 6.0362,
+   "joint_prob_independent": 0.174292,
+   "computed_ev": 0.052064,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:SP1:20261202:sociedad:real-madrid",
+     "sport": "soccer",
+     "league": "SP1",
+     "title": "Sociedad v Real Madrid",
+     "market": "1X2",
+     "selection": "A",
+     "start_utc": "2026-12-02T18:00:00+00:00",
+     "price": 1.45,
+     "fair_prob_ex_book": 0.702394,
+     "model_prob": 0.631769,
+     "odds_updated": "2026-12-02T08:18:06+00:00"
+    },
+    {
+     "event_id": "football:E0:20261202:liverpool:sunderland",
+     "sport": "soccer",
+     "league": "E0",
+     "title": "Liverpool v Sunderland",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-02T19:30:00+00:00",
+     "price": 1.33,
+     "fair_prob_ex_book": 0.755859,
+     "model_prob": 0.652222,
+     "odds_updated": "2026-12-02T08:18:06+00:00"
+    },
+    {
+     "event_id": "nba:NBA:20261203:401910085",
+     "sport": "nba",
+     "league": "NBA",
+     "title": "Atlanta Hawks v Indiana Pacers",
+     "market": "ML",
+     "selection": "away",
+     "start_utc": "2026-12-03T01:00:00+00:00",
+     "price": 3.13,
+     "fair_prob_ex_book": 0.328289,
+     "model_prob": 0.269934,
+     "odds_updated": "2026-12-02T08:18:06+00:00"
+    }
+   ]
+  }
+ ],
  "baseline_straight_picks": {
-  "straight_picks_seen": 0,
-  "usable_legs_today": 0,
-  "combinations_checked": 0,
-  "passed_leg_screens": 0
+  "straight_picks_seen": 5,
+  "usable_legs_today": 5,
+  "combinations_checked": 26,
+  "passed_leg_screens": 2
  },
  "quota": {
-  "at": "2026-12-01T14:31:05+00:00",
-  "credits_spent_last_run": 0,
-  "credits_remaining": "485"
+  "at": "2026-12-02T08:18:04+00:00",
+  "credits_spent_last_run": 7,
+  "credits_remaining": "478"
  },
- "ledger_rows_added": 0,
+ "ledger_rows_added": 1,
  "shadow_settlement": {
-  "rows": 11,
+  "rows": 12,
   "won": 2,
   "lost": 9,
   "void": 0,
-  "open": 0,
+  "open": 1,
   "expected_wins_settled": 2.686,
   "by_legs": {
    "2": {
@@ -94,12 +150,11 @@
     "won": 0,
     "lost": 1,
     "void": 0,
-    "open": 0
+    "open": 1
    }
   }
  },
  "why_not_3_to_5": [
-  "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]
