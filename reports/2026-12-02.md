@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-02
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Wed 02 Dec 12:53 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 02 Dec 17:41 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 179 |
-| Events with fresh odds | 131 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 40 |
-| Markets evaluated | 520 |
-| Events passing all rules | 3 |
+| Events discovered | 166 |
+| Events with fresh odds | 116 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 65 |
+| Markets evaluated | 713 |
+| Events passing all rules | 8 |
 | Published today | **5** |
 | Highest estimated EV | +4.0% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Heerenveen v Cambuur (N1) | 1X2 A | 5.50 Unibet | 21.0% | +15.6% | +15.6% | ok |
+| Heerenveen v Cambuur (N1) | 1X2 A | 5.50 Unibet | 20.9% | +14.9% | +14.9% | ok |
+| Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.4% | +8.5% | +8.5% | odds outside range |
 | Barcelona v Celta (SP1) | 1X2 A | 23.00 Unibet | 4.7% | +7.4% | +7.4% | odds outside range |
-| Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.3% | +6.9% | +6.9% | odds outside range |
-| Willem II v Feyenoord (N1) | 1X2 H | 15.00 Unibet | 7.1% | +6.8% | +6.8% | odds outside range |
+| Man United v Coventry (E0) | 1X2 A | 6.21 1xBet | 16.9% | +5.1% | +5.1% | odds outside range |
 | Villarreal v Sociedad (SP1) | 1X2 A | 4.36 1xBet | 24.1% | +4.9% | +4.9% | ok |
-| Man United v Coventry (E0) | 1X2 A | 6.57 1xBet | 15.8% | +3.6% | +3.6% | odds outside range |
+| Tottenham v Arsenal (E0) | 1X2 A | 2.14 Betfair Exchange | 49.7% | +3.4% | +3.4% | ok |
+| Chelsea v Liverpool (E0) | 1X2 A | 2.17 1xBet | 47.7% | +3.4% | +3.4% | ok |
+| Newcastle v Sunderland (E0) | 1X2 H | 1.85 GTbets | 55.8% | +3.2% | +3.2% | ok |
 | Getafe v Valencia (SP1) | 1X2 D | 3.16 1xBet | 32.6% | +3.1% | +3.1% | ok |
 | For Sittard v Zwolle (N1) | 1X2 A | 3.40 Unibet | 30.2% | +2.7% | +2.7% | EV below threshold |
-| Newcastle v Sunderland (E0) | 1X2 H | 1.92 1xBet | 53.5% | +2.6% | +2.6% | EV below threshold |
-| Ath Madrid v Betis (SP1) | 1X2 A | 5.18 1xBet | 19.8% | +2.6% | +2.6% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -220,8 +220,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 97 · W 36 / L 60 / P 1 ·
-profit -19.39u · yield -20.0%
-(95% CI -41.0% to +3.3%) ·
-avg CLV +0.2% · max drawdown 20.28u.
-*Only 97 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+Settled 101 · W 38 / L 62 / P 1 ·
+profit -19.89u · yield -19.7%
+(95% CI -41.4% to +2.1%) ·
+avg CLV +0.1% · max drawdown 20.28u.
+*Only 101 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
