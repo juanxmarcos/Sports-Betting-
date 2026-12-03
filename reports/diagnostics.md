@@ -1,4 +1,4 @@
-# Sports Betting Doyen — diagnostics (2026-12-03 12:56 UTC)
+# Sports Betting Doyen — diagnostics (2026-12-03 14:03 UTC)
 
 ## Opportunity funnel (next 7 days)
 
@@ -14,14 +14,14 @@
   - market rejections: EV below threshold (46), too few bookmakers (32), odds outside range (2)
   - primary blocker per event: no bookmaker prices yet (11), prices are in line with the sharp market (3), only stale prices available (2), qualified (2), too few bookmakers price these markets (1), value only at long odds outside the allowed range (1)
 
-**TENNIS**: events discovered 22 → complete history 5 → valid forecast 22 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
-  - primary blocker per event: no bookmaker prices yet (22)
+**TENNIS**: events discovered 21 → complete history 4 → valid forecast 21 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
+  - primary blocker per event: no bookmaker prices yet (21)
 
 ## Odds freshness (events in next 48h)
 
-- soccer: {'events_with_odds': 103, 'median_odds_age_h': 0.0, 'median_bookmakers': 18, 'share_3plus_books': 0.75}
-- nfl: {'events_with_odds': 14, 'median_odds_age_h': 0.0, 'median_bookmakers': 22.0, 'share_3plus_books': 1.0}
-- nba: {'events_with_odds': 13, 'median_odds_age_h': 0.0, 'median_bookmakers': 16, 'share_3plus_books': 0.54}
+- soccer: {'events_with_odds': 103, 'median_odds_age_h': 1.1, 'median_bookmakers': 18, 'share_3plus_books': 0.75}
+- nfl: {'events_with_odds': 14, 'median_odds_age_h': 1.1, 'median_bookmakers': 22.0, 'share_3plus_books': 1.0}
+- nba: {'events_with_odds': 13, 'median_odds_age_h': 1.1, 'median_bookmakers': 16, 'share_3plus_books': 0.54}
 - tennis: {'events_with_odds': 0, 'median_odds_age_h': None, 'median_bookmakers': None, 'share_3plus_books': None}
 
 ## The Odds API

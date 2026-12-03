@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-03
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 03 Dec 07:55 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 03 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -80,7 +80,9 @@ Sources:
 price (1.90). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Chiefs.com's official Week 13 report (2 Dec 2026) lists Chiefs G Trey Smith (ankle) and OL Jaylon Moore (ankle) as out, plus WR Jalen Royals out and OL Josh Ezeudu questionable, ahead of the 3 Dec game at the Rams; Mahomes, Kelce and Rice practiced fully Wednesday and the Rams list only OL Coleman Shelton (hamstring) as out. ([source](https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026), 2026-12-03T14:03:34+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -111,7 +113,9 @@ Sources:
 price (1.94). The
 model rates this outcome 8.3 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [interpretation · injury · supports] Sports Mole preview (30 Nov 2026) lists Tottenham attackers Savio, Mudryk, Mathys Tel, Xavi Simons and Odobert as out for the 3 Dec game v Fulham, with Bergvall (illness) a major doubt and Tosin a minor doubt; no suspensions; Fulham news not covered and the report is three days old. ([source](https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html), 2026-12-03T14:03:34+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +191,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Heerenveen v Cambuur (N1) | 1X2 A | 5.50 Unibet | 20.9% | +14.9% | +14.9% | ok |
-| Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.4% | +8.5% | +8.5% | odds outside range |
-| Chelsea v Liverpool (E0) | 1X2 A | 2.17 1xBet | 47.4% | +2.8% | +2.8% | EV below threshold |
-| For Sittard v Zwolle (N1) | 1X2 A | 3.40 Unibet | 30.2% | +2.7% | +2.7% | EV below threshold |
-| AZ Alkmaar v PSV Eindhoven (N1) | 1X2 A | 2.33 1xBet | 43.9% | +2.4% | +2.4% | EV below threshold |
-| Sparta Rotterdam v Nijmegen (N1) | 1X2 A | 2.20 Unibet | 46.4% | +2.2% | +2.2% | EV below threshold |
-| Tottenham v Arsenal (E0) | 1X2 D | 3.65 1xBet | 27.9% | +1.7% | +1.7% | EV below threshold |
-| Leeds v Ipswich (E0) | 1X2 H | 1.51 1xBet | 67.3% | +1.7% | +1.7% | EV below threshold |
-| Man United v Coventry (E0) | 1X2 D | 5.00 LeoVegas | 20.3% | +1.6% | +1.6% | EV below threshold |
-| Brentford v Man City (E0) | 1X2 H | 3.58 1xBet | 28.2% | +1.0% | +1.0% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

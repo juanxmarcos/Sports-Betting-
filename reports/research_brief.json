@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-03T12:56:59+00:00",
+  "generated": "2026-12-03T14:02:59+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,13 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261203:186874",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T13:00:00+00:00",
-      "home": "Mina Hodzic",
-      "away": "Oceane Dodin"
-    },
     {
       "event_id": "tennis:WTA:20261203:186913",
       "league": "TENNIS:WTA",
@@ -393,6 +386,20 @@
       "kickoff_utc": "2026-12-05T12:30:00+00:00",
       "home": "Watford",
       "away": "Millwall"
+    },
+    {
+      "event_id": "football:SP1:20261205:santander:la-coruna",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-05T13:00:00+00:00",
+      "home": "Santander",
+      "away": "La Coruna"
+    },
+    {
+      "event_id": "football:I1:20261205:monza:como",
+      "league": "I1",
+      "kickoff_utc": "2026-12-05T14:00:00+00:00",
+      "home": "Monza",
+      "away": "Como"
     }
   ]
 }
