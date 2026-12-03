@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-03T12:55:07+00:00",
+ "generated": "2026-12-03T21:52:57+00:00",
  "date": "2026-12-03",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,7 +15,7 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 15,
+  "events_today": 6,
   "by_sport": {
    "nba": {
     "events": 5,
@@ -28,22 +28,13 @@
     "fresh_prices": 1,
     "stored_model": 1,
     "events_with_candidate_legs": 1
-   },
-   "soccer": {
-    "events": 1,
-    "fresh_prices": 1,
-    "stored_model": 1
-   },
-   "tennis": {
-    "events": 8
    }
   },
   "candidate_legs": 6,
   "events_with_candidate_legs": 4,
   "pool_legs": 0,
   "excluded": {
-   "event: no fresh result-market prices": 10,
-   "event: probability outside research band": 1,
+   "event: no fresh result-market prices": 2,
    "leg: no bookmaker at or above fair value": 4
   }
  },
@@ -70,15 +61,15 @@
  "candidates_found": 0,
  "shortlist": [],
  "baseline_straight_picks": {
-  "straight_picks_seen": 5,
-  "usable_legs_today": 5,
-  "combinations_checked": 26,
+  "straight_picks_seen": 0,
+  "usable_legs_today": 0,
+  "combinations_checked": 0,
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-03T12:56:38+00:00",
-  "credits_spent_last_run": 7,
-  "credits_remaining": "463"
+  "at": "2026-12-03T21:55:18+00:00",
+  "credits_spent_last_run": 8,
+  "credits_remaining": "455"
  },
  "ledger_rows_added": 0,
  "shadow_settlement": {

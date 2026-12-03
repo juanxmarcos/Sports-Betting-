@@ -1,22 +1,7 @@
 {
-  "generated": "2026-12-03T14:02:59+00:00",
+  "generated": "2026-12-03T21:55:36+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "259047edd6662f37",
-      "event_id": "football:E0:20261203:tottenham:fulham",
-      "league": "E0",
-      "kickoff_utc": "2026-12-03T20:00:00+00:00",
-      "home": "Tottenham",
-      "away": "Fulham",
-      "market": "OU",
-      "selection": "under",
-      "line": 2.5,
-      "odds": 1.9091,
-      "bookmaker": "consensus",
-      "final_prob": 0.515125585530479,
-      "ev": -0.01657374466376249
-    },
     {
       "rec_id": "1a223624f3f45bc3",
       "event_id": "nba:NBA:20261204:401910086",
@@ -80,62 +65,6 @@
   ],
   "upcoming_events": [
     {
-      "event_id": "tennis:WTA:20261203:186913",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T15:00:00+00:00",
-      "home": "Miriana Tona",
-      "away": "Marie Vogt"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186910",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T15:00:00+00:00",
-      "home": "Diletta Cherubini",
-      "away": "Abigail Rencheli"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186908",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T15:00:00+00:00",
-      "home": "Mell Reasco Gonzalez",
-      "away": "Valeriya Strakhova"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186909",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T15:00:00+00:00",
-      "home": "Darja Semenistaja",
-      "away": "Fernanda Labrana"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186914",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T16:30:00+00:00",
-      "home": "Laura Pigossi",
-      "away": "Tatjana Maria"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186863",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T18:00:00+00:00",
-      "home": "Clara Burel",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261203:186857",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-03T19:30:00+00:00",
-      "home": "Aliona Falei",
-      "away": "Elsa Jacquemot"
-    },
-    {
-      "event_id": "football:E0:20261203:tottenham:fulham",
-      "league": "E0",
-      "kickoff_utc": "2026-12-03T20:00:00+00:00",
-      "home": "Tottenham",
-      "away": "Fulham"
-    },
-    {
       "event_id": "nba:NBA:20261204:401910085",
       "league": "NBA",
       "kickoff_utc": "2026-12-04T00:00:00+00:00",
@@ -192,34 +121,6 @@
       "away": "TBD"
     },
     {
-      "event_id": "tennis:WTA:20261204:186877",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-04T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261204:186878",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-04T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261204:186879",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-04T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261204:186880",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-04T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
       "event_id": "tennis:WTA:20261204:186915",
       "league": "TENNIS:WTA",
       "kickoff_utc": "2026-12-04T05:00:00+00:00",
@@ -248,11 +149,39 @@
       "away": "TBD"
     },
     {
+      "event_id": "tennis:WTA:20261204:186877",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-04T12:30:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261204:186878",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-04T15:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261204:186880",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-04T17:30:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
       "event_id": "football:N1:20261204:telstar:groningen",
       "league": "N1",
       "kickoff_utc": "2026-12-04T19:00:00+00:00",
       "home": "Telstar",
       "away": "Groningen"
+    },
+    {
+      "event_id": "tennis:WTA:20261204:186879",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-04T19:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
     },
     {
       "event_id": "football:D1:20261204:bayern-munich:paderborn",
@@ -400,6 +329,293 @@
       "kickoff_utc": "2026-12-05T14:00:00+00:00",
       "home": "Monza",
       "away": "Como"
+    },
+    {
+      "event_id": "football:D1:20261205:union-berlin:hamburg",
+      "league": "D1",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "home": "Union Berlin",
+      "away": "Hamburg"
+    },
+    {
+      "event_id": "football:D1:20261205:leverkusen:m-gladbach",
+      "league": "D1",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "home": "Leverkusen",
+      "away": "M'gladbach"
+    },
+    {
+      "event_id": "football:D1:20261205:augsburg:fc-koln",
+      "league": "D1",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "home": "Augsburg",
+      "away": "FC Koln"
+    },
+    {
+      "event_id": "football:D1:20261205:rb-leipzig:mainz",
+      "league": "D1",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "home": "RB Leipzig",
+      "away": "Mainz"
+    },
+    {
+      "event_id": "football:D1:20261205:freiburg:hoffenheim",
+      "league": "D1",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "home": "Freiburg",
+      "away": "Hoffenheim"
+    },
+    {
+      "event_id": "football:E0:20261205:bournemouth:hull",
+      "league": "E0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Bournemouth",
+      "away": "Hull"
+    },
+    {
+      "event_id": "football:E0:20261205:aston-villa:crystal-palace",
+      "league": "E0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Aston Villa",
+      "away": "Crystal Palace"
+    },
+    {
+      "event_id": "football:E0:20261205:leeds:ipswich",
+      "league": "E0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Leeds",
+      "away": "Ipswich"
+    },
+    {
+      "event_id": "football:E0:20261205:man-united:coventry",
+      "league": "E0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Man United",
+      "away": "Coventry"
+    },
+    {
+      "event_id": "football:E1:20261205:cardiff:lincoln",
+      "league": "E1",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Cardiff",
+      "away": "Lincoln"
+    },
+    {
+      "event_id": "football:E1:20261205:charlton:birmingham",
+      "league": "E1",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Charlton",
+      "away": "Birmingham"
+    },
+    {
+      "event_id": "football:E1:20261205:norwich:wrexham",
+      "league": "E1",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Norwich",
+      "away": "Wrexham"
+    },
+    {
+      "event_id": "football:E1:20261205:portsmouth:west-brom",
+      "league": "E1",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Portsmouth",
+      "away": "West Brom"
+    },
+    {
+      "event_id": "football:E1:20261205:stoke:qpr",
+      "league": "E1",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Stoke",
+      "away": "QPR"
+    },
+    {
+      "event_id": "football:E1:20261205:wolves:southampton",
+      "league": "E1",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Wolves",
+      "away": "Southampton"
+    },
+    {
+      "event_id": "football:SC0:20261205:aberdeen:dundee-united",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Aberdeen",
+      "away": "Dundee United"
+    },
+    {
+      "event_id": "football:SC0:20261205:celtic:st-johnstone",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Celtic",
+      "away": "St Johnstone"
+    },
+    {
+      "event_id": "football:SC0:20261205:dundee:falkirk",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Dundee",
+      "away": "Falkirk"
+    },
+    {
+      "event_id": "football:SC0:20261205:motherwell:kilmarnock",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Motherwell",
+      "away": "Kilmarnock"
+    },
+    {
+      "event_id": "football:SP1:20261205:vallecano:levante",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-05T15:15:00+00:00",
+      "home": "Vallecano",
+      "away": "Levante"
+    },
+    {
+      "event_id": "football:N1:20261205:willem-ii:feyenoord",
+      "league": "N1",
+      "kickoff_utc": "2026-12-05T15:30:00+00:00",
+      "home": "Willem II",
+      "away": "Feyenoord"
+    },
+    {
+      "event_id": "football:P1:20261205:nacional:benfica",
+      "league": "P1",
+      "kickoff_utc": "2026-12-05T15:30:00+00:00",
+      "home": "Nacional",
+      "away": "Benfica"
+    },
+    {
+      "event_id": "football:F1:20261205:lille:auxerre",
+      "league": "F1",
+      "kickoff_utc": "2026-12-05T16:15:00+00:00",
+      "home": "Lille",
+      "away": "Auxerre"
+    },
+    {
+      "event_id": "football:I1:20261205:frosinone:inter",
+      "league": "I1",
+      "kickoff_utc": "2026-12-05T17:00:00+00:00",
+      "home": "Frosinone",
+      "away": "Inter"
+    },
+    {
+      "event_id": "football:E0:20261205:nott-m-forest:brighton",
+      "league": "E0",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "home": "Nott'm Forest",
+      "away": "Brighton"
+    },
+    {
+      "event_id": "football:SP1:20261205:villarreal:sociedad",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "home": "Villarreal",
+      "away": "Sociedad"
+    },
+    {
+      "event_id": "football:D1:20261205:ein-frankfurt:werder-bremen",
+      "league": "D1",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "home": "Ein Frankfurt",
+      "away": "Werder Bremen"
+    },
+    {
+      "event_id": "football:SC0:20261205:st-mirren:hearts",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "home": "St Mirren",
+      "away": "Hearts"
+    },
+    {
+      "event_id": "football:INT:fifa.friendly:20261205:401930339",
+      "league": "INT:fifa.friendly",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "home": "England",
+      "away": "Ukraine"
+    },
+    {
+      "event_id": "football:N1:20261205:sparta-rotterdam:nijmegen",
+      "league": "N1",
+      "kickoff_utc": "2026-12-05T17:45:00+00:00",
+      "home": "Sparta Rotterdam",
+      "away": "Nijmegen"
+    },
+    {
+      "event_id": "football:P1:20261205:santa-clara:porto",
+      "league": "P1",
+      "kickoff_utc": "2026-12-05T18:00:00+00:00",
+      "home": "Santa Clara",
+      "away": "Porto"
+    },
+    {
+      "event_id": "football:N1:20261205:az-alkmaar:psv-eindhoven",
+      "league": "N1",
+      "kickoff_utc": "2026-12-05T19:00:00+00:00",
+      "home": "AZ Alkmaar",
+      "away": "PSV Eindhoven"
+    },
+    {
+      "event_id": "football:I1:20261205:napoli:lecce",
+      "league": "I1",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "home": "Napoli",
+      "away": "Lecce"
+    },
+    {
+      "event_id": "football:F1:20261205:monaco:angers",
+      "league": "F1",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "home": "Monaco",
+      "away": "Angers"
+    },
+    {
+      "event_id": "football:F1:20261205:lens:le-havre",
+      "league": "F1",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "home": "Lens",
+      "away": "Le Havre"
+    },
+    {
+      "event_id": "football:F1:20261205:paris-fc:le-mans",
+      "league": "F1",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "home": "Paris FC",
+      "away": "Le Mans"
+    },
+    {
+      "event_id": "football:F1:20261205:strasbourg:lorient",
+      "league": "F1",
+      "kickoff_utc": "2026-12-05T19:45:00+00:00",
+      "home": "Strasbourg",
+      "away": "Lorient"
+    },
+    {
+      "event_id": "football:E0:20261205:brentford:man-city",
+      "league": "E0",
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "home": "Brentford",
+      "away": "Man City"
+    },
+    {
+      "event_id": "football:SP1:20261205:barcelona:celta",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "home": "Barcelona",
+      "away": "Celta"
+    },
+    {
+      "event_id": "football:N1:20261205:for-sittard:zwolle",
+      "league": "N1",
+      "kickoff_utc": "2026-12-05T20:00:00+00:00",
+      "home": "For Sittard",
+      "away": "Zwolle"
+    },
+    {
+      "event_id": "football:P1:20261205:sp-braga:arouca",
+      "league": "P1",
+      "kickoff_utc": "2026-12-05T20:30:00+00:00",
+      "home": "Sp Braga",
+      "away": "Arouca"
     }
   ]
 }

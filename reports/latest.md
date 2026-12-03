@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-03
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 03 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 03 Dec 16:52 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 155 |
-| Events with fresh odds | 106 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 40 |
-| Markets evaluated | 597 |
-| Events passing all rules | 5 |
+| Events discovered | 146 |
+| Events with fresh odds | 105 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 45 |
+| Markets evaluated | 628 |
+| Events passing all rules | 2 |
 | Published today | **5** |
 | Highest estimated EV | -1.7% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -80,9 +80,7 @@ Sources:
 price (1.90). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** 
-- [verified_fact · injury · against] Chiefs.com's official Week 13 report (2 Dec 2026) lists Chiefs G Trey Smith (ankle) and OL Jaylon Moore (ankle) as out, plus WR Jalen Royals out and OL Josh Ezeudu questionable, ahead of the 3 Dec game at the Rams; Mahomes, Kelce and Rice practiced fully Wednesday and the Rams list only OL Coleman Shelton (hamstring) as out. ([source](https://www.chiefs.com/news/week-13-injury-report-chiefs-vs-rams-2026), 2026-12-03T14:03:34+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -113,9 +111,7 @@ Sources:
 price (1.94). The
 model rates this outcome 8.3 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [interpretation · injury · supports] Sports Mole preview (30 Nov 2026) lists Tottenham attackers Savio, Mudryk, Mathys Tel, Xavi Simons and Odobert as out for the 3 Dec game v Fulham, with Bergvall (illness) a major doubt and Tosin a minor doubt; no suspensions; Fulham news not covered and the report is three days old. ([source](https://www.sportsmole.co.uk/football/spurs/injury-news/injuries-and-suspensions/savio-bergvall-tosin-latest-spurs-injury-suspension-list-vs-fulham_610189.html), 2026-12-03T14:03:34+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -191,6 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Elversberg v Stuttgart (D1) | 1X2 H | 3.95 Unibet | 27.1% | +6.9% | +6.9% | insufficient team history |
+| Freiburg v Hoffenheim (D1) | 1X2 H | 1.95 1xBet | 52.7% | +2.8% | +2.8% | EV below threshold |
+| Chelsea v Liverpool (E0) | 1X2 A | 2.17 1xBet | 47.4% | +2.8% | +2.8% | EV below threshold |
+| Bayern Munich v Paderborn (D1) | 1X2 H | 1.20 GTbets | 85.4% | +2.5% | +2.5% | insufficient team history |
+| For Sittard v Zwolle (N1) | 1X2 H | 2.23 1xBet | 45.8% | +2.2% | +2.2% | EV below threshold |
+| Schalke 04 v Dortmund (D1) | 1X2 A | 1.70 1xBet | 60.0% | +1.9% | +1.9% | insufficient team history |
+| Augsburg v FC Koln (D1) | 1X2 H | 2.12 Unibet | 48.0% | +1.8% | +1.8% | EV below threshold |
+| Tottenham v Arsenal (E0) | 1X2 D | 3.65 1xBet | 27.9% | +1.7% | +1.7% | EV below threshold |
+| Ajax v Utrecht (N1) | 1X2 H | 1.32 1xBet | 77.1% | +1.7% | +1.7% | EV below threshold |
+| Leeds v Ipswich (E0) | 1X2 H | 1.51 1xBet | 67.3% | +1.7% | +1.7% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -215,8 +221,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 102 · W 38 / L 63 / P 1 ·
-profit -20.89u · yield -20.5%
-(95% CI -42.4% to +0.4%) ·
+Settled 103 · W 39 / L 63 / P 1 ·
+profit -19.98u · yield -19.4%
+(95% CI -40.3% to +2.6%) ·
 avg CLV +0.1% · max drawdown 20.89u.
-*Only 102 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 103 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
