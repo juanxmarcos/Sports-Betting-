@@ -845,6 +845,25 @@
     return parts.length ? `<p class="small muted ph-note" data-behind-expectation>Behind expectation: ${esc(parts.join(", "))}.</p>` : "";
   }
 
+  // Owner request 2026-12-04: how often parlays win by Doyen Score label (settled parlays only).
+  function scoreTable(rows) {
+    const T = ["Elite", "Strong", "Good", "Fair", "Risky"];
+    const g = Object.fromEntries(T.map((t) => [t, { won: 0, lost: 0, open: 0, sum: 0, n: 0 }]));
+    for (const r of rows) {
+      const v = scoreOf(r);
+      if (v == null) continue;
+      const x = g[scoreLabel(v)];
+      if (r.result === "won") x.won++; else if (r.result === "lost") x.lost++; else if (!r.result || r.result === "open") x.open++; else continue;
+      x.sum += v; x.n++;
+    }
+    const used = T.filter((t) => g[t].n);
+    if (!used.length) return "";
+    const tier = { Elite: "hi", Strong: "hi", Good: "mid", Fair: "lo", Risky: "low" };
+    const body = used.map((t) => { const x = g[t], d = x.won + x.lost;
+      return `<tr data-score-tier="${esc(t)}"><th scope="row"><span class="spill ${tier[t]}"><i></i>${esc(t)}</span></th><td>${x.won}–${x.lost}</td><td><b>${d ? Math.round(x.won / d * 100) + "%" : "–"}</b></td><td>${(x.sum / x.n).toFixed(1)}</td><td>${x.open}</td></tr>`; }).join("");
+    return `<div class="card ph-rec"><table data-ph-by-score><caption class="sr">Parlays by Doyen Score</caption><thead><tr><th scope="col">Doyen Score</th><th scope="col">${lab("Won–lost", "W–L")}</th><th scope="col" title="Won ÷ (won + lost); open and void parlays excluded">${lab("Win rate", "Win")}</th><th scope="col" title="Average Doyen Score in this group">${lab("Avg score", "Avg")}</th><th scope="col">Open</th></tr></thead><tbody>${body}</tbody></table></div>
+      <p class="small muted" data-score-note>Win rate by Doyen Score label (9+ Elite, 8+ Strong, 7+ Good, 5.5+ Fair, below Risky). Higher labels should win more often; small samples swing a lot.</p>`;
+  }
   // Issue #57: every recorded parlay (ledger/estimated_parlays.csv), newest first, with its result.
   function parlayHistory() {
     const rows = (Array.isArray(S.data.parlay_history) ? S.data.parlay_history : [])
@@ -881,7 +900,7 @@
       <p class="small muted">Every estimated parlay Doyen recorded, newest first, at the price first shown: since 23 Nov 2026 the typical odds (product of each leg's median price across sportsbooks), before that the product of one bookmaker's single-game odds; never a bet-slip quote. Results come from final scores; paper P/L at the stake shown. A void or postponed game voids the whole parlay here; a pushed leg (draw no bet on a draw) counts at odds 1.00 and the rest stands. Nothing is edited or removed.</p>
       <p class="small muted" data-record-stake>Record uses $${PC.stake} paper stakes; the bet amount on the parlay cards is display-only.</p>
       ${line ? `<div class="brief"><span><b>${esc(line.replace(/^Estimated parlays record: /, "Record "))}</b></span><span class="dot"></span><span><b>${esc(R.open || 0)}</b> open · ${esc(R.void || 0)} void</span></div>` : ""}
-      ${trustLine()}${table}${table ? behindLine(R) + parlayNote(rows) : ""}
+      ${trustLine()}${table}${table ? behindLine(R) + parlayNote(rows) : ""}${scoreTable(rows)}
       ${list ? `<div class="ph-list">${list}</div>` : `<p class="small muted">No parlays recorded yet.</p>`}</section>`;
   }
 

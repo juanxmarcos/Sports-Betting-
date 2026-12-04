@@ -44,3 +44,18 @@ def test_open_card_shows_the_ring_and_history_shows_the_number():
     hist = _run({"data": _data([], history=[dict(_rec("pe-h", result="lost"), doyen_score=3.1)]),
                  "now": ph._iso(NOW), "hash": "#/history"})
     assert re.search(r'class="spill low" data-doyen-score="3.1"[^>]*><i></i>Doyen Score <b>3.1</b> Risky', hist)
+
+
+@needs_node
+def test_history_table_shows_win_rate_by_score_label():   # owner request 2026-12-04
+    def h(pid, res, sc):
+        return dict(_rec(pid, result=res), doyen_score=sc)
+    hist = [h("a", "won", 8.4), h("b", "lost", 8.1), h("c", "won", 8.9), h("d", "lost", 4.0),
+            h("e", "open", 4.2), h("f", "won", 6.0), h("g", "lost", 6.2), h("x", "lost", None)]
+    html = _run({"data": _data([], history=hist), "now": ph._iso(NOW), "hash": "#/history"})
+    assert "data-ph-by-score" in html
+    rows = dict(re.findall(r'data-score-tier="(\w+)">(.*?)</tr>', html))
+    assert set(rows) == {"Strong", "Fair", "Risky"}                       # empty tiers are left out
+    assert "<td>2–1</td><td><b>67%</b></td><td>8.5</td><td>0</td>" in rows["Strong"]
+    assert "<td>1–1</td><td><b>50%</b></td><td>6.1</td><td>0</td>" in rows["Fair"]
+    assert "<td>0–1</td><td><b>0%</b></td><td>4.1</td><td>1</td>" in rows["Risky"]
