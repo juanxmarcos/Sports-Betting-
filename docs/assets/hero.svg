@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 320" preserveAspectRatio="xMidYMid slice" role="img" aria-label="">
+  <!-- Original artwork for SB Doyen (2026-12-04): stadium glow, pitch lines and outlined balls. -->
+  <defs>
+    <radialGradient id="h-l" cx="18%" cy="0%" r="70%"><stop offset="0" stop-color="#84CC16" stop-opacity=".30"/><stop offset="1" stop-color="#84CC16" stop-opacity="0"/></radialGradient>
+    <radialGradient id="h-r" cx="88%" cy="10%" r="65%"><stop offset="0" stop-color="#F97316" stop-opacity=".30"/><stop offset="1" stop-color="#F97316" stop-opacity="0"/></radialGradient>
+    <radialGradient id="h-m" cx="60%" cy="120%" r="60%"><stop offset="0" stop-color="#FACC15" stop-opacity=".14"/><stop offset="1" stop-color="#FACC15" stop-opacity="0"/></radialGradient>
+    <linearGradient id="h-s" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#84CC16"/><stop offset=".5" stop-color="#FACC15"/><stop offset="1" stop-color="#F97316"/></linearGradient>
+    <linearGradient id="h-fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#151517" stop-opacity="1"/><stop offset=".45" stop-color="#151517" stop-opacity=".55"/><stop offset="1" stop-color="#151517" stop-opacity="0"/></linearGradient>
+  </defs>
+  <rect width="1200" height="320" fill="#111113"/>
+  <rect width="1200" height="320" fill="url(#h-l)"/>
+  <rect width="1200" height="320" fill="url(#h-r)"/>
+  <rect width="1200" height="320" fill="url(#h-m)"/>
+  <!-- light beams -->
+  <g opacity=".07" fill="#fff">
+    <path d="M150 0 L60 320 L120 320 Z"/><path d="M1040 0 L1110 320 L1170 320 Z"/><path d="M1000 0 L960 320 L1000 320 Z"/>
+  </g>
+  <!-- pitch lines -->
+  <g fill="none" stroke="#fff" stroke-opacity=".07" stroke-width="2">
+    <rect x="520" y="40" width="660" height="260" rx="6"/>
+    <line x1="850" y1="40" x2="850" y2="300"/>
+    <circle cx="850" cy="170" r="58"/>
+    <rect x="1090" y="110" width="90" height="120"/>
+    <path d="M520 110 h70 v120 h-70"/>
+  </g>
+  <!-- basketball -->
+  <g fill="none" stroke="url(#h-s)" stroke-width="5" stroke-linecap="round" opacity=".9">
+    <circle cx="760" cy="150" r="62"/>
+    <path d="M698 150 h124 M760 88 v124 M716 106 c26 22 26 66 0 88 M804 106 c-26 22 -26 66 0 88"/>
+  </g>
+  <!-- soccer ball -->
+  <g fill="none" stroke="#fff" stroke-opacity=".85" stroke-width="4.5" stroke-linejoin="round">
+    <circle cx="935" cy="210" r="52"/>
+    <path d="M935 186 l22 16 -8 26 h-28 l-8 -26 z"/>
+    <path d="M935 158 v28 M957 202 l26 -8 M949 228 l16 22 M921 228 l-16 22 M913 202 l-26 -8"/>
+  </g>
+  <!-- american football -->
+  <g fill="none" stroke="#FACC15" stroke-opacity=".9" stroke-width="4.5" stroke-linecap="round" transform="rotate(-32 1080 110)">
+    <ellipse cx="1080" cy="110" rx="62" ry="36"/>
+    <path d="M1050 110 h60 M1062 102 v16 M1074 102 v16 M1086 102 v16 M1098 102 v16"/>
+  </g>
+  <!-- tennis ball -->
+  <g fill="none" stroke="#84CC16" stroke-opacity=".9" stroke-width="4">
+    <circle cx="640" cy="250" r="30"/>
+    <path d="M617 232 c14 10 14 26 0 36 M663 232 c-14 10 -14 26 0 36"/>
+  </g>
+  <!-- sparkles -->
+  <g fill="#fff" opacity=".5"><circle cx="690" cy="60" r="2"/><circle cx="1010" cy="60" r="2.5"/><circle cx="1150" cy="250" r="2"/><circle cx="600" cy="150" r="1.5"/><circle cx="880" cy="290" r="1.8"/></g>
+  <rect width="1200" height="320" fill="url(#h-fade)"/>
+</svg>
