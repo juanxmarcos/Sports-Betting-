@@ -114,8 +114,8 @@ MAX_MODEL_BELOW_MARKET = 0.02                # model must be >= de-vigged market
 MIN_LEG_MARKET_PROB = 0.60                   # 0.65 for a few hours on 2026-11-26; owner wanted more parlays
 MIN_LEG_PRICE = 1.15
 MIN_COMBINED_ODDS = {"2": 1.6, "3": 1.9}      # minimum typical combined odds per size (v4: 2.2 / 3.5 / 6.0)
-TYPICAL_ODDS_LABEL = "Typical odds"
-TYPICAL_ODDS_NOTE = "Typical odds across sportsbooks; your sportsbook's price may differ slightly."
+TYPICAL_ODDS_LABEL = "Estimated odds"          # owner 2026-12-04 (was "Typical odds")
+TYPICAL_ODDS_NOTE = "Sportsbook odds may differ."      # owner 2026-12-04: one short note below the cards
 NY = ZoneInfo(parlays.CARD_TIMEZONE)
 MIN_LEGS, MAX_LEGS = parlays.MIN_LEGS, parlays.MAX_LEGS
 MAX_CARDS = parlays.CARD_MAX_CARDS           # owner 2026-11-26: keep up to 5 a day with the stricter legs

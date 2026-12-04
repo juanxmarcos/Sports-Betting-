@@ -306,8 +306,9 @@
     if (result === "void") return `Void: ${usd(a)} returned`;
     return usd(grossPayout(a, odds));
   }
-  function betInput(i) {
-    return `<label><span class="k">Bet amount</span><span class="stake">$<input type="number" inputmode="decimal" min="1" max="${BET.max}" step="1" value="${esc(betStr(currentBet()))}" data-stake aria-label="Bet amount in dollars for parlay ${i + 1}"></span></label>`;
+  // `what` names the card for screen readers ("parlay 2", "single pick 1"; owner 2026-12-04).
+  function betInput(i, what = "parlay") {
+    return `<label><span class="k">Bet amount</span><span class="stake">$<input type="number" inputmode="decimal" min="1" max="${BET.max}" step="1" value="${esc(betStr(currentBet()))}" data-stake aria-label="Bet amount in dollars for ${esc(what)} ${i + 1}"></span></label>`;
   }
   // ---------- estimated parlays (issue #47) ----------
   // Owner-approved estimates shown alongside the strict path. Mirrors sbi/parlay_estimated.py
@@ -322,7 +323,8 @@
                // Minimum combined odds per leg count. The site build publishes the current rule
                // (estimated_parlays.min_combined_odds); these defaults are the v5 rules (2026-11-26).
                minOdds: { 2: 1.6, 3: 1.9 },
-               typical: "Typical odds", note: "Typical odds across sportsbooks; your sportsbook's price may differ slightly.",
+               // Owner 2026-12-04: a combined price built from the legs' prices is "Estimated odds"; one note below the cards.
+               typical: "Estimated odds", note: "Sportsbook odds may differ.",
                empty: "No parlays today: no verified quotes, and no games later today meet the estimate rules.",
                previewBadge: "Preview: may change at the next daily update", previewEmpty: "No preview yet for this day" };
   // Issue #58: with `preview` the day is a later New York date, the card must carry preview: true,
@@ -429,17 +431,8 @@
   const sportBadge = (l) => { const k = SPORT_OF(l); return k && ICON[k] ? `<span class="sb ${k}" aria-hidden="true">${ICON[k]}</span>` : ""; };
   const legComp = (l) => (compName(l) || sportBadge(l)) ? `<span class="lg-c" data-comp>${sportBadge(l)}${esc(compName(l))}</span>` : "";
   const oddsNote = () => `<p class="small muted odds-note" data-odds-note>${esc(EC.note)}</p>`;
-  // Owner request 2026-11-26: the fair price of a parlay, from each leg's de-vigged market consensus.
-  // If the owner's sportsbook pays more than this, the parlay is paying more than it should.
-  function fairOdds(r) {
-    const ps = (Array.isArray(r && r.legs) ? r.legs : []).map((l) => Number(l && l.market_prob));
-    if (!ps.length || ps.some((q) => !isFinite(q) || q <= 0 || q >= 1)) return null;
-    return 1 / ps.reduce((a, q) => a * q, 1);
-  }
-  function fairLine(r) {
-    const f = fairOdds(r);
-    return f ? `<div class="pc-note" data-fair-odds>Fair price ${esc(american(f))} (${dec(f)}). If your sportsbook pays more than this, it's paying more than it should.</div>` : "";
-  }
+  // Owner 2026-12-04: one short note below all the cards of a day, whenever any card shows odds.
+  const withOddsNote = (html) => (/data-(typical|single|quoted)-odds/.test(html) ? html + oddsNote() : html);
   // Owner request 2026-11-26: does Doyen win as often as it says? Computed by the site build
   // (estimated_parlays.trust: settled parlays since the current rules started, 24 Nov 2026).
   function trustLine() {
@@ -488,7 +481,6 @@
         ${betInput(i)}
         <div><div class="k">Potential payout</div><div class="v pay" data-payout>${betText(currentBet(), odds)}</div></div>
       </div>
-      ${fairLine(r)}
     </article>`;
   }
   // ---------- today's recorded parlays (issue #57) ----------
@@ -548,7 +540,7 @@
         ${betInput(i)}
         <div><div class="k">${FINAL[r.result] ? "With this amount" : "Potential payout"}</div><div class="v pay" data-payout>${betText(currentBet(), r.estimated_odds, r.result)}</div></div>
       </div>
-      ${started || FINAL[r.result] ? "" : fairLine(r)}${closed}${gone}
+      ${closed}${gone}
     </article>`;
   }
   function parlayCard(r, i) {
@@ -558,7 +550,7 @@
       <div class="pc-h"><span class="pc-n">Parlay ${i + 1} · ${r.legs.length} legs</span><span class="pill active">Verified bookmaker quote</span>${r.mock ? '<span class="pill mock">Mock data · testing only</span>' : ""}</div>
       <ol class="legs">${legs}</ol>
       <div class="pc-foot">
-        <div><div class="k">Combined odds</div><div class="v">${dec(odds)}</div></div>
+        <div><div class="k">${str(r.quote.bookmaker) ? esc(r.quote.bookmaker) + " quote" : "Quoted odds"}</div><div class="v" data-quoted-odds>${esc(american(odds))} (${dec(odds)})</div></div>
         ${betInput(i)}
         <div><div class="k">Potential payout</div><div class="v pay" data-payout>${betText(currentBet(), odds)}</div></div>
       </div>
@@ -581,13 +573,13 @@
       const wk = String(fmtDay(day)).split(",")[0];
       let p = heroBanner(day, `${esc(wk)}'s top parlays`) + seg;   // title is trusted markup
       p += `<section class="section first" id="parlays" data-preview-day="${esc(day)}">`;
-      if (prev.length) p += `<p class="small muted" data-preview-line>Built from the latest prices; may change before ${esc(wk)}.</p><div class="grid parlays">${prev.map((r, i) => estCard(r, i)).join("")}</div>${oddsNote()}`;
+      if (prev.length) p += `<p class="small muted" data-preview-line>Built from the latest prices; may change before ${esc(wk)}.</p><div class="grid parlays">${prev.map((r, i) => estCard(r, i)).join("")}</div>`;
       else p += `<p class="zero" data-preview-empty>${esc(EC.previewEmpty)}</p>`;
-      return p + `</section>` + singlesSection(day, true);
+      return withOddsNote(p + `</section>` + singlesSection(day, true));
     }
     const rec = recordedToday(E, est.map((r) => r.parlay_id));     // issue #57: started and settled cards stay
     let h = `${heroBanner(today, "Today's top parlays")}${yesterdayLine(E)}${seg}`;
-    h += `<section class="section first" id="parlays">${trustLine()}`;
+    h += `<section class="section first" id="parlays">`;     // trust check lives in History only (owner 2026-12-04)
     // Issue #98: every parlay for today has started or settled and none is open: point to the next day.
     const openRec = rec.some((r) => !FINAL[r.result] && Math.min(...r.legs.map((l) => isoT(l.start_utc))) > Date.now());
     if (rec.length && !cards.length && !est.length && !openRec) {
@@ -596,12 +588,11 @@
     }
     if (cards.length) h += `<div class="grid parlays">${cards.map(parlayCard).join("")}</div>`;
     if (est.length || rec.length) h += `<div class="grid parlays"${cards.length ? ' style="margin-top:16px"' : ""}>${est.map((r, i) => estCard(r, cards.length + i)).join("")}${rec.map((r, i) => ledgerCard(r, cards.length + est.length + i)).join("")}</div>`;
-    if (est.length || rec.some((r) => r.price_basis === EC.basis)) h += oddsNote();
     if (!cards.length && !est.length && !rec.length) {
       h += E && typeof E === "object" ? `<p class="zero">${esc(EC.empty)} <a href="#/parlays">Why?</a></p>`
         : `<p class="zero">No verified parlays today. <a href="#/parlays">Why?</a></p>`;
     }
-    return h + `</section>` + singlesSection(today, false);
+    return withOddsNote(h + `</section>` + singlesSection(today, false));
   }
   // ---------- single picks on the Today page (issue #99) ----------
   // Published single picks for the selected New York date (singles.days[day], every rules version,
@@ -647,7 +638,7 @@
       <ol class="legs"><li><div class="lg-t">${legComp(p)}${vs(p.title)}</div><div class="lg-s">${str(p.market) ? `<span class="lg-m">${esc(p.market)}</span> ` : ""}${esc(p.selection)}</div><div class="lg-when">${esc(fmtClock(start))}</div>${note}</li></ol>
       <div class="pc-foot">
         <div><div class="k">${p.price_basis === EC.basis ? esc(EC.typical) : "Odds"}</div><div class="v" data-single-odds>${esc(american(p.odds))} (${dec(p.odds)})</div></div>
-        ${betInput(i)}
+        ${betInput(i, "single pick")}
         <div><div class="k">${res ? "With this amount" : "Potential payout"}</div><div class="v pay" data-payout>${betText(currentBet(), p.odds, res)}</div></div>
       </div>
       ${priceNote}
@@ -657,7 +648,7 @@
     const list = shownSingles(day, preview);
     if (list === null) return "";
     let h = `<section class="section" id="singles" data-singles-day="${esc(day)}"><div class="section-h"><h2>Single picks</h2>${list.length ? `<span class="count">${list.length}</span>` : ""}</div>`;
-    if (list.length) h += `${preview && list.some((p) => p.preview === true) ? `<p class="small muted">Previews use the latest stored prices and may change at the next daily update; they are published only on the day itself.</p>` : ""}<div class="grid parlays">${list.map(singleCard).join("")}</div>${list.some((p) => p.price_basis === EC.basis) ? oddsNote() : ""}`;
+    if (list.length) h += `${preview && list.some((p) => p.preview === true) ? `<p class="small muted">Previews use the latest stored prices and may change at the next daily update; they are published only on the day itself.</p>` : ""}<div class="grid parlays">${list.map(singleCard).join("")}</div>`;
     else h += `<p class="zero" data-singles-empty>${esc(preview ? SG.previewEmpty : SG.empty)}</p>`;
     return h + `</section>`;
   }
@@ -852,6 +843,14 @@
     return parts.length ? `<p class="small muted ph-note" data-behind-expectation>Behind expectation: ${esc(parts.join(", "))}.</p>` : "";
   }
 
+  // Owner 2026-12-04: say why the paper record and the trust check count different parlays.
+  function samplesNote(rows) {
+    const T = ((D0() || {}).estimated_parlays || {}).trust;
+    const dates = rows.map((r) => str(r.date) ? r.date : null).filter(Boolean).sort();
+    if (!T || typeof T !== "object" || !dates.length) return "";
+    const done = rows.filter((r) => r.result === "won" || r.result === "lost").length;
+    return `<p class="small muted" data-samples>The record counts all ${esc(done)} settled parlays since ${esc(fmtShort(dates[0]))}, under every rule version. The trust check counts only the ${esc(T.settled)} settled since ${esc(fmtShort(T.since))}, when the current rules began; earlier parlays came from an older, overconfident model, so they would blur whether today's estimates are honest.</p>`;
+  }
   // Owner request 2026-12-04: how often parlays win by Doyen Score label (settled parlays only).
   function scoreTable(rows) {
     const T = ["Elite", "Strong", "Good", "Fair", "Risky"];
@@ -904,10 +903,10 @@
     }).join("");
     const table = byLegs ? `<div class="card ph-rec"><table data-ph-by-legs><caption class="sr">Estimated parlay record by number of legs</caption><thead><tr><th scope="col">Size</th><th scope="col">${lab("Won–lost", "W–L")}</th><th scope="col" title="${esc(EXPECTED_TIP)}">${lab("Expected", "Exp")}</th><th scope="col" title="Won ÷ (won + lost); voids and open parlays excluded">${lab("Hit rate", "Hit")}</th><th scope="col">Void</th><th scope="col">Open</th><th scope="col">${lab("Paper P/L", "P/L")}</th></tr></thead><tbody>${byLegs}</tbody>${total ? `<tfoot>${total}</tfoot>` : ""}</table></div>` : "";
     return `<section class="section" id="parlay-history"><div class="section-h"><h2>Parlays</h2></div>
-      <p class="small muted">Every estimated parlay Doyen recorded, newest first, at the price first shown: since 23 Nov 2026 the typical odds (product of each leg's median price across sportsbooks), before that the product of one bookmaker's single-game odds; never a bet-slip quote. Results come from final scores; paper P/L at the stake shown. A void or postponed game voids the whole parlay here; a pushed leg (draw no bet on a draw) counts at odds 1.00 and the rest stands. Nothing is edited or removed.</p>
+      <p class="small muted">Every estimated parlay Doyen recorded, newest first, at the price first shown: since 23 Nov 2026 the estimated odds (product of each leg's median price across sportsbooks), before that the product of one bookmaker's single-game odds; never a bet-slip quote. Results come from final scores; paper P/L at the stake shown. A void or postponed game voids the whole parlay here; a pushed leg (draw no bet on a draw) counts at odds 1.00 and the rest stands. Nothing is edited or removed.</p>
       <p class="small muted" data-record-stake>Record uses $${PC.stake} paper stakes; the bet amount on the parlay cards is display-only.</p>
       ${line ? `<div class="brief"><span><b>${esc(line.replace(/^Estimated parlays record: /, "Record "))}</b></span><span class="dot"></span><span><b>${esc(R.open || 0)}</b> open · ${esc(R.void || 0)} void</span></div>` : ""}
-      ${trustLine()}${table}${table ? behindLine(R) + parlayNote(rows) : ""}${scoreTable(rows)}
+      ${trustLine()}${samplesNote(rows)}${table}${table ? behindLine(R) + parlayNote(rows) : ""}${scoreTable(rows)}
       ${list ? `<div class="ph-list">${list}</div>` : `<p class="small muted">No parlays recorded yet.</p>`}</section>`;
   }
 
