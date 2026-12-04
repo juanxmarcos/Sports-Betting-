@@ -397,7 +397,7 @@ h3{font-weight:700;font-size:20px}
 /* Hero banner with original artwork (owner 2026-12-04: a more welcoming look) */
 .hero{position:relative;overflow:hidden;border-radius:var(--radius);border:1px solid var(--line-2);margin:4px 0 16px;
   background:#111113 url("hero.svg") center right/cover no-repeat;min-height:200px;display:flex;align-items:flex-end}
-.hero-in{position:relative;padding:26px 26px 24px;max-width:560px}
+.hero-in{position:relative;padding:26px 26px 24px;max-width:720px}
 .hero h1{font-size:52px}
 .hero-sub{margin:8px 0 0;color:var(--text);font-size:16px;opacity:.85}
 @media (max-width:620px){.hero{min-height:170px;background-position:72% center}.hero-in{padding:20px 18px}.hero h1{font-size:34px}.hero-sub{font-size:14px}}

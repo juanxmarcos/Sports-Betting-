@@ -282,7 +282,7 @@ def test_preview_tab_shows_that_days_singles_with_preview_wording():
     pv = _pick(3, hours=29, id="preview:x", preview=True, status={"state": "preview", "label": "Preview"})
     html = _render(_block(previews=[{"date": day, "recommendations": [pv]}]), hday="1")
     assert 'data-singles-day="2026-11-14"' in html and 'data-single="preview:x"' in html
-    assert "Preview: may change at the next daily update" in html and "may change at the next daily update" in html
+    assert "pill preview" not in html                     # owner 2026-12-04: no preview pills
     # A preview dated for another day is not shown, and an empty preview day says so.
     html = _render(_block(previews=[{"date": day, "recommendations": [pv]}]), hday="2")
     assert "data-single=" not in html and "No single picks for this day yet." in html

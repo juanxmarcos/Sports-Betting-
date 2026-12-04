@@ -466,6 +466,9 @@
         <svg viewBox="0 0 50 50" width="56" height="56" aria-hidden="true"><circle cx="25" cy="25" r="21" class="trk"/><circle cx="25" cy="25" r="21" class="arc" stroke-dasharray="${dash.toFixed(2)} ${C.toFixed(2)}" transform="rotate(-90 25 25)"/><text x="25" y="29.5" text-anchor="middle">${esc(v.toFixed(1))}</text></svg>
         <div><div class="k">Doyen Score</div><div class="lab">${esc(scoreLabel(v))}</div></div></div>`;
   }
+  function heroBanner(day, title) {
+    return `<div class="hero" data-hero><div class="hero-in"><div class="eyebrow">${esc(fmtDay(day))}</div><h1 style="margin-top:6px">${title}</h1><p class="hero-sub">Sensible parlays, studied daily.</p></div></div>`;
+  }
   function estCard(r, i) {
     const odds = r.estimated_odds;
     // Issue #68: an open injury/lineup note is shown on the leg (muted), never used to hide it.
@@ -478,7 +481,6 @@
       ? `<div class="pc-note">Estimated hit chance ${esc(pct(r.est_hit_chance))} (model estimate, unvalidated).</div>` : "";
     return `<article class="card parlay est" data-parlay="${esc(r.parlay_id)}" data-odds="${esc(odds)}" data-kind="estimate">
       <div class="pc-h"><span class="pc-n">Parlay ${i + 1} · ${r.legs.length} legs</span><span class="pill estimate">Estimate</span>${r.mock ? '<span class="pill mock">Mock data · testing only</span>' : ""}</div>
-      ${r.preview === true ? `<div class="pc-note preview-note" data-preview><span class="pill preview">${esc(EC.previewBadge)}</span></div>` : ""}
       ${scoreRing(r)}
       <ol class="legs">${legs}</ol>
       <div class="pc-foot">
@@ -575,14 +577,16 @@
       `<button class="${sel === n ? "on" : ""}" data-f="hday" data-v="${n}" aria-pressed="${sel === n}" data-day="${esc(k)}">${label(n)} · ${esc(shortDay(k))}</button>`).join("")}</div>`;
     if (sel > 0) {
       const day = future[sel - 1], prev = shownPreview(E, day);
-      let p = `<div class="eyebrow">${esc(fmtDay(day))}</div><h1 style="margin-top:6px">Preview parlays</h1>${seg}`;
+      // Owner 2026-12-04: the banner stays on every day; no separate "Preview parlays" title.
+      const wk = String(fmtDay(day)).split(",")[0];
+      let p = heroBanner(day, `${esc(wk)}'s top parlays`) + seg;   // title is trusted markup
       p += `<section class="section first" id="parlays" data-preview-day="${esc(day)}">`;
-      if (prev.length) p += `<p class="small muted">Estimates for ${esc(fmtDay(day))}, built from the latest stored prices. Previews are replaced at every daily update and are not recorded; this day's parlays become final on the day itself.</p><div class="grid parlays">${prev.map((r, i) => estCard(r, i)).join("")}</div>${oddsNote()}`;
+      if (prev.length) p += `<p class="small muted" data-preview-line>Built from the latest prices; may change before ${esc(wk)}.</p><div class="grid parlays">${prev.map((r, i) => estCard(r, i)).join("")}</div>${oddsNote()}`;
       else p += `<p class="zero" data-preview-empty>${esc(EC.previewEmpty)}</p>`;
       return p + `</section>` + singlesSection(day, true);
     }
     const rec = recordedToday(E, est.map((r) => r.parlay_id));     // issue #57: started and settled cards stay
-    let h = `<div class="hero" data-hero><div class="hero-in"><div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's top parlays</h1><p class="hero-sub">Sensible parlays, studied daily.</p></div></div>${yesterdayLine(E)}${seg}`;
+    let h = `${heroBanner(today, "Today's top parlays")}${yesterdayLine(E)}${seg}`;
     h += `<section class="section first" id="parlays">${trustLine()}`;
     // Issue #98: every parlay for today has started or settled and none is open: point to the next day.
     const openRec = rec.some((r) => !FINAL[r.result] && Math.min(...r.legs.map((l) => isoT(l.start_utc))) > Date.now());
@@ -634,8 +638,7 @@
     else if (st.state === "withdrawn") { state = "Withdrawn: not a current recommendation"; cls = "closed"; }
     else { state = `Open: starts at ${fmtClock(start)}`; cls = "open"; }
     const asOf = isoT(p.price_at);
-    const priceNote = p.preview === true
-      ? `<div class="pc-note preview-note" data-preview><span class="pill preview">${esc(EC.previewBadge)}</span></div>`
+    const priceNote = p.preview === true ? ""                     // owner 2026-12-04: no preview pills
       : (asOf != null ? `<div class="pc-note">Odds at publication (price as of ${esc(fmtAsOf(asOf))}).</div>` : "");
     const note = str(p.risk_note) ? `<div class="lg-n" data-risk-note>${esc(p.risk_note)}</div>` : "";
     return `<article class="card parlay single" data-single="${esc(p.id)}" data-parlay="${esc(p.id)}" data-odds="${esc(p.odds)}" data-state="${esc(cls)}"${res ? ` data-result="${esc(res)}"` : ""}>
