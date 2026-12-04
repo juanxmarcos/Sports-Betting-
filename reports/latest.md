@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-04
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 04 Dec 09:35 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Fri 04 Dec 09:49 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
