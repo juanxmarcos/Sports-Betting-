@@ -455,3 +455,23 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2026-12-02T08:18:24+00:00,2026-12-02,"[""e1c8d8963982353e"", ""f93ab5efdacf86ab""]",Tipico,computed_product_not_a_quote,2.9646,0.312774,-0.072749
 2026-12-02T08:18:24+00:00,2026-12-02,"[""e1c8d8963982353e"", ""f93ab5efdacf86ab""]",Unibet,computed_product_not_a_quote,2.9216,0.312774,-0.086198
 2026-12-02T08:18:24+00:00,2026-12-02,"[""e1c8d8963982353e"", ""f93ab5efdacf86ab""]",William Hill,computed_product_not_a_quote,3.2175,0.312774,0.006351
+2026-12-04T11:21:45+00:00,2026-12-04,"[""6f6c0fc57d8be654"", ""a21739bc8eb7d357""]",DraftKings,computed_product_not_a_quote,3.3626,0.308936,0.038823
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",1xBet,computed_product_not_a_quote,3.68,0.295322,0.086786
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",888sport,computed_product_not_a_quote,3.5,0.295322,0.033628
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",BetOnline.ag,computed_product_not_a_quote,3.6,0.295322,0.06316
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Betclic,computed_product_not_a_quote,3.526,0.295322,0.041306
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Betsson,computed_product_not_a_quote,3.51,0.295322,0.036581
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Codere (IT),computed_product_not_a_quote,3.4946,0.295322,0.032033
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",DraftKings,computed_product_not_a_quote,3.4642,0.295322,0.023069
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Everygame,computed_product_not_a_quote,3.6,0.295322,0.06316
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",GTbets,computed_product_not_a_quote,3.48,0.295322,0.027722
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",LeoVegas,computed_product_not_a_quote,3.3735,0.295322,-0.00373
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Marathon Bet,computed_product_not_a_quote,3.7286,0.295322,0.101139
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",MyBookie.ag,computed_product_not_a_quote,3.4672,0.295322,0.023942
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Nordic Bet,computed_product_not_a_quote,3.51,0.295322,0.036581
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",PMU,computed_product_not_a_quote,3.1396,0.295322,-0.072806
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Pinnacle,computed_product_not_a_quote,3.7105,0.295322,0.095793
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Tipico,computed_product_not_a_quote,3.526,0.295322,0.041306
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Unibet,computed_product_not_a_quote,3.52,0.295322,0.039535
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Winamax,computed_product_not_a_quote,3.485,0.295322,0.029198
+2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""6f6c0fc57d8be654"", ""a21739bc8eb7d357""]",DraftKings,computed_product_not_a_quote,5.8534,0.172321,0.008662
