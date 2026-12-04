@@ -262,12 +262,12 @@ def test_single_cards_name_no_bookmaker_and_label_typical_odds():
     html = _render(_block([typical, _pick(2, hours=6)]))
     c1 = html[html.index('data-single="s1"'):]
     c1 = c1[:c1.index("</article>")]
-    assert '<div class="k">Typical odds</div>' in c1 and "-133 (1.75)" in c1
+    assert '<div class="k">Estimated odds</div>' in c1 and "-133 (1.75)" in c1
     c2 = html[html.index('data-single="s2"'):]
     c2 = c2[:c2.index("</article>")]
     assert '<div class="k">Odds</div>' in c2                       # a singles-v2 pick was priced at one book
     assert "Bet365" not in html and "consensus" not in html.replace("data-", "")
-    assert html.count("data-odds-note") == 1 and "your sportsbook&#39;s price may differ slightly" in html
+    assert html.count("data-odds-note") == 1 and "Sportsbook odds may differ." in html
 
 
 @needs_node

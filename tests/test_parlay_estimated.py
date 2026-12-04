@@ -381,7 +381,7 @@ def test_card_payout_to_the_cent_and_labels(prices, payout):
     assert Decimal(c["gross_payout"]) == parlays.gross_payout(10, c["estimated_odds"])
     assert c["kind"] == "estimated_product" != parlays.QUOTE_KIND and c["badge"] == "Estimate"
     assert "BookA" not in json.dumps(c)                            # no bookmaker named (issue #112)
-    assert c["odds_label"] == "Typical odds" and c["odds_note"] == pe.TYPICAL_ODDS_NOTE
+    assert c["odds_label"] == "Estimated odds" and c["odds_note"] == pe.TYPICAL_ODDS_NOTE
     assert c["price_label"].startswith("Typical combined odds") and "not a bet-slip quote" in c["price_label"]
     assert c["est_hit_chance_label"] == "Model estimate, unvalidated"
     assert pe.card_problem(c, NOW) is None
@@ -605,7 +605,7 @@ def test_home_renders_estimated_cards_with_labels_and_payout():
     card = html[html.index("<article"):html.index("</article>")]
     assert "Estimated parlays of the day" not in html and '<span class="pill estimate">Estimate</span>' in card
     assert "Estimated price: product of" not in card                   # extra notes removed (owner, 2026-11-18)
-    assert ">Typical odds<" in card and "+299 (3.99)" in card and ">$39.90<" in card and 'value="10"' in card
+    assert ">Estimated odds<" in card and "+299 (3.99)" in card and ">$39.90<" in card and 'value="10"' in card
     assert "BookA" not in html and "Bet365" not in html                # issue #112: no bookmaker named
     assert html.count("data-odds-note") == 1 and pe.TYPICAL_ODDS_NOTE.replace("'", "&#39;") in html
     assert "bet pays" not in card and "Recorded" not in card and "data-pays10" not in card     # issue #78

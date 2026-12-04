@@ -23,13 +23,16 @@ def test_trust_summary_counts_only_settled_parlays_since_24_nov():
 
 
 @needs_node
-def test_trust_line_on_today_and_history():
-    for h in ("#/", "#/history"):
+def test_trust_line_in_history_not_on_the_homepage():
+    for h in ("#/history",):
         d = _data([])
         d["estimated_parlays"]["trust"] = {"since": "2026-11-24", "settled": 3, "won": 1, "said": 0.3}
         html = _run({"data": d, "now": ph._iso(NOW), "hash": h})
         line = re.search(r"data-trust-check>(.*?)</p>", html).group(1)
         assert "said 30% would win, actually won 33% (1 of 3 parlays)" in line and "Too early to judge" in line
+    d = _data([])
+    d["estimated_parlays"]["trust"] = {"since": "2026-11-24", "settled": 3, "won": 1, "said": 0.3}
+    assert "data-trust-check" not in _run({"data": d, "now": ph._iso(NOW)})   # homepage stays performance-free
 
 
 @needs_node
@@ -38,22 +41,10 @@ def test_no_trust_line_without_settled_parlays():
 
 
 @needs_node
-def test_open_parlay_shows_fair_price_from_market_probabilities():
+def test_no_fair_price_line_on_cards():
+    """Owner 2026-12-04: the "paying more than it should" line is removed from every card."""
     later = [("A v B", "A to win", NOW + timedelta(hours=1)), ("C v D", "C to win", NOW + timedelta(hours=2))]
     r = _rec("pe-open", legs=later)
-    r["legs"][0]["market_prob"], r["legs"][1]["market_prob"] = 0.5, 0.4    # fair = 1 / 0.2 = 5.00
-    started = _rec("pe-started")
-    for l in started["legs"]:
-        l["market_prob"] = 0.5
-    html = _run({"data": _data([r, started]), "now": ph._iso(NOW)})
-    card = _card(html, "pe-open")
-    assert "Fair price +400 (5.00)" in card and "paying more than it should" in card
-    assert "data-fair-odds" not in _card(html, "pe-started")             # betting closed: no fair price
-
-
-@needs_node
-def test_no_fair_price_when_a_leg_lacks_a_market_probability():
-    later = [("A v B", "A to win", NOW + timedelta(hours=1)), ("C v D", "C to win", NOW + timedelta(hours=2))]
-    r = _rec("pe-open", legs=later)
-    r["legs"][0]["market_prob"] = 0.5
-    assert "data-fair-odds" not in _card(_run({"data": _data([r]), "now": ph._iso(NOW)}), "pe-open")
+    r["legs"][0]["market_prob"], r["legs"][1]["market_prob"] = 0.5, 0.4
+    html = _run({"data": _data([r]), "now": ph._iso(NOW)})
+    assert "data-fair-odds" not in html and "paying more than it should" not in html
