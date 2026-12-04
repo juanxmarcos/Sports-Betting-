@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T15:17:49+00:00",
+ "generated": "2026-12-04T19:00:21+00:00",
  "date": "2026-12-04",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,7 +15,7 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 12,
+  "events_today": 9,
   "by_sport": {
    "nba": {
     "events": 2,
@@ -24,36 +24,35 @@
     "events_with_candidate_legs": 2
    },
    "soccer": {
-    "events": 7,
-    "fresh_prices": 7,
-    "stored_model": 7,
-    "events_with_candidate_legs": 3
+    "events": 6,
+    "fresh_prices": 6,
+    "stored_model": 6,
+    "events_with_candidate_legs": 5
    },
    "tennis": {
-    "events": 3
+    "events": 1
    }
   },
-  "candidate_legs": 8,
-  "events_with_candidate_legs": 5,
-  "pool_legs": 3,
+  "candidate_legs": 9,
+  "events_with_candidate_legs": 7,
+  "pool_legs": 4,
   "excluded": {
-   "event: no fresh result-market prices": 3,
+   "event: no fresh result-market prices": 1,
    "event: probability outside research band": 1,
-   "event: too few independent bookmakers": 3,
-   "leg: no bookmaker at or above fair value": 2
+   "leg: no bookmaker at or above fair value": 3
   }
  },
  "search": {
-  "evaluated": 1,
+  "evaluated": 3,
   "by_size": {
-   "2": 1,
+   "2": 3,
    "3": 0,
    "4": 0,
    "5": 0,
    "6": 0
   },
   "passing_by_size": {
-   "2": 1,
+   "2": 3,
    "3": 0,
    "4": 0,
    "5": 0,
@@ -61,48 +60,48 @@
   },
   "rejected_linked": 0,
   "truncated": false,
-  "bookmakers": 1
+  "bookmakers": 3
  },
- "candidates_found": 1,
+ "candidates_found": 3,
  "shortlist": [
   {
-   "id": "pc-6b4d1f5cfadd",
+   "id": "pc-d51c0e866283",
    "bookmaker": "1xBet",
    "n_legs": 2,
    "price_kind": "computed_product_not_a_quote",
-   "computed_product_odds": 4.1216,
-   "joint_prob_independent": 0.245216,
-   "computed_ev": 0.010681,
+   "computed_product_odds": 2.4477,
+   "joint_prob_independent": 0.429836,
+   "computed_ev": 0.05211,
    "production_blockers": [
     "no verified bookmaker combined quote (price shown is a computed product)",
     "joint calibration criteria not met"
    ],
    "legs": [
     {
-     "event_id": "football:N1:20261204:telstar:groningen",
+     "event_id": "football:D1:20261204:bayern-munich:paderborn",
      "sport": "soccer",
-     "league": "N1",
-     "title": "Telstar v Groningen",
+     "league": "D1",
+     "title": "Bayern Munich v Paderborn",
      "market": "1X2",
-     "selection": "A",
-     "start_utc": "2026-12-04T19:00:00+00:00",
-     "price": 2.24,
-     "fair_prob_ex_book": 0.447709,
-     "model_prob": 0.374951,
-     "odds_updated": "2026-12-04T15:18:35+00:00"
+     "selection": "H",
+     "start_utc": "2026-12-04T19:30:00+00:00",
+     "price": 1.23,
+     "fair_prob_ex_book": 0.837133,
+     "model_prob": 0.820031,
+     "odds_updated": "2026-12-04T19:02:11+00:00"
     },
     {
-     "event_id": "football:I1:20261204:bologna:roma",
+     "event_id": "football:SP1:20261204:alaves:espanol",
      "sport": "soccer",
-     "league": "I1",
-     "title": "Bologna v Roma",
+     "league": "SP1",
+     "title": "Alaves v Espanol",
      "market": "1X2",
-     "selection": "A",
-     "start_utc": "2026-12-04T19:45:00+00:00",
-     "price": 1.84,
-     "fair_prob_ex_book": 0.547712,
-     "model_prob": 0.557784,
-     "odds_updated": "2026-12-04T15:18:35+00:00"
+     "selection": "H",
+     "start_utc": "2026-12-04T20:00:00+00:00",
+     "price": 1.99,
+     "fair_prob_ex_book": 0.513462,
+     "model_prob": 0.473182,
+     "odds_updated": "2026-12-04T19:02:11+00:00"
     }
    ]
   }
@@ -114,24 +113,24 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-04T15:18:42+00:00",
-  "credits_spent_last_run": 0,
-  "credits_remaining": "448"
+  "at": "2026-12-04T19:02:09+00:00",
+  "credits_spent_last_run": 8,
+  "credits_remaining": "440"
  },
- "ledger_rows_added": 0,
+ "ledger_rows_added": 1,
  "shadow_settlement": {
-  "rows": 13,
+  "rows": 14,
   "won": 3,
   "lost": 9,
   "void": 0,
-  "open": 1,
+  "open": 2,
   "expected_wins_settled": 2.861,
   "by_legs": {
    "2": {
     "won": 2,
     "lost": 8,
     "void": 0,
-    "open": 1
+    "open": 2
    },
    "3": {
     "won": 1,

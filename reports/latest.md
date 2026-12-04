@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-04
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 04 Dec 10:17 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Fri 04 Dec 14:00 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 147 |
+| Events discovered | 145 |
 | Events with fresh odds | 113 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 62 |
-| Markets evaluated | 517 |
-| Events passing all rules | 9 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 107 |
+| Markets evaluated | 851 |
+| Events passing all rules | 13 |
 | Published today | **5** |
 | Highest estimated EV | +5.9% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -188,15 +188,15 @@ Sources:
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
 | Ajax v Utrecht (N1) | 1X2 A | 9.50 Unibet | 11.6% | +10.1% | +10.1% | odds outside range |
+| Bologna v Roma (I1) | 1X2 H | 5.00 Bet365 | 22.0% | +10.1% | +10.1% | ok |
+| Sheffield United v West Ham (E1) | 1X2 H | 3.25 LeoVegas | 33.0% | +7.4% | +7.4% | ok |
 | Go Ahead Eagles v Twente (N1) | 1X2 H | 5.60 Unibet | 18.9% | +5.7% | +5.7% | ok |
-| Heerenveen v Cambuur (N1) | 1X2 A | 5.75 Unibet | 18.2% | +4.7% | +4.7% | ok |
-| Burnley v Preston (E1) | 1X2 A | 5.10 LeoVegas | 20.5% | +4.3% | +4.3% | ok |
-| Cardiff v Lincoln (E1) | 1X2 A | 4.50 LeoVegas | 23.1% | +4.0% | +3.9% | ok |
-| Venezia v Sassuolo (I1) | 1X2 H | 2.35 Coolbet | 44.2% | +3.8% | +3.8% | ok |
-| Elversberg v Stuttgart (D1) | 1X2 H | 3.90 Unibet | 26.6% | +3.6% | +3.6% | insufficient team history |
-| Fiorentina v Cagliari (I1) | 1X2 D | 4.22 1xBet | 24.5% | +3.5% | +3.5% | ok |
-| Sheffield United v West Ham (E1) | 1X2 D | 3.65 LeoVegas | 28.3% | +3.3% | +3.3% | ok |
-| Monza v Como (I1) | 1X2 A | 1.49 1xBet | 69.3% | +3.2% | +3.2% | ok |
+| Heerenveen v Cambuur (N1) | 1X2 A | 5.75 Unibet | 18.4% | +5.7% | +5.7% | ok |
+| Villarreal v Sociedad (SP1) | 1X2 A | 4.00 1xBet | 26.3% | +5.2% | +5.2% | ok |
+| Burnley v Preston (E1) | 1X2 A | 5.10 LeoVegas | 20.6% | +4.9% | +4.9% | ok |
+| Getafe v Valencia (SP1) | 1X2 D | 3.16 1xBet | 33.0% | +4.4% | +4.4% | ok |
+| Portsmouth v West Brom (E1) | 1X2 A | 2.38 LeoVegas | 43.8% | +4.2% | +4.2% | ok |
+| Cardiff v Lincoln (E1) | 1X2 A | 4.50 LeoVegas | 23.1% | +4.1% | +4.1% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
