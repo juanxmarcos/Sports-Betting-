@@ -90,7 +90,7 @@ jobs:
           # The database is committed compressed (2026-11-30): data/sbi.sqlite passed GitHub's 100 MB limit.
           python -m sbi pack-db
           git rm --cached --ignore-unmatch -q data/sbi.sqlite
-          git add data/sbi.sqlite.gz data/*.json data/analysis data/backtest reports docs/dev docs/data ledger || true
+          git add data/sbi.sqlite.gz data/*.json data/analysis data/backtest reports docs/dev docs/data docs/index.html ledger || true   # index.html: asset ?v= stamp (issue #98)
           git diff --cached --quiet || git commit -m "Doyen research run $(date -u +%Y-%m-%dT%H:%MZ)"
           git push
       # Size warning (owner request 2026-11-30): GitHub refuses files over 100 MB. Weeks before the

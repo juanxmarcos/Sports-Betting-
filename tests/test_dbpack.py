@@ -65,3 +65,11 @@ def test_workflow_warns_on_size_and_guards_odds_during_an_outage():
     assert "github.event.schedule != '47 10 * * *'" in guard and "github.event.schedule != '47 22 * * *'" in guard
     assert "--label data-run-failed --state open" in guard and "pause_odds=true" in guard
     assert "steps.outage.outputs.pause_odds != 'true' && secrets.ODDS_API_KEY || ''" in wf
+
+
+def test_daily_run_commits_the_stamped_index():
+    """2026-12-04: the build stamps docs/index.html with ?v=<build id>, but the run never committed it,
+    so the live stamp stayed the same since November and returning visitors could get cached code."""
+    wf = (ROOT / ".github" / "workflows" / "daily.yml").read_text()
+    add = next(line for line in wf.splitlines() if "git add data/sbi.sqlite.gz" in line)
+    assert "docs/index.html" in add
