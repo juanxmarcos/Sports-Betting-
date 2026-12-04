@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:00:21+00:00",
+ "generated": "2026-12-04T19:27:57+00:00",
  "date": "2026-12-04",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,7 +15,7 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 9,
+  "events_today": 8,
   "by_sport": {
    "nba": {
     "events": 2,
@@ -28,16 +28,12 @@
     "fresh_prices": 6,
     "stored_model": 6,
     "events_with_candidate_legs": 5
-   },
-   "tennis": {
-    "events": 1
    }
   },
   "candidate_legs": 9,
   "events_with_candidate_legs": 7,
   "pool_legs": 4,
   "excluded": {
-   "event: no fresh result-market prices": 1,
    "event: probability outside research band": 1,
    "leg: no bookmaker at or above fair value": 3
   }
@@ -88,7 +84,7 @@
      "price": 1.23,
      "fair_prob_ex_book": 0.837133,
      "model_prob": 0.820031,
-     "odds_updated": "2026-12-04T19:02:11+00:00"
+     "odds_updated": "2026-12-04T19:28:43+00:00"
     },
     {
      "event_id": "football:SP1:20261204:alaves:espanol",
@@ -101,7 +97,7 @@
      "price": 1.99,
      "fair_prob_ex_book": 0.513462,
      "model_prob": 0.473182,
-     "odds_updated": "2026-12-04T19:02:11+00:00"
+     "odds_updated": "2026-12-04T19:28:43+00:00"
     }
    ]
   }
@@ -113,11 +109,11 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-04T19:02:09+00:00",
-  "credits_spent_last_run": 8,
+  "at": "2026-12-04T19:28:51+00:00",
+  "credits_spent_last_run": 0,
   "credits_remaining": "440"
  },
- "ledger_rows_added": 1,
+ "ledger_rows_added": 0,
  "shadow_settlement": {
   "rows": 14,
   "won": 3,
