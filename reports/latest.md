@@ -1,17 +1,17 @@
 # Sports Betting Doyen — Daily Report, 2026-12-04
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 04 Dec 06:19 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Fri 04 Dec 09:35 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 152 |
+| Events discovered | 151 |
 | Events with fresh odds | 113 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 65 |
-| Markets evaluated | 547 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 62 |
+| Markets evaluated | 519 |
 | Events passing all rules | 9 |
 | Published today | **5** |
 | Highest estimated EV | +5.9% |

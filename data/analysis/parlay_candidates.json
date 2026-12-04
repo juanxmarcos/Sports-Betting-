@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T11:19:49+00:00",
+ "generated": "2026-12-04T14:35:48+00:00",
  "date": "2026-12-04",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,7 +15,7 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 17,
+  "events_today": 16,
   "by_sport": {
    "nba": {
     "events": 2,
@@ -30,14 +30,14 @@
     "events_with_candidate_legs": 3
    },
    "tennis": {
-    "events": 8
+    "events": 7
    }
   },
   "candidate_legs": 8,
   "events_with_candidate_legs": 5,
   "pool_legs": 3,
   "excluded": {
-   "event: no fresh result-market prices": 8,
+   "event: no fresh result-market prices": 7,
    "event: probability outside research band": 1,
    "event: too few independent bookmakers": 3,
    "leg: no bookmaker at or above fair value": 2
@@ -88,8 +88,8 @@
      "start_utc": "2026-12-04T19:00:00+00:00",
      "price": 2.24,
      "fair_prob_ex_book": 0.447709,
-     "model_prob": 0.374955,
-     "odds_updated": "2026-12-04T11:21:25+00:00"
+     "model_prob": 0.374951,
+     "odds_updated": "2026-12-04T14:37:19+00:00"
     },
     {
      "event_id": "football:I1:20261204:bologna:roma",
@@ -101,24 +101,24 @@
      "start_utc": "2026-12-04T19:45:00+00:00",
      "price": 1.84,
      "fair_prob_ex_book": 0.547712,
-     "model_prob": 0.557789,
-     "odds_updated": "2026-12-04T11:21:23+00:00"
+     "model_prob": 0.557785,
+     "odds_updated": "2026-12-04T14:37:19+00:00"
     }
    ]
   }
  ],
  "baseline_straight_picks": {
-  "straight_picks_seen": 5,
-  "usable_legs_today": 5,
-  "combinations_checked": 26,
-  "passed_leg_screens": 3
+  "straight_picks_seen": 0,
+  "usable_legs_today": 0,
+  "combinations_checked": 0,
+  "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-04T11:21:24+00:00",
-  "credits_spent_last_run": 7,
+  "at": "2026-12-04T14:37:47+00:00",
+  "credits_spent_last_run": 0,
   "credits_remaining": "448"
  },
- "ledger_rows_added": 1,
+ "ledger_rows_added": 0,
  "shadow_settlement": {
   "rows": 13,
   "won": 3,
