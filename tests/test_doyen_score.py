@@ -43,4 +43,4 @@ def test_open_card_shows_the_ring_and_history_shows_the_number():
     assert "dscore" not in _card(plain, "pe-x")                    # no score published: no ring
     hist = _run({"data": _data([], history=[dict(_rec("pe-h", result="lost"), doyen_score=3.1)]),
                  "now": ph._iso(NOW), "hash": "#/history"})
-    assert re.search(r'data-doyen-score="3.1"[^>]*>Doyen Score <b>3.1</b>', hist)
+    assert re.search(r'class="spill low" data-doyen-score="3.1"[^>]*><i></i>Doyen Score <b>3.1</b> Risky', hist)
