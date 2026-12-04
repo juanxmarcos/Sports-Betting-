@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T14:50:29+00:00",
+  "generated": "2026-12-04T15:08:45+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,34 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261204:186878",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-04T15:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261204:186915",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-04T15:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261204:186917",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-04T15:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261204:186901",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-04T15:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
     {
       "event_id": "tennis:WTA:20261204:186916",
       "league": "TENNIS:WTA",

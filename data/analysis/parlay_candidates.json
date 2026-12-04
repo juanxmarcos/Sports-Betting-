@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T14:49:12+00:00",
+ "generated": "2026-12-04T15:07:25+00:00",
  "date": "2026-12-04",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,7 +15,7 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 16,
+  "events_today": 12,
   "by_sport": {
    "nba": {
     "events": 2,
@@ -30,14 +30,14 @@
     "events_with_candidate_legs": 3
    },
    "tennis": {
-    "events": 7
+    "events": 3
    }
   },
   "candidate_legs": 8,
   "events_with_candidate_legs": 5,
   "pool_legs": 3,
   "excluded": {
-   "event: no fresh result-market prices": 7,
+   "event: no fresh result-market prices": 3,
    "event: probability outside research band": 1,
    "event: too few independent bookmakers": 3,
    "leg: no bookmaker at or above fair value": 2
@@ -89,7 +89,7 @@
      "price": 2.24,
      "fair_prob_ex_book": 0.447709,
      "model_prob": 0.374951,
-     "odds_updated": "2026-12-04T14:49:58+00:00"
+     "odds_updated": "2026-12-04T15:08:12+00:00"
     },
     {
      "event_id": "football:I1:20261204:bologna:roma",
@@ -101,8 +101,8 @@
      "start_utc": "2026-12-04T19:45:00+00:00",
      "price": 1.84,
      "fair_prob_ex_book": 0.547712,
-     "model_prob": 0.557785,
-     "odds_updated": "2026-12-04T14:49:58+00:00"
+     "model_prob": 0.557784,
+     "odds_updated": "2026-12-04T15:08:12+00:00"
     }
    ]
   }
@@ -114,7 +114,7 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-04T14:50:06+00:00",
+  "at": "2026-12-04T15:08:19+00:00",
   "credits_spent_last_run": 0,
   "credits_remaining": "448"
  },

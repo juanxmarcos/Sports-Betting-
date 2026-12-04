@@ -1,4 +1,4 @@
-# Sports Betting Doyen — diagnostics (2026-12-04 14:50 UTC)
+# Sports Betting Doyen — diagnostics (2026-12-04 15:08 UTC)
 
 ## Opportunity funnel (next 7 days)
 
@@ -10,12 +10,12 @@
   - market rejections: EV below threshold (82), too few bookmakers (62), odds outside range (3)
   - primary blocker per event: prices are in line with the sharp market (11), value only at long odds outside the allowed range (1), qualified (1), too few bookmakers price these markets (1)
 
-**NBA**: events discovered 26 → complete history 26 → valid forecast 26 → fresh odds available 4 → stale odds only 0 → three plus bookmakers 4 → fully evaluated 4 → markets evaluated 40 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 2
-  - market rejections: EV below threshold (22), too few bookmakers (18)
+**NBA**: events discovered 26 → complete history 26 → valid forecast 26 → fresh odds available 4 → stale odds only 0 → three plus bookmakers 4 → fully evaluated 4 → markets evaluated 38 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 2
+  - market rejections: EV below threshold (20), too few bookmakers (18)
   - primary blocker per event: no bookmaker prices yet (22), prices are in line with the sharp market (4)
 
-**TENNIS**: events discovered 13 → complete history 6 → valid forecast 13 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
-  - primary blocker per event: no bookmaker prices yet (13)
+**TENNIS**: events discovered 9 → complete history 3 → valid forecast 9 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
+  - primary blocker per event: no bookmaker prices yet (9)
 
 ## Odds freshness (events in next 48h)
 
@@ -30,22 +30,22 @@
 
 ## Providers
 
-- football-data:fixtures: last success 2026-12-04T14:49:13+00:00
-- football-data:E0: last success 2026-12-04T14:49:13+00:00
-- football-data:E1: last success 2026-12-04T14:49:13+00:00
-- football-data:SP1: last success 2026-12-04T14:49:13+00:00
-- football-data:D1: last success 2026-12-04T14:49:13+00:00
-- football-data:I1: last success 2026-12-04T14:49:13+00:00
-- football-data:F1: last success 2026-12-04T14:49:13+00:00
-- football-data:N1: last success 2026-12-04T14:49:14+00:00
-- football-data:P1: last success 2026-12-04T14:49:14+00:00
-- football-data:B1: last success 2026-12-04T14:49:14+00:00
-- football-data:SC0: last success 2026-12-04T14:49:14+00:00
-- espn:international: last success 2026-12-04T14:49:58+00:00
-- the-odds-api: last success 2026-12-04T14:50:08+00:00 · last error 2026-11-26T05:17:11+00:00 The Odds API quota/rate limit reached (HTTP 429)
-- espn:nfl: last success 2026-12-04T14:49:58+00:00
-- espn:nba: last success 2026-12-04T14:49:58+00:00
-- espn:tennis: last success 2026-12-04T14:50:22+00:00
+- football-data:fixtures: last success 2026-12-04T15:07:26+00:00
+- football-data:E0: last success 2026-12-04T15:07:27+00:00
+- football-data:E1: last success 2026-12-04T15:07:27+00:00
+- football-data:SP1: last success 2026-12-04T15:07:27+00:00
+- football-data:D1: last success 2026-12-04T15:07:27+00:00
+- football-data:I1: last success 2026-12-04T15:07:27+00:00
+- football-data:F1: last success 2026-12-04T15:07:27+00:00
+- football-data:N1: last success 2026-12-04T15:07:27+00:00
+- football-data:P1: last success 2026-12-04T15:07:27+00:00
+- football-data:B1: last success 2026-12-04T15:07:28+00:00
+- football-data:SC0: last success 2026-12-04T15:07:28+00:00
+- espn:international: last success 2026-12-04T15:08:12+00:00
+- the-odds-api: last success 2026-12-04T15:08:21+00:00 · last error 2026-11-26T05:17:11+00:00 The Odds API quota/rate limit reached (HTTP 429)
+- espn:nfl: last success 2026-12-04T15:08:12+00:00
+- espn:nba: last success 2026-12-04T15:08:12+00:00
+- espn:tennis: last success 2026-12-04T15:08:36+00:00
 - espn:golf: last success 2026-11-12T20:55:40+00:00
-- espn:context: last success 2026-12-04T14:50:06+00:00
-- espn:club-fixtures: last success 2026-12-04T14:49:33+00:00
+- espn:context: last success 2026-12-04T15:08:19+00:00
+- espn:club-fixtures: last success 2026-12-04T15:07:47+00:00
