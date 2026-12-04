@@ -713,6 +713,8 @@ owner review.
 
 ### 11.9 Typical odds and likelihood ranking (issue #112, owner decision 2026-11-23)
 
+> Superseded for new parlays by **11.10** (`parlay-estimated-v5`, 2026-11-26). The typical price and the consensus rules below still apply.
+
 **Owner decision (2026-11-23):** *"We don't want to compare sportsbooks since I will not be using any of those. I use
 Betano and Solcasino."* Neither sportsbook is in Doyen's free odds data (31 bookmakers stored, none of them). Before
 this change every estimated parlay was priced at one bookmaker, and since #106 its value came mainly from that
@@ -749,3 +751,39 @@ rows store `bookmaker = "consensus"` (the price basis, not a sportsbook) and, on
 and a real slip may also pay less than the product of single prices. Joint probabilities assume independent legs and
 are unvalidated. With no value requirement the expected paper P/L is slightly negative by construction (the margin);
 the record to watch is the win rate against the expected wins.
+
+### 11.10 Sensible parlays, the Doyen Score and the current cards (owner decisions 2026-11-26 to 2026-12-04)
+
+The owner asked for "good, sensible parlays, professionally studied", not the ones that pay the most. Since
+2026-11-26 new parlays use `parlay-estimated-v5`; `parlay-estimated-v4` and `-v3` stay in `LEGACY_METHODS`, and
+every earlier ledger row is kept as published.
+
+| Rule | `parlay-estimated-v5` (code: `sbi/parlay_estimated.py`) |
+|---|---|
+| Leg filter (`sensible`) | De-vigged market consensus **≥ 60%** (`MIN_LEG_MARKET_PROB`; 65% for a few hours on 2026-11-26), typical price **≥ 1.15** (`MIN_LEG_PRICE`), and Doyen's model, where it has one, not below the market by more than `MAX_MODEL_BELOW_MARKET`. |
+| One-sportsbook legs | Since 2026-12-01 a **model-backed** leg may be priced by one sportsbook (`MIN_PRICE_BOOKS_MODEL = 1`), e.g. ESPN's free DraftKings or Bet365 lines; the model must still agree with that book's de-vigged price. Market-only legs (no model) still need a 2-bookmaker consensus. Python `card_problem` and the browser apply the same rule. |
+| Sizes and volume | **2 or 3 legs** (`SIZE_BUCKETS`), up to **5 parlays a day** (`MAX_CARDS`, 3 per size), one leg per game, each game in one card. A day with nothing sensible shows fewer cards or none. |
+| Minimum combined odds | **2 legs ≥ 1.6, 3 legs ≥ 1.9** (`MIN_COMBINED_ODDS`), only to stop parlays that pay almost nothing. The site build publishes them as `estimated_parlays.min_combined_odds`; the browser re-checks cards against them (until 2026-12-01 it still had the v4 minimums and hid every new preview parlay). |
+| Ranking | Joint probability, as in v4. |
+| Why line | Each leg carries `why`: sportsbooks and market probability, Doyen's model, both teams' last five results and NBA/NFL key players out, built from stored data only (`leg_why`); a line whose data is missing is left out. |
+
+**Doyen Score.** Every card and every ledger row (`ledger_rows`) carries `doyen_score` (0–10) and `doyen_label`:
+`10 × (0.6 × likelihood + 0.4 × value)`. Likelihood is the estimated hit chance judged for the parlay's size
+(`SCORE_HIT_RANGE`: 2 legs 30% → 0 and 62% → full marks; 3 legs 18% → 50%). Value is Doyen's probability ×
+estimated odds − 1, from −15% (0) to +5% (full marks; `SCORE_EV_RANGE`), because the price includes the margin.
+Labels: **9+ Elite, 8+ Strong, 7+ Good, 5.5+ Fair, below Risky** (`SCORE_TIERS`); the browser derives the label
+from the score so older rows show the current labels. History has a win-rate table by label.
+
+**Cards today (2026-12-04).**
+- Combined prices built from the legs show as **"Estimated odds"** (`TYPICAL_ODDS_LABEL`). A verified quote card
+  (sections 1–10) names its sportsbook and quoted odds.
+- One note below a day's cards says "Sportsbook odds may differ." (`TYPICAL_ODDS_NOTE`).
+- The fair-price line is removed. "Potential payout" is stake × odds, stake included; the default stake is $10 and
+  the amount can be edited.
+- Future days use the same banner and cards, with one short line saying they may change before the day.
+- The trust check (settled parlays since 2026-11-24: estimated versus actual hit rate) is shown in History only.
+
+**Odds supply.** The Odds API's free tier (500 credits a month) is asked for soccer match results only (1 credit
+per league, since 2026-12-01). Over/Under goals and many other lines come free from ESPN's scoreboards and game
+summaries. NBA lines usually appear about a day before tip-off, so further-out days fill in as they approach.
+
