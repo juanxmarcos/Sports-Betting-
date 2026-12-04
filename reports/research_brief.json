@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-04T15:08:45+00:00",
+  "generated": "2026-12-04T15:19:10+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -645,6 +645,13 @@
       "kickoff_utc": "2026-12-06T14:30:00+00:00",
       "home": "Schalke 04",
       "away": "Dortmund"
+    },
+    {
+      "event_id": "football:SP1:20261206:ath-bilbao:real-madrid",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-06T15:15:00+00:00",
+      "home": "Ath Bilbao",
+      "away": "Real Madrid"
     }
   ]
 }

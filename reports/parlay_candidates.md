@@ -1,4 +1,4 @@
-# Parlay candidates (shadow) — 2026-12-04 10:07 New York
+# Parlay candidates (shadow) — 2026-12-04 10:17 New York
 
 Developer-only. **Nothing here is published.** Prices are computed products of single-market quotes (`computed_product_not_a_quote`), not bookmaker combined quotes. Method `parlay-fullslate-shadow-v1`; no network request, no API credit.
 
@@ -27,7 +27,7 @@ Excluded: {"event: no fresh result-market prices": 3, "event: probability outsid
 | 5 | 0 | 0 |
 | 6 | 0 | 0 |
 
-The Odds API (read from job log, not called here): last run 2026-12-04T15:08:19+00:00, spent 0, remaining 448.
+The Odds API (read from job log, not called here): last run 2026-12-04T15:18:42+00:00, spent 0, remaining 448.
 
 ## 2. Shadow shortlist (not shown on the homepage)
 
