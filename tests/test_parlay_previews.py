@@ -140,9 +140,11 @@ def test_home_preview_day_shows_badge_and_price_time():
     html = render(eblock([ecard("pe-t")], previews=_previews({DAYS[0]: [pcard("pe-p", DAYS[0])]})), hday="1")
     assert 'data-parlay="pe-p"' in html and 'data-parlay="pe-t"' not in html
     card = html[html.index("<article"):html.index("</article>")]
-    assert f'<span class="pill preview">{pe.PREVIEW_BADGE}</span>' in card and "Estimate</span>" in card
+    # Owner 2026-12-04: no preview pill on the cards; the banner stays, titled with the day.
+    assert "pill preview" not in card and "Estimate</span>" in card
     assert "check your book" not in card      # footnotes removed (owner, 2026-11-18)
-    assert "Preview parlays" in html and 'class="on" data-f="hday" data-v="1"' in html
+    assert 'data-hero' in html and "Saturday's top parlays</h1>" in html and "Preview parlays" not in html
+    assert 'class="on" data-f="hday" data-v="1"' in html
 
 
 @needs_node
