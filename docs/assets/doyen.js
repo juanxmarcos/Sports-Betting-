@@ -423,7 +423,11 @@
   // Issue #84: the competition (e.g. "NBA", "Premier League") on every leg and pick, from the
   // build's display mapping (competition_name); a raw competition name is the fallback, never blank.
   const compName = (x) => String((x && (x.competition_name || x.competition)) || "").trim();
-  const legComp = (l) => compName(l) ? `<span class="lg-c" data-comp>${esc(compName(l))}</span>` : "";
+  // Owner 2026-12-04: a small coloured sport badge on every leg, so cards are easier to scan.
+  const SPORT_OF = (l) => { const s = String((l && l.sport) || (l && l.event_id) || "").toLowerCase();
+    return s.startsWith("soccer") || s.startsWith("football") ? "soccer" : (s.startsWith("nba") ? "nba" : (s.startsWith("nfl") ? "nfl" : (s.startsWith("tennis") ? "tennis" : ""))); };
+  const sportBadge = (l) => { const k = SPORT_OF(l); return k && ICON[k] ? `<span class="sb ${k}" aria-hidden="true">${ICON[k]}</span>` : ""; };
+  const legComp = (l) => (compName(l) || sportBadge(l)) ? `<span class="lg-c" data-comp>${sportBadge(l)}${esc(compName(l))}</span>` : "";
   const oddsNote = () => `<p class="small muted odds-note" data-odds-note>${esc(EC.note)}</p>`;
   // Owner request 2026-11-26: the fair price of a parlay, from each leg's de-vigged market consensus.
   // If the owner's sportsbook pays more than this, the parlay is paying more than it should.
@@ -578,7 +582,7 @@
       return p + `</section>` + singlesSection(day, true);
     }
     const rec = recordedToday(E, est.map((r) => r.parlay_id));     // issue #57: started and settled cards stay
-    let h = `<div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's top parlays</h1>${yesterdayLine(E)}${seg}`;
+    let h = `<div class="hero" data-hero><div class="hero-in"><div class="eyebrow">${esc(fmtDay(today))}</div><h1 style="margin-top:6px">Today's top parlays</h1><p class="hero-sub">Sensible parlays, studied daily.</p></div></div>${yesterdayLine(E)}${seg}`;
     h += `<section class="section first" id="parlays">${trustLine()}`;
     // Issue #98: every parlay for today has started or settled and none is open: point to the next day.
     const openRec = rec.some((r) => !FINAL[r.result] && Math.min(...r.legs.map((l) => isoT(l.start_utc))) > Date.now());

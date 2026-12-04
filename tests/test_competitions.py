@@ -2,6 +2,7 @@
 
 Display mapping only. Teams, prices and games below are test data, never real quotes."""
 import json
+import re
 from shutil import which as shutil_which
 import sqlite3
 import subprocess
@@ -143,8 +144,9 @@ def test_card_with_an_nba_and_a_premier_league_leg_shows_both_competitions():
     html = _run()
     for pid in ("pe-c", "pe-l"):                                   # today's card and the started ledger card
         card = _card(html, pid)
-        assert '<span class="lg-c" data-comp>NBA</span>Home 0 vs. Away 0' in card
-        assert '<span class="lg-c" data-comp>Premier League</span>Home 1 vs. Away 1' in card
+        # 2026-12-04: a sport badge sits in front of the competition name
+        assert re.search(r'<span class="lg-c" data-comp><span class="sb nba"[^>]*>.*?</span>NBA</span>Home 0 vs. Away 0', card)
+        assert re.search(r'<span class="lg-c" data-comp><span class="sb soccer"[^>]*>.*?</span>Premier League</span>Home 1 vs. Away 1', card)
 
 
 def test_history_and_single_picks_show_the_competition():
