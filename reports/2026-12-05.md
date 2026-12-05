@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-05
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sat 05 Dec 13:58 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sat 05 Dec 15:47 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 134 |
+| Events discovered | 135 |
 | Events with fresh odds | 93 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 37 |
-| Markets evaluated | 384 |
-| Events passing all rules | 4 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 62 |
+| Markets evaluated | 540 |
+| Events passing all rules | 7 |
 | Published today | **5** |
 | Highest estimated EV | +6.0% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Milan v Parma (I1) | 1X2 D | 7.36 1xBet | 14.2% | +4.4% | +4.4% | odds outside range |
+| Fiorentina v Cagliari (I1) | 1X2 A | 5.60 Unibet | 19.1% | +6.9% | +6.9% | ok |
 | Burnley v Preston (E1) | 1X2 A | 5.20 LeoVegas | 20.1% | +4.4% | +4.4% | ok |
+| Genoa v Torino (I1) | 1X2 D | 3.35 Unibet | 31.0% | +4.0% | +4.0% | ok |
 | Millwall v Sheffield United (E1) | 1X2 H | 2.40 LeoVegas | 43.1% | +3.5% | +3.5% | ok |
 | Elche v Sevilla (SP1) | 1X2 D | 3.57 1xBet | 29.0% | +3.4% | +3.4% | ok |
 | Newcastle v Sunderland (E0) | 1X2 A | 4.90 Unibet | 21.0% | +3.1% | +3.1% | ok |
-| Fiorentina v Cagliari (I1) | 1X2 A | 5.35 1xBet | 19.2% | +2.9% | +2.9% | EV below threshold |
-| Genoa v Torino (I1) | 1X2 D | 3.31 1xBet | 31.0% | +2.7% | +2.7% | EV below threshold |
+| Fiorentina v Cagliari (I1) | 1X2 D | 4.25 Unibet | 24.2% | +3.0% | +3.0% | ok |
 | Getafe v Valencia (SP1) | 1X2 A | 3.30 Coolbet | 31.1% | +2.6% | +2.6% | EV below threshold |
-| Venezia v Sassuolo (I1) | 1X2 D | 3.67 1xBet | 27.8% | +2.2% | +2.2% | EV below threshold |
 | Osasuna v Elche (SP1) | 1X2 H | 2.10 1xBet | 48.6% | +2.1% | +2.1% | EV below threshold |
+| Venezia v Sassuolo (I1) | 1X2 D | 3.70 Unibet | 27.6% | +2.1% | +2.1% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -220,8 +220,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 116 · W 45 / L 70 / P 1 ·
-profit -22.02u · yield -19.0%
-(95% CI -37.8% to +1.4%) ·
+Settled 117 · W 46 / L 70 / P 1 ·
+profit -21.31u · yield -18.2%
+(95% CI -38.2% to +2.2%) ·
 avg CLV -0.1% · max drawdown 23.45u.
-*Only 116 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 117 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*

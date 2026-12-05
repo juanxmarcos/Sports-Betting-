@@ -1,78 +1,8 @@
 {
-  "generated": "2026-12-05T19:00:58+00:00",
+  "generated": "2026-12-05T20:48:44+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [],
   "upcoming_events": [
-    {
-      "event_id": "football:N1:20261205:az-alkmaar:psv-eindhoven",
-      "league": "N1",
-      "kickoff_utc": "2026-12-05T19:00:00+00:00",
-      "home": "AZ Alkmaar",
-      "away": "PSV Eindhoven"
-    },
-    {
-      "event_id": "football:I1:20261205:napoli:lecce",
-      "league": "I1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Napoli",
-      "away": "Lecce"
-    },
-    {
-      "event_id": "football:F1:20261205:monaco:angers",
-      "league": "F1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Monaco",
-      "away": "Angers"
-    },
-    {
-      "event_id": "football:F1:20261205:lens:le-havre",
-      "league": "F1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Lens",
-      "away": "Le Havre"
-    },
-    {
-      "event_id": "football:F1:20261205:paris-fc:le-mans",
-      "league": "F1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Paris FC",
-      "away": "Le Mans"
-    },
-    {
-      "event_id": "football:F1:20261205:strasbourg:lorient",
-      "league": "F1",
-      "kickoff_utc": "2026-12-05T19:45:00+00:00",
-      "home": "Strasbourg",
-      "away": "Lorient"
-    },
-    {
-      "event_id": "football:E0:20261205:brentford:man-city",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T20:00:00+00:00",
-      "home": "Brentford",
-      "away": "Man City"
-    },
-    {
-      "event_id": "football:SP1:20261205:barcelona:celta",
-      "league": "SP1",
-      "kickoff_utc": "2026-12-05T20:00:00+00:00",
-      "home": "Barcelona",
-      "away": "Celta"
-    },
-    {
-      "event_id": "football:N1:20261205:for-sittard:zwolle",
-      "league": "N1",
-      "kickoff_utc": "2026-12-05T20:00:00+00:00",
-      "home": "For Sittard",
-      "away": "Zwolle"
-    },
-    {
-      "event_id": "football:P1:20261205:sp-braga:arouca",
-      "league": "P1",
-      "kickoff_utc": "2026-12-05T20:30:00+00:00",
-      "home": "Sp Braga",
-      "away": "Arouca"
-    },
     {
       "event_id": "nba:NBA:20261206:401909452",
       "league": "NBA",
@@ -415,6 +345,34 @@
       "kickoff_utc": "2026-12-07T17:30:00+00:00",
       "home": "Venezia",
       "away": "Sassuolo"
+    },
+    {
+      "event_id": "football:I1:20261207:fiorentina:cagliari",
+      "league": "I1",
+      "kickoff_utc": "2026-12-07T19:45:00+00:00",
+      "home": "Fiorentina",
+      "away": "Cagliari"
+    },
+    {
+      "event_id": "football:SP1:20261207:sevilla:malaga",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-07T20:00:00+00:00",
+      "home": "Sevilla",
+      "away": "Malaga"
+    },
+    {
+      "event_id": "football:SC0:20261207:hibernian:rangers",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-07T20:00:00+00:00",
+      "home": "Hibernian",
+      "away": "Rangers"
+    },
+    {
+      "event_id": "football:P1:20261207:alverca:moreirense",
+      "league": "P1",
+      "kickoff_utc": "2026-12-07T20:15:00+00:00",
+      "home": "Alverca",
+      "away": "Moreirense"
     }
   ]
 }
