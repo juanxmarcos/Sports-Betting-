@@ -1,378 +1,8 @@
 {
-  "generated": "2026-12-05T09:02:06+00:00",
+  "generated": "2026-12-05T19:00:58+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [
-    {
-      "rec_id": "7ca6050429d77018",
-      "event_id": "football:E0:20261205:chelsea:liverpool",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Chelsea",
-      "away": "Liverpool",
-      "market": "OU",
-      "selection": "under",
-      "line": 3.5,
-      "odds": 1.7407,
-      "bookmaker": "consensus",
-      "final_prob": 0.5589196841354634,
-      "ev": -0.02708850582539879
-    },
-    {
-      "rec_id": "1b4f659ab81c6d12",
-      "event_id": "football:D1:20261205:augsburg:fc-koln",
-      "league": "D1",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "Augsburg",
-      "away": "FC Koln",
-      "market": "OU",
-      "selection": "under",
-      "line": 3.5,
-      "odds": 1.7692,
-      "bookmaker": "consensus",
-      "final_prob": 0.5561853694439377,
-      "ev": -0.015996844379785324
-    },
-    {
-      "rec_id": "a32cd1f12b63309b",
-      "event_id": "football:E0:20261205:aston-villa:crystal-palace",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Aston Villa",
-      "away": "Crystal Palace",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.68,
-      "bookmaker": "consensus",
-      "final_prob": 0.6105378473727404,
-      "ev": 0.025703583586203838
-    },
-    {
-      "rec_id": "425a3734f24063ce",
-      "event_id": "football:SC0:20261205:motherwell:kilmarnock",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Motherwell",
-      "away": "Kilmarnock",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.8696,
-      "bookmaker": "consensus",
-      "final_prob": 0.5668087901797196,
-      "ev": 0.059705714120003694
-    },
-    {
-      "rec_id": "f48a1e31e83f708c",
-      "event_id": "football:SC0:20261205:st-mirren:hearts",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "St Mirren",
-      "away": "Hearts",
-      "market": "1X2",
-      "selection": "A",
-      "line": null,
-      "odds": 1.7143,
-      "bookmaker": "consensus",
-      "final_prob": 0.6141343076557921,
-      "ev": 0.05281044361432441
-    }
-  ],
+  "open_selections": [],
   "upcoming_events": [
-    {
-      "event_id": "football:E0:20261205:chelsea:liverpool",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Chelsea",
-      "away": "Liverpool"
-    },
-    {
-      "event_id": "football:E1:20261205:bolton:blackburn",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Bolton",
-      "away": "Blackburn"
-    },
-    {
-      "event_id": "football:E1:20261205:bristol-city:swansea",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Bristol City",
-      "away": "Swansea"
-    },
-    {
-      "event_id": "football:E1:20261205:middlesbrough:derby",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Middlesbrough",
-      "away": "Derby"
-    },
-    {
-      "event_id": "football:E1:20261205:watford:millwall",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T12:30:00+00:00",
-      "home": "Watford",
-      "away": "Millwall"
-    },
-    {
-      "event_id": "football:SP1:20261205:santander:la-coruna",
-      "league": "SP1",
-      "kickoff_utc": "2026-12-05T13:00:00+00:00",
-      "home": "Santander",
-      "away": "La Coruna"
-    },
-    {
-      "event_id": "football:I1:20261205:monza:como",
-      "league": "I1",
-      "kickoff_utc": "2026-12-05T14:00:00+00:00",
-      "home": "Monza",
-      "away": "Como"
-    },
-    {
-      "event_id": "tennis:WTA:20261205:186875",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-05T14:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "football:D1:20261205:union-berlin:hamburg",
-      "league": "D1",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "Union Berlin",
-      "away": "Hamburg"
-    },
-    {
-      "event_id": "football:D1:20261205:leverkusen:m-gladbach",
-      "league": "D1",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "Leverkusen",
-      "away": "M'gladbach"
-    },
-    {
-      "event_id": "football:D1:20261205:augsburg:fc-koln",
-      "league": "D1",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "Augsburg",
-      "away": "FC Koln"
-    },
-    {
-      "event_id": "football:D1:20261205:rb-leipzig:mainz",
-      "league": "D1",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "RB Leipzig",
-      "away": "Mainz"
-    },
-    {
-      "event_id": "football:D1:20261205:freiburg:hoffenheim",
-      "league": "D1",
-      "kickoff_utc": "2026-12-05T14:30:00+00:00",
-      "home": "Freiburg",
-      "away": "Hoffenheim"
-    },
-    {
-      "event_id": "football:E0:20261205:bournemouth:hull",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Bournemouth",
-      "away": "Hull"
-    },
-    {
-      "event_id": "football:E0:20261205:aston-villa:crystal-palace",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Aston Villa",
-      "away": "Crystal Palace"
-    },
-    {
-      "event_id": "football:E0:20261205:leeds:ipswich",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Leeds",
-      "away": "Ipswich"
-    },
-    {
-      "event_id": "football:E0:20261205:man-united:coventry",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Man United",
-      "away": "Coventry"
-    },
-    {
-      "event_id": "football:E1:20261205:cardiff:lincoln",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Cardiff",
-      "away": "Lincoln"
-    },
-    {
-      "event_id": "football:E1:20261205:charlton:birmingham",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Charlton",
-      "away": "Birmingham"
-    },
-    {
-      "event_id": "football:E1:20261205:norwich:wrexham",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Norwich",
-      "away": "Wrexham"
-    },
-    {
-      "event_id": "football:E1:20261205:portsmouth:west-brom",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Portsmouth",
-      "away": "West Brom"
-    },
-    {
-      "event_id": "football:E1:20261205:stoke:qpr",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Stoke",
-      "away": "QPR"
-    },
-    {
-      "event_id": "football:E1:20261205:wolves:southampton",
-      "league": "E1",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Wolves",
-      "away": "Southampton"
-    },
-    {
-      "event_id": "football:SC0:20261205:aberdeen:dundee-united",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Aberdeen",
-      "away": "Dundee United"
-    },
-    {
-      "event_id": "football:SC0:20261205:celtic:st-johnstone",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Celtic",
-      "away": "St Johnstone"
-    },
-    {
-      "event_id": "football:SC0:20261205:dundee:falkirk",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Dundee",
-      "away": "Falkirk"
-    },
-    {
-      "event_id": "football:SC0:20261205:motherwell:kilmarnock",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-05T15:00:00+00:00",
-      "home": "Motherwell",
-      "away": "Kilmarnock"
-    },
-    {
-      "event_id": "football:SP1:20261205:vallecano:levante",
-      "league": "SP1",
-      "kickoff_utc": "2026-12-05T15:15:00+00:00",
-      "home": "Vallecano",
-      "away": "Levante"
-    },
-    {
-      "event_id": "football:N1:20261205:willem-ii:feyenoord",
-      "league": "N1",
-      "kickoff_utc": "2026-12-05T15:30:00+00:00",
-      "home": "Willem II",
-      "away": "Feyenoord"
-    },
-    {
-      "event_id": "football:P1:20261205:nacional:benfica",
-      "league": "P1",
-      "kickoff_utc": "2026-12-05T15:30:00+00:00",
-      "home": "Nacional",
-      "away": "Benfica"
-    },
-    {
-      "event_id": "tennis:WTA:20261205:186876",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-05T15:30:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261205:186919",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-05T15:30:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "football:F1:20261205:lille:auxerre",
-      "league": "F1",
-      "kickoff_utc": "2026-12-05T16:15:00+00:00",
-      "home": "Lille",
-      "away": "Auxerre"
-    },
-    {
-      "event_id": "football:I1:20261205:frosinone:inter",
-      "league": "I1",
-      "kickoff_utc": "2026-12-05T17:00:00+00:00",
-      "home": "Frosinone",
-      "away": "Inter"
-    },
-    {
-      "event_id": "tennis:WTA:20261205:186918",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-05T17:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "football:E0:20261205:nott-m-forest:brighton",
-      "league": "E0",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "Nott'm Forest",
-      "away": "Brighton"
-    },
-    {
-      "event_id": "football:SP1:20261205:villarreal:sociedad",
-      "league": "SP1",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "Villarreal",
-      "away": "Sociedad"
-    },
-    {
-      "event_id": "football:D1:20261205:ein-frankfurt:werder-bremen",
-      "league": "D1",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "Ein Frankfurt",
-      "away": "Werder Bremen"
-    },
-    {
-      "event_id": "football:SC0:20261205:st-mirren:hearts",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "St Mirren",
-      "away": "Hearts"
-    },
-    {
-      "event_id": "football:INT:fifa.friendly:20261205:401930339",
-      "league": "INT:fifa.friendly",
-      "kickoff_utc": "2026-12-05T17:30:00+00:00",
-      "home": "England",
-      "away": "Ukraine"
-    },
-    {
-      "event_id": "football:N1:20261205:sparta-rotterdam:nijmegen",
-      "league": "N1",
-      "kickoff_utc": "2026-12-05T17:45:00+00:00",
-      "home": "Sparta Rotterdam",
-      "away": "Nijmegen"
-    },
-    {
-      "event_id": "football:P1:20261205:santa-clara:porto",
-      "league": "P1",
-      "kickoff_utc": "2026-12-05T18:00:00+00:00",
-      "home": "Santa Clara",
-      "away": "Porto"
-    },
     {
       "event_id": "football:N1:20261205:az-alkmaar:psv-eindhoven",
       "league": "N1",
@@ -458,13 +88,6 @@
       "away": "Memphis Grizzlies"
     },
     {
-      "event_id": "tennis:WTA:20261206:186881",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-06T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
       "event_id": "tennis:WTA:20261206:186920",
       "league": "TENNIS:WTA",
       "kickoff_utc": "2026-12-06T05:00:00+00:00",
@@ -540,6 +163,13 @@
       "kickoff_utc": "2026-12-06T14:00:00+00:00",
       "home": "Troyes",
       "away": "Lyon"
+    },
+    {
+      "event_id": "tennis:WTA:20261206:186881",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-06T14:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
     },
     {
       "event_id": "football:D1:20261206:schalke-04:dortmund",
@@ -778,6 +408,13 @@
       "kickoff_utc": "2026-12-07T02:00:00+00:00",
       "home": "Denver Nuggets",
       "away": "Sacramento Kings"
+    },
+    {
+      "event_id": "football:I1:20261207:venezia:sassuolo",
+      "league": "I1",
+      "kickoff_utc": "2026-12-07T17:30:00+00:00",
+      "home": "Venezia",
+      "away": "Sassuolo"
     }
   ]
 }
