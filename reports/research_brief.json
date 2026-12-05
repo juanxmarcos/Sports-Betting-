@@ -1,22 +1,84 @@
 {
-  "generated": "2026-12-05T03:55:28+00:00",
+  "generated": "2026-12-05T09:02:06+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "7ca6050429d77018",
+      "event_id": "football:E0:20261205:chelsea:liverpool",
+      "league": "E0",
+      "kickoff_utc": "2026-12-05T12:30:00+00:00",
+      "home": "Chelsea",
+      "away": "Liverpool",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.7407,
+      "bookmaker": "consensus",
+      "final_prob": 0.5589196841354634,
+      "ev": -0.02708850582539879
+    },
+    {
+      "rec_id": "1b4f659ab81c6d12",
+      "event_id": "football:D1:20261205:augsburg:fc-koln",
+      "league": "D1",
+      "kickoff_utc": "2026-12-05T14:30:00+00:00",
+      "home": "Augsburg",
+      "away": "FC Koln",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.7692,
+      "bookmaker": "consensus",
+      "final_prob": 0.5561853694439377,
+      "ev": -0.015996844379785324
+    },
+    {
+      "rec_id": "a32cd1f12b63309b",
+      "event_id": "football:E0:20261205:aston-villa:crystal-palace",
+      "league": "E0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Aston Villa",
+      "away": "Crystal Palace",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.68,
+      "bookmaker": "consensus",
+      "final_prob": 0.6105378473727404,
+      "ev": 0.025703583586203838
+    },
+    {
+      "rec_id": "425a3734f24063ce",
+      "event_id": "football:SC0:20261205:motherwell:kilmarnock",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-05T15:00:00+00:00",
+      "home": "Motherwell",
+      "away": "Kilmarnock",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.8696,
+      "bookmaker": "consensus",
+      "final_prob": 0.5668087901797196,
+      "ev": 0.059705714120003694
+    },
+    {
+      "rec_id": "f48a1e31e83f708c",
+      "event_id": "football:SC0:20261205:st-mirren:hearts",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-05T17:30:00+00:00",
+      "home": "St Mirren",
+      "away": "Hearts",
+      "market": "1X2",
+      "selection": "A",
+      "line": null,
+      "odds": 1.7143,
+      "bookmaker": "consensus",
+      "final_prob": 0.6141343076557921,
+      "ev": 0.05281044361432441
+    }
+  ],
   "upcoming_events": [
-    {
-      "event_id": "nba:NBA:20261205:401909452",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-05T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "nba:NBA:20261205:401909453",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-05T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
     {
       "event_id": "football:E0:20261205:chelsea:liverpool",
       "league": "E0",

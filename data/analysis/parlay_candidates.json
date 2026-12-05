@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-05T03:53:06+00:00",
- "date": "2026-12-04",
+ "generated": "2026-12-05T08:59:32+00:00",
+ "date": "2026-12-05",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
  "price_kind": "computed_product_not_a_quote",
@@ -15,74 +15,289 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 0,
-  "by_sport": {},
-  "candidate_legs": 0,
-  "events_with_candidate_legs": 0,
-  "pool_legs": 0,
+  "events_today": 54,
+  "by_sport": {
+   "nba": {
+    "events": 2,
+    "fresh_prices": 2,
+    "stored_model": 2,
+    "events_with_candidate_legs": 1
+   },
+   "soccer": {
+    "events": 48,
+    "fresh_prices": 47,
+    "stored_model": 48,
+    "events_with_candidate_legs": 25
+   },
+   "tennis": {
+    "events": 4
+   }
+  },
+  "candidate_legs": 30,
+  "events_with_candidate_legs": 26,
+  "pool_legs": 13,
   "excluded": {
-   "leg: no bookmaker at or above fair value": 0
+   "event: model and market disagree strongly": 2,
+   "event: no fresh result-market prices": 5,
+   "event: probability outside research band": 3,
+   "event: too few independent bookmakers": 18,
+   "leg: no bookmaker at or above fair value": 13
   }
  },
  "search": {
-  "evaluated": 0,
+  "evaluated": 50,
   "by_size": {
-   "2": 0,
-   "3": 0,
-   "4": 0,
+   "2": 24,
+   "3": 19,
+   "4": 7,
    "5": 0,
    "6": 0
   },
   "passing_by_size": {
-   "2": 0,
-   "3": 0,
-   "4": 0,
+   "2": 18,
+   "3": 13,
+   "4": 4,
    "5": 0,
    "6": 0
   },
-  "rejected_linked": 0,
+  "rejected_linked": 15,
   "truncated": false,
-  "bookmakers": 0
+  "bookmakers": 4
  },
- "candidates_found": 0,
- "shortlist": [],
+ "candidates_found": 35,
+ "shortlist": [
+  {
+   "id": "pc-6418183eaca6",
+   "bookmaker": "1xBet",
+   "n_legs": 4,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 4.0325,
+   "joint_prob_independent": 0.257361,
+   "computed_ev": 0.037813,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:E0:20261205:leeds:ipswich",
+     "sport": "soccer",
+     "league": "E0",
+     "title": "Leeds v Ipswich",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-05T15:00:00+00:00",
+     "price": 1.48,
+     "fair_prob_ex_book": 0.681852,
+     "model_prob": 0.677791,
+     "odds_updated": "2026-12-05T09:01:33+00:00"
+    },
+    {
+     "event_id": "football:I1:20261205:napoli:lecce",
+     "sport": "soccer",
+     "league": "I1",
+     "title": "Napoli v Lecce",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-05T19:45:00+00:00",
+     "price": 1.39,
+     "fair_prob_ex_book": 0.728186,
+     "model_prob": 0.71225,
+     "odds_updated": "2026-12-05T09:01:39+00:00"
+    },
+    {
+     "event_id": "football:SP1:20261205:barcelona:celta",
+     "sport": "soccer",
+     "league": "SP1",
+     "title": "Barcelona v Celta",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-05T20:00:00+00:00",
+     "price": 1.21,
+     "fair_prob_ex_book": 0.838682,
+     "model_prob": 0.841341,
+     "odds_updated": "2026-12-05T09:01:33+00:00"
+    },
+    {
+     "event_id": "nba:NBA:20261206:401909453",
+     "sport": "nba",
+     "league": "NBA",
+     "title": "Portland Trail Blazers v Memphis Grizzlies",
+     "market": "ML",
+     "selection": "home",
+     "start_utc": "2026-12-06T03:00:00+00:00",
+     "price": 1.62,
+     "fair_prob_ex_book": 0.618034,
+     "model_prob": 0.63245,
+     "odds_updated": "2026-12-05T09:01:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "pc-28ae376e72d2",
+   "bookmaker": "Unibet",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 5.712,
+   "joint_prob_independent": 0.178008,
+   "computed_ev": 0.016784,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:E1:20261205:bolton:blackburn",
+     "sport": "soccer",
+     "league": "E1",
+     "title": "Bolton v Blackburn",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-05T12:30:00+00:00",
+     "price": 2.38,
+     "fair_prob_ex_book": 0.425155,
+     "model_prob": 0.406138,
+     "odds_updated": "2026-12-05T09:01:38+00:00"
+    },
+    {
+     "event_id": "football:E0:20261205:nott-m-forest:brighton",
+     "sport": "soccer",
+     "league": "E0",
+     "title": "Nott'm Forest v Brighton",
+     "market": "1X2",
+     "selection": "A",
+     "start_utc": "2026-12-05T17:30:00+00:00",
+     "price": 2.4,
+     "fair_prob_ex_book": 0.418691,
+     "model_prob": 0.404445,
+     "odds_updated": "2026-12-05T09:01:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "pc-9caac498515c",
+   "bookmaker": "GTbets",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 2.812,
+   "joint_prob_independent": 0.359519,
+   "computed_ev": 0.010968,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:E1:20261205:norwich:wrexham",
+     "sport": "soccer",
+     "league": "E1",
+     "title": "Norwich v Wrexham",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-05T15:00:00+00:00",
+     "price": 1.85,
+     "fair_prob_ex_book": 0.543416,
+     "model_prob": 0.482412,
+     "odds_updated": "2026-12-05T09:01:38+00:00"
+    },
+    {
+     "event_id": "football:I1:20261205:frosinone:inter",
+     "sport": "soccer",
+     "league": "I1",
+     "title": "Frosinone v Inter",
+     "market": "1X2",
+     "selection": "A",
+     "start_utc": "2026-12-05T17:00:00+00:00",
+     "price": 1.52,
+     "fair_prob_ex_book": 0.661592,
+     "model_prob": 0.666979,
+     "odds_updated": "2026-12-05T09:01:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "pc-3163e71fab9e",
+   "bookmaker": "1xBet",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 2.7714,
+   "joint_prob_independent": 0.363601,
+   "computed_ev": 0.007683,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:I1:20261205:monza:como",
+     "sport": "soccer",
+     "league": "I1",
+     "title": "Monza v Como",
+     "market": "1X2",
+     "selection": "A",
+     "start_utc": "2026-12-05T14:00:00+00:00",
+     "price": 1.49,
+     "fair_prob_ex_book": 0.673415,
+     "model_prob": 0.735558,
+     "odds_updated": "2026-12-05T09:01:39+00:00"
+    },
+    {
+     "event_id": "football:SP1:20261205:vallecano:levante",
+     "sport": "soccer",
+     "league": "SP1",
+     "title": "Vallecano v Levante",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-05T15:15:00+00:00",
+     "price": 1.86,
+     "fair_prob_ex_book": 0.539935,
+     "model_prob": 0.500329,
+     "odds_updated": "2026-12-05T09:01:33+00:00"
+    }
+   ]
+  }
+ ],
  "baseline_straight_picks": {
-  "straight_picks_seen": 0,
-  "usable_legs_today": 0,
-  "combinations_checked": 0,
-  "passed_leg_screens": 0
+  "straight_picks_seen": 5,
+  "usable_legs_today": 5,
+  "combinations_checked": 26,
+  "passed_leg_screens": 11
  },
  "quota": {
-  "at": "2026-12-05T03:55:11+00:00",
-  "credits_spent_last_run": 1,
-  "credits_remaining": "439"
+  "at": "2026-12-05T09:01:35+00:00",
+  "credits_spent_last_run": 7,
+  "credits_remaining": "432"
  },
- "ledger_rows_added": 0,
+ "ledger_rows_added": 4,
  "shadow_settlement": {
-  "rows": 14,
+  "rows": 18,
   "won": 3,
   "lost": 11,
   "void": 0,
-  "open": 0,
+  "open": 4,
   "expected_wins_settled": 3.536,
   "by_legs": {
    "2": {
     "won": 2,
     "lost": 10,
     "void": 0,
-    "open": 0
+    "open": 3
    },
    "3": {
     "won": 1,
     "lost": 1,
     "void": 0,
     "open": 0
+   },
+   "4": {
+    "won": 0,
+    "lost": 0,
+    "void": 0,
+    "open": 1
    }
   }
  },
  "why_not_3_to_5": [
-  "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
-  "Only 0 leg(s) are at or above fair value at any bookmaker.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]

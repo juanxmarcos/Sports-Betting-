@@ -475,3 +475,14 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Unibet,computed_product_not_a_quote,3.52,0.295322,0.039535
 2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""a21739bc8eb7d357""]",Winamax,computed_product_not_a_quote,3.485,0.295322,0.029198
 2026-12-04T11:21:45+00:00,2026-12-04,"[""050a3e360e6e15ec"", ""6f6c0fc57d8be654"", ""a21739bc8eb7d357""]",DraftKings,computed_product_not_a_quote,5.8534,0.172321,0.008662
+2026-12-05T09:01:59+00:00,2026-12-05,"[""425a3734f24063ce"", ""a32cd1f12b63309b""]",DraftKings,computed_product_not_a_quote,3.1589,0.346058,0.09317
+2026-12-05T09:01:59+00:00,2026-12-05,"[""1b4f659ab81c6d12"", ""425a3734f24063ce""]",DraftKings,computed_product_not_a_quote,3.3077,0.315251,0.042753
+2026-12-05T09:01:59+00:00,2026-12-05,"[""425a3734f24063ce"", ""7ca6050429d77018""]",DraftKings,computed_product_not_a_quote,3.2544,0.316801,0.031005
+2026-12-05T09:01:59+00:00,2026-12-05,"[""a32cd1f12b63309b"", ""f48a1e31e83f708c""]",DraftKings,computed_product_not_a_quote,2.8966,0.374952,0.086069
+2026-12-05T09:01:59+00:00,2026-12-05,"[""1b4f659ab81c6d12"", ""f48a1e31e83f708c""]",DraftKings,computed_product_not_a_quote,3.033,0.341573,0.035978
+2026-12-05T09:01:59+00:00,2026-12-05,"[""7ca6050429d77018"", ""f48a1e31e83f708c""]",DraftKings,computed_product_not_a_quote,2.9841,0.343252,0.024307
+2026-12-05T09:01:59+00:00,2026-12-05,"[""1b4f659ab81c6d12"", ""a32cd1f12b63309b""]",DraftKings,computed_product_not_a_quote,2.9894,0.339572,0.015114
+2026-12-05T09:01:59+00:00,2026-12-05,"[""1b4f659ab81c6d12"", ""425a3734f24063ce"", ""a32cd1f12b63309b""]",DraftKings,computed_product_not_a_quote,5.5889,0.192473,0.075702
+2026-12-05T09:01:59+00:00,2026-12-05,"[""1b4f659ab81c6d12"", ""425a3734f24063ce"", ""7ca6050429d77018""]",DraftKings,computed_product_not_a_quote,5.7578,0.1762,0.01453
+2026-12-05T09:01:59+00:00,2026-12-05,"[""1b4f659ab81c6d12"", ""a32cd1f12b63309b"", ""f48a1e31e83f708c""]",DraftKings,computed_product_not_a_quote,5.1247,0.208543,0.068713
+2026-12-05T09:01:59+00:00,2026-12-05,"[""1b4f659ab81c6d12"", ""7ca6050429d77018"", ""f48a1e31e83f708c""]",DraftKings,computed_product_not_a_quote,5.2796,0.190912,0.007939
