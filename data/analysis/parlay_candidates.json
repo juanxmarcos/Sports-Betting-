@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04T19:27:57+00:00",
+ "generated": "2026-12-05T03:53:06+00:00",
  "date": "2026-12-04",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,40 +15,26 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 8,
-  "by_sport": {
-   "nba": {
-    "events": 2,
-    "fresh_prices": 2,
-    "stored_model": 2,
-    "events_with_candidate_legs": 2
-   },
-   "soccer": {
-    "events": 6,
-    "fresh_prices": 6,
-    "stored_model": 6,
-    "events_with_candidate_legs": 5
-   }
-  },
-  "candidate_legs": 9,
-  "events_with_candidate_legs": 7,
-  "pool_legs": 4,
+  "events_today": 0,
+  "by_sport": {},
+  "candidate_legs": 0,
+  "events_with_candidate_legs": 0,
+  "pool_legs": 0,
   "excluded": {
-   "event: probability outside research band": 1,
-   "leg: no bookmaker at or above fair value": 3
+   "leg: no bookmaker at or above fair value": 0
   }
  },
  "search": {
-  "evaluated": 3,
+  "evaluated": 0,
   "by_size": {
-   "2": 3,
+   "2": 0,
    "3": 0,
    "4": 0,
    "5": 0,
    "6": 0
   },
   "passing_by_size": {
-   "2": 3,
+   "2": 0,
    "3": 0,
    "4": 0,
    "5": 0,
@@ -56,52 +42,10 @@
   },
   "rejected_linked": 0,
   "truncated": false,
-  "bookmakers": 3
+  "bookmakers": 0
  },
- "candidates_found": 3,
- "shortlist": [
-  {
-   "id": "pc-d51c0e866283",
-   "bookmaker": "1xBet",
-   "n_legs": 2,
-   "price_kind": "computed_product_not_a_quote",
-   "computed_product_odds": 2.4477,
-   "joint_prob_independent": 0.429836,
-   "computed_ev": 0.05211,
-   "production_blockers": [
-    "no verified bookmaker combined quote (price shown is a computed product)",
-    "joint calibration criteria not met"
-   ],
-   "legs": [
-    {
-     "event_id": "football:D1:20261204:bayern-munich:paderborn",
-     "sport": "soccer",
-     "league": "D1",
-     "title": "Bayern Munich v Paderborn",
-     "market": "1X2",
-     "selection": "H",
-     "start_utc": "2026-12-04T19:30:00+00:00",
-     "price": 1.23,
-     "fair_prob_ex_book": 0.837133,
-     "model_prob": 0.820031,
-     "odds_updated": "2026-12-04T19:28:43+00:00"
-    },
-    {
-     "event_id": "football:SP1:20261204:alaves:espanol",
-     "sport": "soccer",
-     "league": "SP1",
-     "title": "Alaves v Espanol",
-     "market": "1X2",
-     "selection": "H",
-     "start_utc": "2026-12-04T20:00:00+00:00",
-     "price": 1.99,
-     "fair_prob_ex_book": 0.513462,
-     "model_prob": 0.473182,
-     "odds_updated": "2026-12-04T19:28:43+00:00"
-    }
-   ]
-  }
- ],
+ "candidates_found": 0,
+ "shortlist": [],
  "baseline_straight_picks": {
   "straight_picks_seen": 0,
   "usable_legs_today": 0,
@@ -109,24 +53,24 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-04T19:28:51+00:00",
-  "credits_spent_last_run": 0,
-  "credits_remaining": "440"
+  "at": "2026-12-05T03:55:11+00:00",
+  "credits_spent_last_run": 1,
+  "credits_remaining": "439"
  },
  "ledger_rows_added": 0,
  "shadow_settlement": {
   "rows": 14,
   "won": 3,
-  "lost": 9,
+  "lost": 11,
   "void": 0,
-  "open": 2,
-  "expected_wins_settled": 2.861,
+  "open": 0,
+  "expected_wins_settled": 3.536,
   "by_legs": {
    "2": {
     "won": 2,
-    "lost": 8,
+    "lost": 10,
     "void": 0,
-    "open": 2
+    "open": 0
    },
    "3": {
     "won": 1,
@@ -137,7 +81,8 @@
   }
  },
  "why_not_3_to_5": [
-  "Legs cluster in few competitions, and two legs from one competition are never combined.",
+  "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
+  "Only 0 leg(s) are at or above fair value at any bookmaker.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]
