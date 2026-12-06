@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-06
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sun 06 Dec 13:53 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sun 06 Dec 15:47 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 151 |
-| Events with fresh odds | 81 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 11 |
-| Markets evaluated | 351 |
-| Events passing all rules | 1 |
+| Events discovered | 155 |
+| Events with fresh odds | 83 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 38 |
+| Markets evaluated | 486 |
+| Events passing all rules | 5 |
 | Published today | **5** |
 | Highest estimated EV | +2.9% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,21 +187,21 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Betis v Santander (SP1) | 1X2 A | 7.40 1xBet | 14.3% | +5.6% | +5.6% | odds outside range |
 | Utrecht v For Sittard (N1) | 1X2 A | 4.25 Unibet | 24.7% | +5.1% | +5.1% | ok |
-| Cagliari v Venezia (I1) | 1X2 D | 3.45 Unibet | 29.4% | +1.3% | +1.3% | EV below threshold |
-| Como v Bologna (I1) | 1X2 A | 6.40 Unibet | 15.8% | +0.9% | +0.9% | odds outside range |
-| Utrecht v For Sittard (N1) | 1X2 D | 4.25 Unibet | 23.7% | +0.8% | +0.8% | EV below threshold |
-| Udinese v Frosinone (I1) | 1X2 H | 2.96 1xBet | 33.9% | +0.4% | +0.4% | EV below threshold |
-| Lecce v Sassuolo (I1) | 1X2 H | 2.82 1xBet | 35.6% | +0.3% | +0.3% | EV below threshold |
-| Zwolle v Excelsior (N1) | 1X2 H | 2.60 Unibet | 38.6% | +0.2% | +0.2% | EV below threshold |
-| Udinese v Frosinone (I1) | 1X2 A | 2.38 Unibet | 42.1% | +0.1% | +0.1% | EV below threshold |
-| Como v Bologna (I1) | 1X2 H | 1.61 1xBet | 62.0% | -0.2% | -0.2% | EV below threshold |
-| Utrecht v For Sittard (N1) | 1X2 H | 1.91 1xBet | 52.2% | -0.3% | -0.3% | EV below threshold |
+| Lecce v Sassuolo (I1) | 1X2 H | 2.82 1xBet | 37.0% | +4.2% | +4.2% | ok |
+| Venezia v Sassuolo (I1) | 1X2 D | 3.65 Unibet | 28.5% | +3.9% | +3.9% | ok |
+| Lazio v Roma (I1) | 1X2 H | 3.55 Unibet | 29.1% | +3.2% | +3.2% | ok |
+| Napoli v Milan (I1) | 1X2 H | 2.45 1xBet | 42.1% | +3.1% | +3.1% | ok |
+| La Coruna v Ath Bilbao (SP1) | 1X2 A | 2.37 1xBet | 43.1% | +2.2% | +2.2% | EV below threshold |
+| Como v Bologna (I1) | 1X2 D | 4.40 Unibet | 23.2% | +2.1% | +2.1% | EV below threshold |
+| Real Madrid v Osasuna (SP1) | 1X2 H | 1.19 1xBet | 85.8% | +2.1% | +2.1% | odds outside range |
+| Elche v Sevilla (SP1) | 1X2 D | 3.57 1xBet | 28.5% | +1.9% | +1.9% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
 
-1 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
+2 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
 trained on 50095 internationals; 0 with multi-bookmaker odds).
 The model's gaps against bookmakers are **monitoring signals, not selections**: no free historical international
 odds exist to validate the model against the market, so it has weight 0. Real (paper) international selections
@@ -211,6 +211,7 @@ de-vigged consensus under the standard rules.
 | Kick-off | Competition | Match | Model H/D/A | Book H/D/A (no-vig) | Largest model–book gap |
 |---|---|---|---|---|---|
 | Wed 09 Dec 18:00 EST | International Friendly | Peru v Panama | 46/31/23 | — |  |
+| Sun 13 Dec 15:30 EST | International Friendly | United States v Jamaica | 76/16/7 | — |  |
 
 ⚠ bias = the model is backing an underdog against a heavy bookmaker favourite (>70%). Out of sample the model
 is underconfident on heavy favourites, so these gaps are most likely model error, not value.

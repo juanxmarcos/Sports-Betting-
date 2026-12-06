@@ -1,4 +1,4 @@
-# Parlay candidates (shadow) — 2026-12-06 13:53 New York
+# Parlay candidates (shadow) — 2026-12-06 15:47 New York
 
 Developer-only. **Nothing here is published.** Prices are computed products of single-market quotes (`computed_product_not_a_quote`), not bookmaker combined quotes. Method `parlay-fullslate-shadow-v1`; no network request, no API credit.
 
@@ -6,18 +6,17 @@ Developer-only. **Nothing here is published.** Prices are computed products of s
 
 | Measure | Stage-1 (published picks) | Full-slate engine |
 |---|---|---|
-| Legs considered today | 0 picks | 16 events |
-| Usable legs | 0 | 0 (candidate legs 0, events with a leg 0) |
+| Legs considered today | 0 picks | 11 events |
+| Usable legs | 0 | 0 (candidate legs 13, events with a leg 8) |
 | Combinations checked | 0 | 0 (bounded; truncated: False) |
 | Passed leg/combination screens | 0 | 0 |
 
 | Sport | Events today | Fresh prices | Stored model prob | Events with candidate legs |
 |---|---|---|---|---|
-| nba | 7 | 7 | 7 | 0 |
-| nfl | 5 | 5 | 5 | 0 |
-| soccer | 4 | 3 | 4 | 0 |
+| nba | 6 | 6 | 6 | 5 |
+| nfl | 5 | 5 | 5 | 3 |
 
-Excluded: {"event: no fresh result-market prices": 1, "event: too few independent bookmakers": 15, "leg: no bookmaker at or above fair value": 0}
+Excluded: {"event: probability outside research band": 3, "leg: no bookmaker at or above fair value": 8}
 
 | Legs | Combinations evaluated | Kept (positive computed EV, beam-capped) |
 |---|---|---|
@@ -27,7 +26,7 @@ Excluded: {"event: no fresh result-market prices": 1, "event: too few independen
 | 5 | 0 | 0 |
 | 6 | 0 | 0 |
 
-The Odds API (read from job log, not called here): last run 2026-12-06T18:55:24+00:00, spent 0, remaining 416.
+The Odds API (read from job log, not called here): last run 2026-12-06T20:49:08+00:00, spent 8, remaining 408.
 
 ## 2. Shadow shortlist (not shown on the homepage)
 
