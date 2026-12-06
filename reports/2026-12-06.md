@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-06
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sun 06 Dec 03:49 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sun 06 Dec 13:53 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 145 |
-| Events with fresh odds | 97 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 47 |
-| Markets evaluated | 608 |
-| Events passing all rules | 7 |
+| Events discovered | 151 |
+| Events with fresh odds | 81 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 11 |
+| Markets evaluated | 351 |
+| Events passing all rules | 1 |
 | Published today | **5** |
 | Highest estimated EV | +2.9% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| West Brom v Cardiff (E1) | 1X2 A | 4.70 DraftKings | 24.0% | +12.8% | +12.8% | ok |
-| Heerenveen v Cambuur (N1) | 1X2 A | 5.40 Unibet | 19.5% | +5.3% | +5.3% | ok |
-| Millwall v Sheffield United (E1) | 1X2 H | 2.45 DraftKings | 42.9% | +5.2% | +5.2% | ok |
-| Lincoln v Stoke (E1) | 1X2 H | 3.05 DraftKings | 34.5% | +5.1% | +5.1% | ok |
 | Utrecht v For Sittard (N1) | 1X2 A | 4.25 Unibet | 24.7% | +5.1% | +5.1% | ok |
-| Derby v Bristol City (E1) | 1X2 A | 2.60 DraftKings | 39.8% | +3.6% | +3.6% | ok |
-| Elche v Sevilla (SP1) | 1X2 D | 3.57 1xBet | 29.0% | +3.4% | +3.4% | ok |
-| West Brom v Cardiff (E1) | 1X2 D | 4.30 DraftKings | 23.9% | +2.6% | +2.6% | EV below threshold |
-| Swansea v Bolton (E1) | 1X2 H | 1.77 DraftKings | 58.0% | +2.5% | +2.5% | EV below threshold |
 | Cagliari v Venezia (I1) | 1X2 D | 3.45 Unibet | 29.4% | +1.3% | +1.3% | EV below threshold |
+| Como v Bologna (I1) | 1X2 A | 6.40 Unibet | 15.8% | +0.9% | +0.9% | odds outside range |
+| Utrecht v For Sittard (N1) | 1X2 D | 4.25 Unibet | 23.7% | +0.8% | +0.8% | EV below threshold |
+| Udinese v Frosinone (I1) | 1X2 H | 2.96 1xBet | 33.9% | +0.4% | +0.4% | EV below threshold |
+| Lecce v Sassuolo (I1) | 1X2 H | 2.82 1xBet | 35.6% | +0.3% | +0.3% | EV below threshold |
+| Zwolle v Excelsior (N1) | 1X2 H | 2.60 Unibet | 38.6% | +0.2% | +0.2% | EV below threshold |
+| Udinese v Frosinone (I1) | 1X2 A | 2.38 Unibet | 42.1% | +0.1% | +0.1% | EV below threshold |
+| Como v Bologna (I1) | 1X2 H | 1.61 1xBet | 62.0% | -0.2% | -0.2% | EV below threshold |
+| Utrecht v For Sittard (N1) | 1X2 H | 1.91 1xBet | 52.2% | -0.3% | -0.3% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -220,8 +220,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 117 · W 46 / L 70 / P 1 ·
-profit -21.31u · yield -18.2%
-(95% CI -38.2% to +2.2%) ·
+Settled 119 · W 46 / L 72 / P 1 ·
+profit -23.31u · yield -19.6%
+(95% CI -38.8% to +1.1%) ·
 avg CLV -0.1% · max drawdown 23.45u.
-*Only 117 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 119 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
