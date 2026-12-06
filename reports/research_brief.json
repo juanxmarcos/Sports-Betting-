@@ -1,7 +1,83 @@
 {
-  "generated": "2026-12-06T03:35:40+00:00",
+  "generated": "2026-12-06T08:52:02+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "cd88c3b249a6767d",
+      "event_id": "football:E1:20261206:burnley:preston",
+      "league": "E1",
+      "kickoff_utc": "2026-12-06T12:00:00+00:00",
+      "home": "Burnley",
+      "away": "Preston",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.7692,
+      "bookmaker": "consensus",
+      "final_prob": 0.5568986735527532,
+      "ev": -0.014734866750468867
+    },
+    {
+      "rec_id": "90127d6d9559983d",
+      "event_id": "football:E0:20261206:everton:fulham",
+      "league": "E0",
+      "kickoff_utc": "2026-12-06T14:00:00+00:00",
+      "home": "Everton",
+      "away": "Fulham",
+      "market": "OU",
+      "selection": "under",
+      "line": 2.5,
+      "odds": 1.7692,
+      "bookmaker": "consensus",
+      "final_prob": 0.5644673542450171,
+      "ev": -0.0013443568697155683
+    },
+    {
+      "rec_id": "b7e0eff4c7a0b7a0",
+      "event_id": "football:F1:20261206:marseille:nice",
+      "league": "F1",
+      "kickoff_utc": "2026-12-06T19:45:00+00:00",
+      "home": "Marseille",
+      "away": "Nice",
+      "market": "OU",
+      "selection": "over",
+      "line": 2.5,
+      "odds": 1.6667,
+      "bookmaker": "consensus",
+      "final_prob": 0.5977544030687394,
+      "ev": -0.00372273640533205
+    },
+    {
+      "rec_id": "358bbd9e1651ec7c",
+      "event_id": "nba:NBA:20261206:401937097",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-06T22:00:00+00:00",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.66,
+      "bookmaker": "consensus",
+      "final_prob": 0.5583652379458217,
+      "ev": -0.07311370500993597
+    },
+    {
+      "rec_id": "8a9d550e1d0583ec",
+      "event_id": "nba:NBA:20261206:401937098",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-06T23:00:00+00:00",
+      "home": "Cleveland Cavaliers",
+      "away": "Orlando Magic",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.7481,
+      "bookmaker": "consensus",
+      "final_prob": 0.5885133562764409,
+      "ev": 0.02878019810684629
+    }
+  ],
   "upcoming_events": [
     {
       "event_id": "football:N1:20261206:heerenveen:cambuur",
@@ -394,6 +470,20 @@
       "kickoff_utc": "2026-12-08T01:15:00+00:00",
       "home": "Seattle Seahawks",
       "away": "Dallas Cowboys"
+    },
+    {
+      "event_id": "nba:NBA:20261208:401937079",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-08T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "nba:NBA:20261208:401937080",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-08T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
     }
   ]
 }
