@@ -100,7 +100,11 @@ MIN_CONSENSUS_BOOKS = 2                      # independent bookmakers for a de-v
 # market price (median across bookmakers), never at one bookmaker, and parlays are ranked by likelihood.
 CONSENSUS = "consensus"                      # pseudo-bookmaker key of the typical price (never a sportsbook)
 PRICE_BASIS = "consensus"
-MIN_PRICE_BOOKS = 2                          # bookmakers that must price a leg for its typical price
+# Owner 2026-12-07: "I am looking for good parlay recommendations", not value hunting. One sportsbook's
+# de-vigged price is enough for any leg (was 2 for legs without a model), so games with only ESPN's free
+# DraftKings line (e.g. Champions/Europa League, no Doyen model) can be used. Legs still need >= 60%.
+UNDECIDED = {"", "TBD", "TBA", "TBC", "TO BE DETERMINED", "WINNER", "LOSER"}   # placeholder participants
+MIN_PRICE_BOOKS = 1                          # bookmakers that must price a leg for its typical price (was 2)
 # Owner 2026-12-01 ("we have to add more parlays"): a leg backed by Doyen's own model (which must agree
 # with that sportsbook's de-vigged price) may be priced by ONE sportsbook, e.g. ESPN's free DraftKings and
 # Bet365 lines. Market-only legs (no model) still need a 2-bookmaker consensus.
@@ -318,6 +322,8 @@ def _screen_market(event: dict, sport: str, raw_book: dict, market: str, line, s
     if not ref:
         return [], "no market reference"
     consensus_ok = evm.n_books(book, sels) >= MIN_CONSENSUS_BOOKS and not str(ref_src).startswith("single:")
+    if not consensus_ok and MIN_PRICE_BOOKS <= 1 and evm.n_books(book, sels) >= 1:
+        consensus_ok = True                           # owner 2026-12-07: one sportsbook's de-vigged price
     legs, reasons = [], Counter()
     for s in sels:
         q = float(ref[s])
@@ -489,6 +495,9 @@ def build_pool(con, now: datetime, day: str | None = None, adjust: bool = True,
     for e in events:
         if e["site_sport"] is None:
             excluded["unsupported sport"] += 1
+            continue
+        if any(str(x or "").strip().upper() in UNDECIDED for x in (e.get("home"), e.get("away"))):
+            excluded["teams not decided yet"] += 1        # 2026-12-07: never a "TBD to win" leg
             continue
         books = fresh_books(con, e["event_id"], now, parlays._ts(e["kickoff_utc"]), same_day=not preview)
         sp = by_sport.setdefault(e["site_sport"], {"events": 0, "with_prices": 0})

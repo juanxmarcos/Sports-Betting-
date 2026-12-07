@@ -85,3 +85,21 @@ def test_browser_shows_a_v5_parlay_below_the_old_minimums():
     b = eblock([r])
     del b["min_combined_odds"]                                      # older data: the v5 defaults apply
     assert len(cards(render(b))) == 1
+
+
+def test_games_with_undecided_teams_are_never_used(tmp_path):
+    """2026-12-07: an NBA Cup knockout game listed as 'TBD v TBD' must not give a 'TBD to win' leg."""
+    from datetime import timedelta
+    con = db.connect(tmp_path / "t.sqlite")
+    ko = (NOW + timedelta(hours=5)).isoformat()
+    for eid, h, a in (("nba:NBA:x:1", "TBD", "TBD"), ("nba:NBA:x:2", "Lakers", "Suns")):
+        con.execute("INSERT INTO events(event_id,sport,league,kickoff_utc,home,away,status,source,updated_at) "
+                    "VALUES (?,?,?,?,?,?,'scheduled','t',?)", (eid, "nba", "NBA", ko, h, a, NOW.isoformat()))
+        for sel, price in (("home", 1.4), ("away", 3.0)):
+            con.execute("INSERT INTO odds(event_id,bookmaker,market,selection,line,price,kind,source,retrieved_at) "
+                        "VALUES (?,?,?,?,?,?,?,?,?)", (eid, "DraftKings", "ML", sel, None, price, "pre", "t",
+                                                       (NOW - timedelta(minutes=20)).isoformat()))
+    con.commit()
+    pool, cov = pe.build_pool(con, NOW)
+    assert cov["excluded"].get("teams not decided yet") == 1
+    assert {l["event_id"] for l in pool} <= {"nba:NBA:x:2"}

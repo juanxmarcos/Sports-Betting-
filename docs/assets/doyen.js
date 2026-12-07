@@ -361,7 +361,7 @@
       if (!preview && nyKey(new Date(at)) !== day) return "leg price is stale";
       if (at >= t) return "leg price read after the start";
       // Owner 2026-12-01: a leg backed by Doyen's model may be priced by one sportsbook (sbi MIN_PRICE_BOOKS_MODEL).
-      if (typeof l.price_books !== "number" || !isFinite(l.price_books) || l.price_books < (l.prob_source === "model" ? 1 : EC.minBooks)) return "leg price from fewer than 2 bookmakers";
+      if (typeof l.price_books !== "number" || !isFinite(l.price_books) || l.price_books < 1) return "leg price from fewer than 2 bookmakers";   // owner 2026-12-07: one sportsbook is enough
       product *= l.price;
     }
     const o = rec.estimated_odds;
