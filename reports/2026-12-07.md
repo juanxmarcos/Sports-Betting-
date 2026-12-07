@@ -1,17 +1,17 @@
 # Sports Betting Doyen — Daily Report, 2026-12-07
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 07 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 07 Dec 09:59 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 168 |
+| Events discovered | 180 |
 | Events with fresh odds | 110 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 45 |
-| Markets evaluated | 689 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 44 |
+| Markets evaluated | 595 |
 | Events passing all rules | 4 |
 | Published today | **5** |
 | Highest estimated EV | +2.2% |
@@ -190,6 +190,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Betis v Santander (SP1) | 1X2 A | 7.40 1xBet | 14.3% | +5.6% | +5.6% | odds outside range |
+| Lecce v Sassuolo (I1) | 1X2 H | 2.82 1xBet | 37.0% | +4.2% | +4.2% | ok |
+| Udinese v Frosinone (I1) | 1X2 A | 2.24 1xBet | 46.3% | +3.8% | +3.8% | ok |
+| Lazio v Roma (I1) | 1X2 A | 2.23 1xBet | 46.5% | +3.6% | +3.6% | ok |
+| La Coruna v Ath Bilbao (SP1) | 1X2 A | 2.37 1xBet | 43.1% | +2.2% | +2.2% | EV below threshold |
+| Real Madrid v Osasuna (SP1) | 1X2 H | 1.19 1xBet | 85.8% | +2.1% | +2.1% | odds outside range |
+| Elche v Sevilla (SP1) | 1X2 D | 3.57 1xBet | 28.5% | +1.9% | +1.9% | EV below threshold |
+| Venezia v Sassuolo (I1) | 1X2 D | 3.53 GTbets | 28.8% | +1.8% | +1.8% | EV below threshold |
+| Malaga v Barcelona (SP1) | 1X2 H | 16.00 1xBet | 6.4% | +1.7% | +1.7% | odds outside range |
+| Falkirk v Aberdeen (SC0) | 1X2 A | 2.90 Unibet | 35.0% | +1.6% | +1.6% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

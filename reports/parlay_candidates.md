@@ -1,4 +1,4 @@
-# Parlay candidates (shadow) — 2026-12-07 04:45 New York
+# Parlay candidates (shadow) — 2026-12-07 09:59 New York
 
 Developer-only. **Nothing here is published.** Prices are computed products of single-market quotes (`computed_product_not_a_quote`), not bookmaker combined quotes. Method `parlay-fullslate-shadow-v1`; no network request, no API credit.
 
@@ -6,18 +6,18 @@ Developer-only. **Nothing here is published.** Prices are computed products of s
 
 | Measure | Stage-1 (published picks) | Full-slate engine |
 |---|---|---|
-| Legs considered today | 5 picks | 10 events |
-| Usable legs | 5 | 1 (candidate legs 10, events with a leg 7) |
-| Combinations checked | 26 | 0 (bounded; truncated: False) |
-| Passed leg/combination screens | 1 | 0 |
+| Legs considered today | 0 picks | 10 events |
+| Usable legs | 0 | 1 (candidate legs 8, events with a leg 5) |
+| Combinations checked | 0 | 0 (bounded; truncated: False) |
+| Passed leg/combination screens | 0 | 0 |
 
 | Sport | Events today | Fresh prices | Stored model prob | Events with candidate legs |
 |---|---|---|---|---|
 | nba | 4 | 4 | 4 | 3 |
-| nfl | 1 | 1 | 1 | 1 |
-| soccer | 5 | 5 | 5 | 3 |
+| nfl | 1 | 1 | 1 | 0 |
+| soccer | 5 | 5 | 5 | 2 |
 
-Excluded: {"event: model and market disagree strongly": 1, "event: too few independent bookmakers": 2, "leg: no bookmaker at or above fair value": 6}
+Excluded: {"event: model and market disagree strongly": 1, "event: open injury/lineup research note": 1, "event: too few independent bookmakers": 3, "leg: no bookmaker at or above fair value": 4}
 
 | Legs | Combinations evaluated | Kept (positive computed EV, beam-capped) |
 |---|---|---|
@@ -27,7 +27,7 @@ Excluded: {"event: model and market disagree strongly": 1, "event: too few indep
 | 5 | 0 | 0 |
 | 6 | 0 | 0 |
 
-The Odds API (read from job log, not called here): last run 2026-12-07T09:47:07+00:00, spent 7, remaining 400.
+The Odds API (read from job log, not called here): last run 2026-12-07T15:01:12+00:00, spent 0, remaining 400.
 
 ## 2. Shadow shortlist (not shown on the homepage)
 
