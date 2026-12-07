@@ -1,31 +1,186 @@
-# Sports Betting Doyen — Daily Report, 2026-12-06
+# Sports Betting Doyen — Daily Report, 2026-12-07
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sun 06 Dec 22:50 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 07 Dec 04:45 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 152 |
-| Events with fresh odds | 109 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 32 |
-| Markets evaluated | 539 |
-| Events passing all rules | 5 |
-| Published today | **0** |
-| Highest estimated EV | — |
+| Events discovered | 168 |
+| Events with fresh odds | 110 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 45 |
+| Markets evaluated | 689 |
+| Events passing all rules | 4 |
+| Published today | **5** |
+| Highest estimated EV | +2.2% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
 
 
 
-## No qualifying opportunities today
+## Ranked selections
 
-Nothing passed the selection rules (minimum EV 3%, positive EV at
-the pessimistic 10th-percentile probability, at least 3 bookmakers, odds
-1.3–6.0, at least 12 matches per team, fresh odds).
-No pick is better than a weak pick.
+Ranking: by **pessimistic EV** (EV computed with the 10th-percentile model probability from
+parameter uncertainty), so that thinly estimated edges rank below robust ones.
+
+
+### 1. Chicago Bulls to win — Chicago Bulls v Brooklyn Nets
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Mon 07 Dec 20:00 EST |
+| Market / selection | ML — **Chicago Bulls to win** |
+| Best price | **1.62** @ consensus |
+| Model probability (raw) | 63.1% |
+| Market no-vig probability | 59.3% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 63.1% |
+| Fair odds | 1.59 |
+| Expected value | **+2.2%** (pessimistic +2.2%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 21 |
+| Odds snapshot | Mon 07 Dec 04:47 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.62) exceeds the estimated fair
+price (1.59). The
+model rates this outcome 3.7 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 2. Under 2.5 goals — Alverca v Moreirense
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — P1 |
+| Kick-off | Mon 07 Dec 15:15 EST |
+| Market / selection | OU — **Under 2.5 goals** |
+| Best price | **1.65** @ consensus |
+| Model probability (raw) | 56.3% |
+| Market no-vig probability | 57.4% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 57.1% |
+| Fair odds | 1.75 |
+| Expected value | **-6.0%** (pessimistic -6.0%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Mon 07 Dec 04:46 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.65) exceeds the estimated fair
+price (1.75). The edge
+comes mainly from the price being out of line with the consensus of other bookmakers.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 3. Golden State Warriors to win — New Orleans Pelicans v Golden State Warriors
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Mon 07 Dec 20:00 EST |
+| Market / selection | ML — **Golden State Warriors to win** |
+| Best price | **1.65** @ consensus |
+| Model probability (raw) | 57.1% |
+| Market no-vig probability | 58.2% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 57.1% |
+| Fair odds | 1.75 |
+| Expected value | **-5.8%** (pessimistic -5.8%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 21 |
+| Odds snapshot | Mon 07 Dec 04:47 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.65) exceeds the estimated fair
+price (1.75). The edge
+comes mainly from the price being out of line with the consensus of other bookmakers.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 4. Dallas Cowboys +7 — Seattle Seahawks v Dallas Cowboys
+
+| Field | Value |
+|---|---|
+| Sport / competition | NFL — NFL |
+| Kick-off | Mon 07 Dec 20:15 EST |
+| Market / selection | SPREAD — **Dallas Cowboys +7** |
+| Best price | **1.84** @ consensus |
+| Model probability (raw) | 52.9% |
+| Market no-vig probability | 52.9% (bookmakers' consensus (margin removed)) |
+| Final probability (blend) | 52.9% |
+| Fair odds | 1.89 |
+| Expected value | **-2.6%** (pessimistic -2.6%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 2 |
+| Odds snapshot | Mon 07 Dec 04:46 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.84) exceeds the estimated fair
+price (1.89). The
+model rates this outcome 0.0 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 5. Charlotte Hornets +6.5 — Toronto Raptors v Charlotte Hornets
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Mon 07 Dec 19:30 EST |
+| Market / selection | SPREAD — **Charlotte Hornets +6.5** |
+| Best price | **1.86** @ consensus |
+| Model probability (raw) | 51.4% |
+| Market no-vig probability | 51.4% (bookmakers' consensus (margin removed)) |
+| Final probability (blend) | 51.4% |
+| Fair odds | 1.95 |
+| Expected value | **-4.3%** (pessimistic -4.3%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 5 |
+| Odds snapshot | Mon 07 Dec 04:47 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.86) exceeds the estimated fair
+price (1.95). The
+model rates this outcome 0.0 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
 
 
 ## Closest candidates (transparency)
@@ -33,15 +188,15 @@ No pick is better than a weak pick.
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
 | Betis v Santander (SP1) | 1X2 A | 7.40 1xBet | 14.3% | +5.6% | +5.6% | odds outside range |
-| Utrecht v For Sittard (N1) | 1X2 A | 4.25 Unibet | 24.6% | +4.7% | +4.7% | ok |
 | Lecce v Sassuolo (I1) | 1X2 H | 2.82 1xBet | 37.0% | +4.2% | +4.2% | ok |
-| Venezia v Sassuolo (I1) | 1X2 D | 3.65 Unibet | 28.5% | +3.9% | +3.9% | ok |
-| Lazio v Roma (I1) | 1X2 H | 3.55 Unibet | 29.1% | +3.2% | +3.2% | ok |
-| Napoli v Milan (I1) | 1X2 H | 2.45 1xBet | 42.1% | +3.1% | +3.1% | ok |
+| Udinese v Frosinone (I1) | 1X2 A | 2.24 1xBet | 46.3% | +3.8% | +3.8% | ok |
+| Lazio v Roma (I1) | 1X2 A | 2.23 1xBet | 46.5% | +3.6% | +3.6% | ok |
 | La Coruna v Ath Bilbao (SP1) | 1X2 A | 2.37 1xBet | 43.1% | +2.2% | +2.2% | EV below threshold |
-| Como v Bologna (I1) | 1X2 D | 4.40 Unibet | 23.2% | +2.1% | +2.1% | EV below threshold |
 | Real Madrid v Osasuna (SP1) | 1X2 H | 1.19 1xBet | 85.8% | +2.1% | +2.1% | odds outside range |
 | Elche v Sevilla (SP1) | 1X2 D | 3.57 1xBet | 28.5% | +1.9% | +1.9% | EV below threshold |
+| Venezia v Sassuolo (I1) | 1X2 D | 3.53 GTbets | 28.8% | +1.8% | +1.8% | EV below threshold |
+| Malaga v Barcelona (SP1) | 1X2 H | 16.00 1xBet | 6.4% | +1.7% | +1.7% | odds outside range |
+| Falkirk v Aberdeen (SC0) | 1X2 A | 2.90 Unibet | 35.0% | +1.6% | +1.6% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

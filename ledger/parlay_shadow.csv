@@ -493,3 +493,5 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2026-12-06T08:51:57+00:00,2026-12-06,"[""8a9d550e1d0583ec"", ""90127d6d9559983d"", ""cd88c3b249a6767d""]",DraftKings,computed_product_not_a_quote,5.4661,0.185,0.011233
 2026-12-06T08:51:57+00:00,2026-12-06,"[""8a9d550e1d0583ec"", ""b7e0eff4c7a0b7a0"", ""cd88c3b249a6767d""]",DraftKings,computed_product_not_a_quote,5.1493,0.195909,0.008787
 2026-12-06T08:51:57+00:00,2026-12-06,"[""8a9d550e1d0583ec"", ""90127d6d9559983d"", ""b7e0eff4c7a0b7a0"", ""cd88c3b249a6767d""]",DraftKings,computed_product_not_a_quote,9.1102,0.110584,0.007449
+2026-12-07T09:47:27+00:00,2026-12-07,"[""445767feeee10fa7"", ""b070b97582d0e746""]",BetOnline.ag,computed_product_not_a_quote,3.036,0.333929,0.013809
+2026-12-07T09:47:27+00:00,2026-12-07,"[""445767feeee10fa7"", ""b070b97582d0e746""]",Pinnacle,computed_product_not_a_quote,3.036,0.333929,0.013809
