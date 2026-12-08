@@ -1,67 +1,7 @@
 {
-  "generated": "2026-12-08T14:02:37+00:00",
+  "generated": "2026-12-08T22:08:24+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "421b4234211ebe36",
-      "event_id": "football:E1:20261208:west-brom:cardiff",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T19:45:00+00:00",
-      "home": "West Brom",
-      "away": "Cardiff",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.625,
-      "bookmaker": "consensus",
-      "final_prob": 0.616417451927777,
-      "ev": 0.0016783593826374954
-    },
-    {
-      "rec_id": "848d84f085d560ad",
-      "event_id": "football:E1:20261208:wrexham:charlton",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T19:45:00+00:00",
-      "home": "Wrexham",
-      "away": "Charlton",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.7692,
-      "bookmaker": "consensus",
-      "final_prob": 0.5376440488248394,
-      "ev": -0.048800148819094114
-    },
-    {
-      "rec_id": "882ef2514d8a45d4",
-      "event_id": "football:E1:20261208:west-ham:middlesbrough",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "West Ham",
-      "away": "Middlesbrough",
-      "market": "OU",
-      "selection": "over",
-      "line": 2.5,
-      "odds": 1.6452,
-      "bookmaker": "consensus",
-      "final_prob": 0.5981405868474832,
-      "ev": -0.015939106518520707
-    },
-    {
-      "rec_id": "2817126448510620",
-      "event_id": "football:UCL:20261208:napoli:club-brugge",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "Napoli",
-      "away": "Club Brugge",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.82,
-      "bookmaker": "consensus",
-      "final_prob": 0.5307904828245495,
-      "ev": -0.03396132125931983
-    },
     {
       "rec_id": "4fe7345ba61f7930",
       "event_id": "nba:NBA:20261209:401937079",
@@ -79,125 +19,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:UCL:20261208:viking-fk:feyenoord",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T17:45:00+00:00",
-      "home": "Viking FK",
-      "away": "Feyenoord"
-    },
-    {
-      "event_id": "football:UCL:20261208:villarreal:sabah-fk",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T17:45:00+00:00",
-      "home": "Villarreal",
-      "away": "Sabah FK"
-    },
-    {
-      "event_id": "football:E1:20261208:blackburn:norwich",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T19:45:00+00:00",
-      "home": "Blackburn",
-      "away": "Norwich"
-    },
-    {
-      "event_id": "football:E1:20261208:millwall:sheffield-united",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T19:45:00+00:00",
-      "home": "Millwall",
-      "away": "Sheffield United"
-    },
-    {
-      "event_id": "football:E1:20261208:qpr:wolves",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T19:45:00+00:00",
-      "home": "QPR",
-      "away": "Wolves"
-    },
-    {
-      "event_id": "football:E1:20261208:swansea:bolton",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T19:45:00+00:00",
-      "home": "Swansea",
-      "away": "Bolton"
-    },
-    {
-      "event_id": "football:E1:20261208:west-brom:cardiff",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T19:45:00+00:00",
-      "home": "West Brom",
-      "away": "Cardiff"
-    },
-    {
-      "event_id": "football:E1:20261208:wrexham:charlton",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T19:45:00+00:00",
-      "home": "Wrexham",
-      "away": "Charlton"
-    },
-    {
-      "event_id": "football:E1:20261208:birmingham:watford",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "Birmingham",
-      "away": "Watford"
-    },
-    {
-      "event_id": "football:E1:20261208:west-ham:middlesbrough",
-      "league": "E1",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "West Ham",
-      "away": "Middlesbrough"
-    },
-    {
-      "event_id": "football:UCL:20261208:aek-athens:galatasaray",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "AEK Athens",
-      "away": "Galatasaray"
-    },
-    {
-      "event_id": "football:UCL:20261208:roma:sp-lisbon",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "Roma",
-      "away": "Sp Lisbon"
-    },
-    {
-      "event_id": "football:UCL:20261208:aston-villa:paris-sg",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "Aston Villa",
-      "away": "Paris SG"
-    },
-    {
-      "event_id": "football:UCL:20261208:barcelona:man-city",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "Barcelona",
-      "away": "Man City"
-    },
-    {
-      "event_id": "football:UCL:20261208:bayern-munich:slavia-prague",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "Bayern Munich",
-      "away": "Slavia Prague"
-    },
-    {
-      "event_id": "football:UCL:20261208:man-united:rb-leipzig",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "Man United",
-      "away": "RB Leipzig"
-    },
-    {
-      "event_id": "football:UCL:20261208:napoli:club-brugge",
-      "league": "UCL",
-      "kickoff_utc": "2026-12-08T20:00:00+00:00",
-      "home": "Napoli",
-      "away": "Club Brugge"
-    },
     {
       "event_id": "nba:NBA:20261209:401937079",
       "league": "NBA",
@@ -400,6 +221,258 @@
       "kickoff_utc": "2026-12-10T05:00:00+00:00",
       "home": "Pierluigi Basile",
       "away": "Jan Kumstat"
+    },
+    {
+      "event_id": "football:UECL:20261210:kairat-almaty:universitatea-craiova",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T15:30:00+00:00",
+      "home": "Kairat Almaty",
+      "away": "Universitatea Craiova"
+    },
+    {
+      "event_id": "football:UEL:20261210:anderlecht:hoffenheim",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Anderlecht",
+      "away": "Hoffenheim"
+    },
+    {
+      "event_id": "football:UEL:20261210:ararat-armenia:nijmegen",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Ararat-Armenia",
+      "away": "Nijmegen"
+    },
+    {
+      "event_id": "football:UEL:20261210:az-alkmaar:sk-sturm-graz",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "AZ Alkmaar",
+      "away": "SK Sturm Graz"
+    },
+    {
+      "event_id": "football:UEL:20261210:hapoel-be-er:juventus",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Hapoel Be'er",
+      "away": "Juventus"
+    },
+    {
+      "event_id": "football:UEL:20261210:jagiellonia-bialystok:crystal-palace",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Jagiellonia Bialystok",
+      "away": "Crystal Palace"
+    },
+    {
+      "event_id": "football:UEL:20261210:marseille:celta",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Marseille",
+      "away": "Celta"
+    },
+    {
+      "event_id": "football:UEL:20261210:nk-celje:olympiacos",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "NK Celje",
+      "away": "Olympiacos"
+    },
+    {
+      "event_id": "football:UEL:20261210:omonia-nicosia:celtic",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Omonia Nicosia",
+      "away": "Celtic"
+    },
+    {
+      "event_id": "football:UEL:20261210:rennes:dinamo-zagreb",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Rennes",
+      "away": "Dinamo Zagreb"
+    },
+    {
+      "event_id": "football:UECL:20261210:f-c-k-benhavn:fc-lugano",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "F.C. K\u00f8benhavn",
+      "away": "FC Lugano"
+    },
+    {
+      "event_id": "football:UECL:20261210:getafe:inter-d-escaldes",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Getafe",
+      "away": "Inter D'Escaldes"
+    },
+    {
+      "event_id": "football:UECL:20261210:iberia-1999:red-star-belgrade",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Iberia 1999",
+      "away": "Red Star Belgrade"
+    },
+    {
+      "event_id": "football:UECL:20261210:kups-kuopio:cska-sofia",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "KuPS Kuopio",
+      "away": "CSKA Sofia"
+    },
+    {
+      "event_id": "football:UECL:20261210:lincoln-red-imps:fc-midtjylland",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Lincoln Red Imps",
+      "away": "FC Midtjylland"
+    },
+    {
+      "event_id": "football:UECL:20261210:riga-fc:atalanta",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Riga FC",
+      "away": "Atalanta"
+    },
+    {
+      "event_id": "football:UECL:20261210:freiburg:panathinaikos",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Freiburg",
+      "away": "Panathinaikos"
+    },
+    {
+      "event_id": "football:UECL:20261210:sk-brann:sp-braga",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "SK Brann",
+      "away": "Sp Braga"
+    },
+    {
+      "event_id": "football:UECL:20261210:trabzonspor:jablonec",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T17:45:00+00:00",
+      "home": "Trabzonspor",
+      "away": "Jablonec"
+    },
+    {
+      "event_id": "football:UEL:20261210:milan:sunderland",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Milan",
+      "away": "Sunderland"
+    },
+    {
+      "event_id": "football:UEL:20261210:bournemouth:viktoria-plzen",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Bournemouth",
+      "away": "Viktoria Plzen"
+    },
+    {
+      "event_id": "football:UEL:20261210:leverkusen:besiktas",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Leverkusen",
+      "away": "Besiktas"
+    },
+    {
+      "event_id": "football:UEL:20261210:benfica:ofi-crete",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Benfica",
+      "away": "OFI Crete"
+    },
+    {
+      "event_id": "football:UEL:20261210:lech-poznan:ferencvaros",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Lech Poznan",
+      "away": "Ferencvaros"
+    },
+    {
+      "event_id": "football:UEL:20261210:levski-sofia:lillestrom",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Levski Sofia",
+      "away": "Lillestrom"
+    },
+    {
+      "event_id": "football:UEL:20261210:lyon:st-gilloise",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Lyon",
+      "away": "St. Gilloise"
+    },
+    {
+      "event_id": "football:UEL:20261210:rb-salzburg:sparta-prague",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "RB Salzburg",
+      "away": "Sparta Prague"
+    },
+    {
+      "event_id": "football:UEL:20261210:sociedad:torreense",
+      "league": "UEL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Sociedad",
+      "away": "Torreense"
+    },
+    {
+      "event_id": "football:UECL:20261210:agf:twente",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "AGF",
+      "away": "Twente"
+    },
+    {
+      "event_id": "football:UECL:20261210:brighton:monaco",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Brighton",
+      "away": "Monaco"
+    },
+    {
+      "event_id": "football:UECL:20261210:egnatia:kauno-zalgiris",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Egnatia",
+      "away": "Kauno Zalgiris"
+    },
+    {
+      "event_id": "football:UECL:20261210:fc-thun:gent",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "FC Thun",
+      "away": "Gent"
+    },
+    {
+      "event_id": "football:UECL:20261210:hajduk-split:fc-nordsj-lland",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Hajduk Split",
+      "away": "FC Nordsj\u00e6lland"
+    },
+    {
+      "event_id": "football:UECL:20261210:hearts:borac-banja-luka",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Hearts",
+      "away": "Borac Banja Luka"
+    },
+    {
+      "event_id": "football:UECL:20261210:mj-llby-aif:pafos",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "Mj\u00e4llby AIF",
+      "away": "Pafos"
+    },
+    {
+      "event_id": "football:UECL:20261210:st-truiden:ajax",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-10T20:00:00+00:00",
+      "home": "St Truiden",
+      "away": "Ajax"
     }
   ]
 }

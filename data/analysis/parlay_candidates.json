@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-08T07:55:13+00:00",
+ "generated": "2026-12-08T22:05:53+00:00",
  "date": "2026-12-08",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,118 +15,70 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 19,
+  "events_today": 2,
   "by_sport": {
    "nba": {
     "events": 2,
     "fresh_prices": 2,
     "stored_model": 2,
-    "events_with_candidate_legs": 2
-   },
-   "soccer": {
-    "events": 17,
-    "fresh_prices": 17,
-    "events_with_candidate_legs": 15,
-    "stored_model": 8
+    "events_with_candidate_legs": 1
    }
   },
-  "candidate_legs": 22,
-  "events_with_candidate_legs": 17,
-  "pool_legs": 6,
+  "candidate_legs": 2,
+  "events_with_candidate_legs": 1,
+  "pool_legs": 0,
   "excluded": {
-   "event: too few independent bookmakers": 2,
-   "leg: no bookmaker at or above fair value": 11
+   "event: probability outside research band": 1,
+   "leg: no bookmaker at or above fair value": 1
   }
  },
  "search": {
-  "evaluated": 8,
+  "evaluated": 0,
   "by_size": {
-   "2": 7,
-   "3": 1,
-   "4": 0,
-   "5": 0,
-   "6": 0
-  },
-  "passing_by_size": {
-   "2": 2,
+   "2": 0,
    "3": 0,
    "4": 0,
    "5": 0,
    "6": 0
   },
-  "rejected_linked": 6,
+  "passing_by_size": {
+   "2": 0,
+   "3": 0,
+   "4": 0,
+   "5": 0,
+   "6": 0
+  },
+  "rejected_linked": 0,
   "truncated": false,
-  "bookmakers": 3
+  "bookmakers": 0
  },
- "candidates_found": 2,
- "shortlist": [
-  {
-   "id": "pc-75319d7d8193",
-   "bookmaker": "GTbets",
-   "n_legs": 2,
-   "price_kind": "computed_product_not_a_quote",
-   "computed_product_odds": 3.45,
-   "joint_prob_independent": 0.293628,
-   "computed_ev": 0.013016,
-   "production_blockers": [
-    "no verified bookmaker combined quote (price shown is a computed product)",
-    "joint calibration criteria not met"
-   ],
-   "legs": [
-    {
-     "event_id": "football:UCL:20261208:viking-fk:feyenoord",
-     "sport": "soccer",
-     "league": "UCL",
-     "title": "Viking FK v Feyenoord",
-     "market": "1X2",
-     "selection": "H",
-     "start_utc": "2026-12-08T17:45:00+00:00",
-     "price": 2.3,
-     "fair_prob_ex_book": 0.439623,
-     "model_prob": null,
-     "odds_updated": "2026-12-08T07:56:58+00:00"
-    },
-    {
-     "event_id": "football:E1:20261208:birmingham:watford",
-     "sport": "soccer",
-     "league": "E1",
-     "title": "Birmingham v Watford",
-     "market": "1X2",
-     "selection": "H",
-     "start_utc": "2026-12-08T20:00:00+00:00",
-     "price": 1.5,
-     "fair_prob_ex_book": 0.667908,
-     "model_prob": 0.606017,
-     "odds_updated": "2026-12-08T07:56:45+00:00"
-    }
-   ]
-  }
- ],
+ "candidates_found": 0,
+ "shortlist": [],
  "baseline_straight_picks": {
-  "straight_picks_seen": 5,
-  "usable_legs_today": 5,
-  "combinations_checked": 26,
+  "straight_picks_seen": 0,
+  "usable_legs_today": 0,
+  "combinations_checked": 0,
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-08T07:56:59+00:00",
-  "credits_spent_last_run": 7,
-  "credits_remaining": "384"
+  "at": "2026-12-08T22:08:04+00:00",
+  "credits_spent_last_run": 8,
+  "credits_remaining": "376"
  },
- "ledger_rows_added": 1,
+ "ledger_rows_added": 0,
  "shadow_settlement": {
   "rows": 19,
   "won": 3,
-  "lost": 15,
+  "lost": 16,
   "void": 0,
-  "open": 1,
-  "expected_wins_settled": 4.694,
+  "open": 0,
+  "expected_wins_settled": 4.988,
   "by_legs": {
    "2": {
     "won": 2,
-    "lost": 13,
+    "lost": 14,
     "void": 0,
-    "open": 1
+    "open": 0
    },
    "3": {
     "won": 1,
@@ -143,7 +95,8 @@
   }
  },
  "why_not_3_to_5": [
-  "Legs cluster in few competitions, and two legs from one competition are never combined.",
+  "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
+  "Only 0 leg(s) are at or above fair value at any bookmaker.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]
