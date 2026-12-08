@@ -1,4 +1,4 @@
-# Sports Betting Doyen — diagnostics (2026-12-08 07:57 UTC)
+# Sports Betting Doyen — diagnostics (2026-12-08 14:03 UTC)
 
 ## Opportunity funnel (next 7 days)
 
@@ -19,9 +19,9 @@
 
 ## Odds freshness (events in next 48h)
 
-- soccer: {'events_with_odds': 154, 'median_odds_age_h': 0.0, 'median_bookmakers': 15.0, 'share_3plus_books': 0.68}
-- nfl: {'events_with_odds': 15, 'median_odds_age_h': 0.0, 'median_bookmakers': 21, 'share_3plus_books': 1.0}
-- nba: {'events_with_odds': 2, 'median_odds_age_h': 0.0, 'median_bookmakers': 21.0, 'share_3plus_books': 1.0}
+- soccer: {'events_with_odds': 154, 'median_odds_age_h': 6.1, 'median_bookmakers': 15.0, 'share_3plus_books': 0.68}
+- nfl: {'events_with_odds': 15, 'median_odds_age_h': 6.1, 'median_bookmakers': 21, 'share_3plus_books': 1.0}
+- nba: {'events_with_odds': 2, 'median_odds_age_h': 6.1, 'median_bookmakers': 21.0, 'share_3plus_books': 1.0}
 - tennis: {'events_with_odds': 0, 'median_odds_age_h': None, 'median_bookmakers': None, 'share_3plus_books': None}
 
 ## The Odds API

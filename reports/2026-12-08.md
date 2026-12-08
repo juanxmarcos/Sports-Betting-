@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-08
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 08 Dec 02:55 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 08 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -142,7 +142,10 @@ Sources:
 price (1.88). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Sports Mole's Dec. 8, 2026 preview lists Napoli without Alisson Santos, Stanislav Lobotka, Alessandro Buongiorno, Antonio Vergara and goalkeeper Alex Meret for the Champions League match vs Club Brugge. ([source](https://www.sportsmole.co.uk/football/napoli/champions-league/preview/napoli-vs-brugge-prediction-team-news-lineups_610619.html), 2026-12-08T14:03:01+00:00)
+- [interpretation · injury · neutral] Sports Mole's Dec. 8, 2026 preview says Kevin De Bruyne has resumed full training after missing two matches and could start vs Club Brugge, and Rafa Marin returns from a one-match UEFA ban; Brugge's only listed absentee is Joel Ordonez (foot surgery). ([source](https://www.sportsmole.co.uk/football/napoli/champions-league/preview/napoli-vs-brugge-prediction-team-news-lineups_610619.html), 2026-12-08T14:03:01+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +190,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Stuttgart v Union Berlin (D1) | 1X2 A | 8.50 Unibet | 13.1% | +11.6% | +11.6% | odds outside range |
-| Preston v Middlesbrough (E1) | 1X2 H | 7.00 LeoVegas | 15.4% | +7.9% | +7.9% | odds outside range |
-| FC Koln v RB Leipzig (D1) | 1X2 H | 4.00 Unibet | 26.6% | +6.6% | +6.6% | ok |
-| Blackburn v Derby (E1) | 1X2 A | 3.80 LeoVegas | 27.9% | +5.9% | +5.9% | ok |
-| Lincoln v Norwich (E1) | 1X2 A | 2.08 LeoVegas | 50.7% | +5.5% | +5.5% | ok |
-| Portsmouth v Birmingham (E1) | 1X2 A | 2.48 LeoVegas | 42.4% | +5.2% | +5.2% | ok |
-| Lecce v Sassuolo (I1) | 1X2 H | 2.82 1xBet | 37.0% | +4.2% | +4.2% | ok |
-| Udinese v Frosinone (I1) | 1X2 A | 2.24 1xBet | 46.3% | +3.8% | +3.8% | ok |
-| Dortmund v Augsburg (D1) | 1X2 A | 6.25 Unibet | 16.6% | +3.7% | +3.7% | odds outside range |
-| Lazio v Roma (I1) | 1X2 A | 2.23 1xBet | 46.5% | +3.6% | +3.6% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
