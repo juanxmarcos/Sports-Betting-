@@ -1,22 +1,7 @@
 {
-  "generated": "2026-12-07T15:01:33+00:00",
+  "generated": "2026-12-08T00:06:06+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "718617b2df1d004f",
-      "event_id": "football:P1:20261207:alverca:moreirense",
-      "league": "P1",
-      "kickoff_utc": "2026-12-07T20:15:00+00:00",
-      "home": "Alverca",
-      "away": "Moreirense",
-      "market": "OU",
-      "selection": "under",
-      "line": 2.5,
-      "odds": 1.6452,
-      "bookmaker": "consensus",
-      "final_prob": 0.5711870519813779,
-      "ev": -0.06028306208023715
-    },
     {
       "rec_id": "eb5a4f9cfed1e2f3",
       "event_id": "nba:NBA:20261208:401937104",
@@ -79,48 +64,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:I1:20261207:venezia:sassuolo",
-      "league": "I1",
-      "kickoff_utc": "2026-12-07T17:30:00+00:00",
-      "home": "Venezia",
-      "away": "Sassuolo"
-    },
-    {
-      "event_id": "football:I1:20261207:fiorentina:cagliari",
-      "league": "I1",
-      "kickoff_utc": "2026-12-07T19:45:00+00:00",
-      "home": "Fiorentina",
-      "away": "Cagliari"
-    },
-    {
-      "event_id": "football:SP1:20261207:sevilla:malaga",
-      "league": "SP1",
-      "kickoff_utc": "2026-12-07T20:00:00+00:00",
-      "home": "Sevilla",
-      "away": "Malaga"
-    },
-    {
-      "event_id": "football:SC0:20261207:hibernian:rangers",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-07T20:00:00+00:00",
-      "home": "Hibernian",
-      "away": "Rangers"
-    },
-    {
-      "event_id": "football:P1:20261207:alverca:moreirense",
-      "league": "P1",
-      "kickoff_utc": "2026-12-07T20:15:00+00:00",
-      "home": "Alverca",
-      "away": "Moreirense"
-    },
-    {
-      "event_id": "nba:NBA:20261208:401937103",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-08T00:00:00+00:00",
-      "home": "Indiana Pacers",
-      "away": "Miami Heat"
-    },
     {
       "event_id": "nba:NBA:20261208:401937104",
       "league": "NBA",
@@ -309,6 +252,125 @@
       "kickoff_utc": "2026-12-09T14:30:00+00:00",
       "home": "Jan Kumstat",
       "away": "Rei Sakamoto"
+    },
+    {
+      "event_id": "football:UCL:20261209:betis:como",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T17:45:00+00:00",
+      "home": "Betis",
+      "away": "Como"
+    },
+    {
+      "event_id": "football:UCL:20261209:slovan-bratislava:shakhtar-donetsk",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T17:45:00+00:00",
+      "home": "Slovan Bratislava",
+      "away": "Shakhtar Donetsk"
+    },
+    {
+      "event_id": "tennis:ATP:20261209:187753",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2026-12-09T18:30:00+00:00",
+      "home": "Darwin Blanch",
+      "away": "Federico Cina"
+    },
+    {
+      "event_id": "football:SP1:20261209:vallecano:ath-bilbao",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-09T19:00:00+00:00",
+      "home": "Vallecano",
+      "away": "Ath Bilbao"
+    },
+    {
+      "event_id": "football:E1:20261209:derby:bristol-city",
+      "league": "E1",
+      "kickoff_utc": "2026-12-09T19:45:00+00:00",
+      "home": "Derby",
+      "away": "Bristol City"
+    },
+    {
+      "event_id": "football:E1:20261209:lincoln:stoke",
+      "league": "E1",
+      "kickoff_utc": "2026-12-09T19:45:00+00:00",
+      "home": "Lincoln",
+      "away": "Stoke"
+    },
+    {
+      "event_id": "football:E1:20261209:preston:portsmouth",
+      "league": "E1",
+      "kickoff_utc": "2026-12-09T19:45:00+00:00",
+      "home": "Preston",
+      "away": "Portsmouth"
+    },
+    {
+      "event_id": "football:E1:20261209:southampton:burnley",
+      "league": "E1",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "Southampton",
+      "away": "Burnley"
+    },
+    {
+      "event_id": "football:UCL:20261209:arsenal:real-madrid",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "Arsenal",
+      "away": "Real Madrid"
+    },
+    {
+      "event_id": "football:UCL:20261209:dortmund:inter",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "Dortmund",
+      "away": "Inter"
+    },
+    {
+      "event_id": "football:UCL:20261209:lask-linz:fenerbahce",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "LASK Linz",
+      "away": "Fenerbahce"
+    },
+    {
+      "event_id": "football:UCL:20261209:lens:bodo-glimt",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "Lens",
+      "away": "Bodo/Glimt"
+    },
+    {
+      "event_id": "football:UCL:20261209:liverpool:porto",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "Liverpool",
+      "away": "Porto"
+    },
+    {
+      "event_id": "football:UCL:20261209:psv-eindhoven:ath-madrid",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "PSV Eindhoven",
+      "away": "Ath Madrid"
+    },
+    {
+      "event_id": "football:UCL:20261209:stuttgart:lille",
+      "league": "UCL",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "Stuttgart",
+      "away": "Lille"
+    },
+    {
+      "event_id": "tennis:ATP:20261209:187752",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2026-12-09T20:00:00+00:00",
+      "home": "Joel Josef Schwaerzler",
+      "away": "Martin Landaluce"
+    },
+    {
+      "event_id": "football:INT:fifa.friendly:20261209:401936213",
+      "league": "INT:fifa.friendly",
+      "kickoff_utc": "2026-12-09T23:00:00+00:00",
+      "home": "Peru",
+      "away": "Panama"
     }
   ]
 }
