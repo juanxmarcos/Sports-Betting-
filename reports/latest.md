@@ -1,20 +1,20 @@
-# Sports Betting Doyen — Daily Report, 2026-12-08
+# Sports Betting Doyen — Daily Report, 2026-12-09
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 08 Dec 17:05 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 09 Dec 02:13 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 179 |
-| Events with fresh odds | 109 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 39 |
-| Markets evaluated | 588 |
-| Events passing all rules | 11 |
+| Events discovered | 187 |
+| Events with fresh odds | 112 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 42 |
+| Markets evaluated | 550 |
+| Events passing all rules | 9 |
 | Published today | **5** |
-| Highest estimated EV | +0.2% |
+| Highest estimated EV | -1.6% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
 
@@ -26,89 +26,27 @@ Ranking: by **pessimistic EV** (EV computed with the 10th-percentile model proba
 parameter uncertainty), so that thinly estimated edges rank below robust ones.
 
 
-### 1. West Brom to win — West Brom v Cardiff
+### 1. Southampton to win — Southampton v Burnley
 
 | Field | Value |
 |---|---|
 | Sport / competition | Football — E1 |
-| Kick-off | Tue 08 Dec 14:45 EST |
-| Market / selection | 1X2 — **West Brom to win** |
-| Best price | **1.62** @ consensus |
-| Model probability (raw) | 61.6% |
-| Market no-vig probability | 59.9% (Doyen model (shrunk and capped toward the market)) |
-| Final probability (blend) | 61.6% |
-| Fair odds | 1.62 |
-| Expected value | **+0.2%** (pessimistic +0.2%) |
+| Kick-off | Wed 09 Dec 15:00 EST |
+| Market / selection | 1X2 — **Southampton to win** |
+| Best price | **1.61** @ consensus |
+| Model probability (raw) | 58.8% |
+| Market no-vig probability | 60.4% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 58.8% |
+| Fair odds | 1.70 |
+| Expected value | **-5.1%** (pessimistic -5.1%) |
 | Stake (paper) | 1.0 unit |
-| Bookmakers quoting | 1 |
-| Odds snapshot | Tue 08 Dec 02:56 EST |
+| Bookmakers quoting | 18 |
+| Odds snapshot | Wed 09 Dec 02:15 EST |
 
 **Statistical evidence.** No further model detail is stored for this pick.
 
-**Why it may be value.** The best available price (1.62) exceeds the estimated fair
-price (1.62). The
-model rates this outcome 1.7 pp above the de-vigged consensus.
-
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
-
-**Reasons this could be wrong.**
-- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
-
-Sources: 
-
-
-### 2. Over 2.5 goals — West Ham v Middlesbrough
-
-| Field | Value |
-|---|---|
-| Sport / competition | Football — E1 |
-| Kick-off | Tue 08 Dec 15:00 EST |
-| Market / selection | OU — **Over 2.5 goals** |
-| Best price | **1.65** @ consensus |
-| Model probability (raw) | 64.1% |
-| Market no-vig probability | 58.4% (Doyen model (shrunk and capped toward the market)) |
-| Final probability (blend) | 59.8% |
-| Fair odds | 1.67 |
-| Expected value | **-1.6%** (pessimistic -1.6%) |
-| Stake (paper) | 1.0 unit |
-| Bookmakers quoting | 1 |
-| Odds snapshot | Tue 08 Dec 02:55 EST |
-
-**Statistical evidence.** No further model detail is stored for this pick.
-
-**Why it may be value.** The best available price (1.65) exceeds the estimated fair
-price (1.67). The
-model rates this outcome 5.7 pp above the de-vigged consensus.
-
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
-
-**Reasons this could be wrong.**
-- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
-
-Sources: 
-
-
-### 3. Wrexham to win — Wrexham v Charlton
-
-| Field | Value |
-|---|---|
-| Sport / competition | Football — E1 |
-| Kick-off | Tue 08 Dec 14:45 EST |
-| Market / selection | 1X2 — **Wrexham to win** |
-| Best price | **1.77** @ consensus |
-| Model probability (raw) | 53.8% |
-| Market no-vig probability | 54.9% (Doyen model (shrunk and capped toward the market)) |
-| Final probability (blend) | 53.8% |
-| Fair odds | 1.86 |
-| Expected value | **-4.9%** (pessimistic -4.9%) |
-| Stake (paper) | 1.0 unit |
-| Bookmakers quoting | 1 |
-| Odds snapshot | Tue 08 Dec 02:56 EST |
-
-**Statistical evidence.** No further model detail is stored for this pick.
-
-**Why it may be value.** The best available price (1.77) exceeds the estimated fair
-price (1.86). The edge
+**Why it may be value.** The best available price (1.61) exceeds the estimated fair
+price (1.70). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
 **Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
@@ -119,27 +57,27 @@ comes mainly from the price being out of line with the consensus of other bookma
 Sources: 
 
 
-### 4. Napoli to win — Napoli v Club Brugge
+### 2. Shakhtar Donetsk to win — Slovan Bratislava v Shakhtar Donetsk
 
 | Field | Value |
 |---|---|
 | Sport / competition | Football — UCL |
-| Kick-off | Tue 08 Dec 15:00 EST |
-| Market / selection | 1X2 — **Napoli to win** |
-| Best price | **1.82** @ consensus |
-| Model probability (raw) | 53.1% |
-| Market no-vig probability | 53.1% (bookmakers' consensus (margin removed)) |
-| Final probability (blend) | 53.1% |
-| Fair odds | 1.88 |
-| Expected value | **-3.4%** (pessimistic -3.4%) |
+| Kick-off | Wed 09 Dec 12:45 EST |
+| Market / selection | 1X2 — **Shakhtar Donetsk to win** |
+| Best price | **1.68** @ consensus |
+| Model probability (raw) | 58.6% |
+| Market no-vig probability | 58.6% (bookmakers' consensus (margin removed)) |
+| Final probability (blend) | 58.6% |
+| Fair odds | 1.71 |
+| Expected value | **-1.6%** (pessimistic -1.6%) |
 | Stake (paper) | 1.0 unit |
 | Bookmakers quoting | 19 |
-| Odds snapshot | Tue 08 Dec 02:56 EST |
+| Odds snapshot | Wed 09 Dec 02:15 EST |
 
 **Statistical evidence.** No further model detail is stored for this pick.
 
-**Why it may be value.** The best available price (1.82) exceeds the estimated fair
-price (1.88). The
+**Why it may be value.** The best available price (1.68) exceeds the estimated fair
+price (1.71). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
 **Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
@@ -150,28 +88,90 @@ model rates this outcome 0.0 pp above the de-vigged consensus.
 Sources: 
 
 
-### 5. Atlanta Hawks +5.5 — Atlanta Hawks v Boston Celtics
+### 3. Under 2.5 goals — Preston v Portsmouth
 
 | Field | Value |
 |---|---|
-| Sport / competition | NBA — NBA |
-| Kick-off | Tue 08 Dec 19:00 EST |
-| Market / selection | SPREAD — **Atlanta Hawks +5.5** |
-| Best price | **1.87** @ consensus |
-| Model probability (raw) | 51.2% |
-| Market no-vig probability | 51.2% (bookmakers' consensus (margin removed)) |
-| Final probability (blend) | 51.2% |
-| Fair odds | 1.95 |
-| Expected value | **-4.4%** (pessimistic -4.4%) |
+| Sport / competition | Football — E1 |
+| Kick-off | Wed 09 Dec 14:45 EST |
+| Market / selection | OU — **Under 2.5 goals** |
+| Best price | **1.67** @ consensus |
+| Model probability (raw) | 57.9% |
+| Market no-vig probability | 57.0% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 57.2% |
+| Fair odds | 1.75 |
+| Expected value | **-4.7%** (pessimistic -4.7%) |
 | Stake (paper) | 1.0 unit |
 | Bookmakers quoting | 1 |
-| Odds snapshot | Tue 08 Dec 02:56 EST |
+| Odds snapshot | Wed 09 Dec 02:14 EST |
 
 **Statistical evidence.** No further model detail is stored for this pick.
 
-**Why it may be value.** The best available price (1.87) exceeds the estimated fair
-price (1.95). The
-model rates this outcome 0.0 pp above the de-vigged consensus.
+**Why it may be value.** The best available price (1.67) exceeds the estimated fair
+price (1.75). The
+model rates this outcome 0.9 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 4. Under 2.5 goals — Derby v Bristol City
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E1 |
+| Kick-off | Wed 09 Dec 14:45 EST |
+| Market / selection | OU — **Under 2.5 goals** |
+| Best price | **1.77** @ consensus |
+| Model probability (raw) | 54.7% |
+| Market no-vig probability | 53.4% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 53.7% |
+| Fair odds | 1.86 |
+| Expected value | **-5.0%** (pessimistic -5.0%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Wed 09 Dec 02:14 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.77) exceeds the estimated fair
+price (1.86). The
+model rates this outcome 1.3 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 5. Ath Madrid to win — PSV Eindhoven v Ath Madrid
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — UCL |
+| Kick-off | Wed 09 Dec 15:00 EST |
+| Market / selection | 1X2 — **Ath Madrid to win** |
+| Best price | **1.88** @ consensus |
+| Model probability (raw) | 51.7% |
+| Market no-vig probability | 51.7% (bookmakers' consensus (margin removed)) |
+| Final probability (blend) | 51.7% |
+| Fair odds | 1.93 |
+| Expected value | **-2.8%** (pessimistic -2.8%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 19 |
+| Odds snapshot | Wed 09 Dec 02:15 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.88) exceeds the estimated fair
+price (1.93). The edge
+comes mainly from the price being out of line with the consensus of other bookmakers.
 
 **Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
@@ -188,15 +188,15 @@ Sources:
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
 | Stuttgart v Union Berlin (D1) | 1X2 A | 8.50 Unibet | 13.1% | +11.6% | +11.6% | odds outside range |
-| Blackburn v Derby (E1) | 1X2 A | 3.75 LeoVegas | 29.3% | +9.8% | +9.8% | ok |
-| Preston v Middlesbrough (E1) | 1X2 H | 6.75 LeoVegas | 16.1% | +9.0% | +9.0% | odds outside range |
+| Cardiff v Southampton (E1) | 1X2 H | 3.25 LeoVegas | 32.9% | +6.9% | +6.9% | ok |
 | FC Koln v RB Leipzig (D1) | 1X2 H | 4.00 Unibet | 26.6% | +6.6% | +6.6% | ok |
-| Lincoln v Norwich (E1) | 1X2 A | 2.10 LeoVegas | 50.3% | +5.7% | +5.7% | ok |
-| Stoke v West Brom (E1) | 1X2 A | 2.80 LeoVegas | 37.5% | +4.9% | +4.9% | ok |
-| Charlton v Swansea (E1) | 1X2 A | 2.23 LeoVegas | 47.0% | +4.8% | +4.8% | ok |
-| Sheffield United v Burnley (E1) | 1X2 H | 1.96 LeoVegas | 53.4% | +4.7% | +4.7% | ok |
-| Cardiff v Southampton (E1) | 1X2 H | 3.31 Pinnacle | 31.6% | +4.6% | +4.6% | ok |
+| Portsmouth v Birmingham (E1) | 1X2 D | 3.43 GTbets | 31.0% | +6.2% | +6.2% | ok |
+| Bolton v Wrexham (E1) | 1X2 H | 2.95 LeoVegas | 35.8% | +5.6% | +5.6% | ok |
+| Stoke v West Brom (E1) | 1X2 A | 2.80 LeoVegas | 37.6% | +5.2% | +5.2% | ok |
+| Blackburn v Derby (E1) | 1X2 A | 3.75 LeoVegas | 28.0% | +4.9% | +4.9% | ok |
+| Preston v Portsmouth (E1) | 1X2 H | 3.15 LeoVegas | 33.2% | +4.6% | +4.6% | ok |
 | Hoffenheim v Bayern Munich (D1) | 1X2 A | 1.62 DraftKings | 64.2% | +4.3% | +4.3% | ok |
+| Dortmund v Augsburg (D1) | 1X2 A | 6.25 Unibet | 16.6% | +3.7% | +3.7% | odds outside range |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -221,8 +221,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 131 · W 51 / L 79 / P 1 ·
-profit -26.54u · yield -20.3%
-(95% CI -37.9% to -2.9%) ·
-avg CLV -0.7% · max drawdown 27.36u.
-*Only 131 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+Settled 132 · W 51 / L 80 / P 1 ·
+profit -27.54u · yield -20.9%
+(95% CI -38.5% to -2.9%) ·
+avg CLV -0.7% · max drawdown 27.54u.
+*Only 132 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
