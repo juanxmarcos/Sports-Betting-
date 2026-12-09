@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-09
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Wed 09 Dec 02:13 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 09 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -49,7 +49,10 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.70). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Sports Mole's 9 Dec 2026 preview says Southampton midfielder Flynn Downes is out for at least two months with a foot stress fracture, and Leo Scienza is only a possible bench option. ([source](https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-burnley-prediction-team-news-lineups_610687.html), 2026-12-09T14:03:05+00:00)
+- [verified_fact · injury · supports] Sports Mole's 9 Dec 2026 preview says Burnley have a large injury list for the trip to Southampton, and Hjalmar Ekdal was substituted in the first half of their previous match against Preston. ([source](https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-burnley-prediction-team-news-lineups_610687.html), 2026-12-09T14:03:05+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +190,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Stuttgart v Union Berlin (D1) | 1X2 A | 8.50 Unibet | 13.1% | +11.6% | +11.6% | odds outside range |
-| Cardiff v Southampton (E1) | 1X2 H | 3.25 LeoVegas | 32.9% | +6.9% | +6.9% | ok |
-| FC Koln v RB Leipzig (D1) | 1X2 H | 4.00 Unibet | 26.6% | +6.6% | +6.6% | ok |
-| Portsmouth v Birmingham (E1) | 1X2 D | 3.43 GTbets | 31.0% | +6.2% | +6.2% | ok |
-| Bolton v Wrexham (E1) | 1X2 H | 2.95 LeoVegas | 35.8% | +5.6% | +5.6% | ok |
-| Stoke v West Brom (E1) | 1X2 A | 2.80 LeoVegas | 37.6% | +5.2% | +5.2% | ok |
-| Blackburn v Derby (E1) | 1X2 A | 3.75 LeoVegas | 28.0% | +4.9% | +4.9% | ok |
-| Preston v Portsmouth (E1) | 1X2 H | 3.15 LeoVegas | 33.2% | +4.6% | +4.6% | ok |
-| Hoffenheim v Bayern Munich (D1) | 1X2 A | 1.62 DraftKings | 64.2% | +4.3% | +4.3% | ok |
-| Dortmund v Augsburg (D1) | 1X2 A | 6.25 Unibet | 16.6% | +3.7% | +3.7% | odds outside range |
 
 
 ## International fixtures — model monitoring (not recommendations)

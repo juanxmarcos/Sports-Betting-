@@ -1,4 +1,4 @@
-# Sports Betting Doyen — diagnostics (2026-12-09 07:16 UTC)
+# Sports Betting Doyen — diagnostics (2026-12-09 14:03 UTC)
 
 ## Opportunity funnel (next 7 days)
 
@@ -14,14 +14,14 @@
   - market rejections: EV below threshold (27), too few bookmakers (16), odds outside range (1)
   - primary blocker per event: no bookmaker prices yet (35), prices are in line with the sharp market (3), too few bookmakers price these markets (1), value only at long odds outside the allowed range (1)
 
-**TENNIS**: events discovered 36 → complete history 7 → valid forecast 36 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
-  - primary blocker per event: no bookmaker prices yet (36)
+**TENNIS**: events discovered 35 → complete history 7 → valid forecast 35 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
+  - primary blocker per event: no bookmaker prices yet (35)
 
 ## Odds freshness (events in next 48h)
 
-- soccer: {'events_with_odds': 139, 'median_odds_age_h': 0.0, 'median_bookmakers': 15, 'share_3plus_books': 0.64}
-- nfl: {'events_with_odds': 15, 'median_odds_age_h': 0.0, 'median_bookmakers': 22, 'share_3plus_books': 1.0}
-- nba: {'events_with_odds': 5, 'median_odds_age_h': 0.0, 'median_bookmakers': 10, 'share_3plus_books': 1.0}
+- soccer: {'events_with_odds': 139, 'median_odds_age_h': 6.8, 'median_bookmakers': 15, 'share_3plus_books': 0.64}
+- nfl: {'events_with_odds': 15, 'median_odds_age_h': 6.8, 'median_bookmakers': 22, 'share_3plus_books': 1.0}
+- nba: {'events_with_odds': 5, 'median_odds_age_h': 6.8, 'median_bookmakers': 10, 'share_3plus_books': 1.0}
 - tennis: {'events_with_odds': 0, 'median_odds_age_h': None, 'median_bookmakers': None, 'share_3plus_books': None}
 
 ## The Odds API
