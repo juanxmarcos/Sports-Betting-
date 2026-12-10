@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T01:07:55+00:00",
- "date": "2026-12-09",
+ "generated": "2026-12-10T05:00:53+00:00",
+ "date": "2026-12-10",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
  "price_kind": "computed_product_not_a_quote",
@@ -15,62 +15,251 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 0,
-  "by_sport": {},
-  "candidate_legs": 0,
-  "events_with_candidate_legs": 0,
-  "pool_legs": 0,
+  "events_today": 54,
+  "by_sport": {
+   "nba": {
+    "events": 13,
+    "fresh_prices": 13,
+    "stored_model": 13,
+    "events_with_candidate_legs": 12
+   },
+   "nfl": {
+    "events": 1,
+    "fresh_prices": 1,
+    "stored_model": 1
+   },
+   "soccer": {
+    "events": 36,
+    "fresh_prices": 36,
+    "events_with_candidate_legs": 32
+   },
+   "tennis": {
+    "events": 4
+   }
+  },
+  "candidate_legs": 59,
+  "events_with_candidate_legs": 44,
+  "pool_legs": 12,
   "excluded": {
-   "leg: no bookmaker at or above fair value": 0
+   "event: model and market disagree strongly": 2,
+   "event: no fresh result-market prices": 4,
+   "event: probability outside research band": 2,
+   "event: too few independent bookmakers": 2,
+   "leg: no bookmaker at or above fair value": 32
   }
  },
  "search": {
-  "evaluated": 0,
+  "evaluated": 64,
   "by_size": {
-   "2": 0,
-   "3": 0,
+   "2": 40,
+   "3": 24,
    "4": 0,
    "5": 0,
    "6": 0
   },
   "passing_by_size": {
-   "2": 0,
+   "2": 16,
    "3": 0,
    "4": 0,
    "5": 0,
    "6": 0
   },
-  "rejected_linked": 0,
+  "rejected_linked": 48,
   "truncated": false,
-  "bookmakers": 0
+  "bookmakers": 4
  },
- "candidates_found": 0,
- "shortlist": [],
+ "candidates_found": 16,
+ "shortlist": [
+  {
+   "id": "pc-7386542d08be",
+   "bookmaker": "Coolbet",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 4.712,
+   "joint_prob_independent": 0.223326,
+   "computed_ev": 0.052314,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:UECL:20261210:iberia-1999:red-star-belgrade",
+     "sport": "soccer",
+     "league": "UECL",
+     "title": "Iberia 1999 v Red Star Belgrade",
+     "market": "1X2",
+     "selection": "A",
+     "start_utc": "2026-12-10T17:45:00+00:00",
+     "price": 1.52,
+     "fair_prob_ex_book": 0.666789,
+     "model_prob": null,
+     "odds_updated": "2026-12-10T05:01:58+00:00"
+    },
+    {
+     "event_id": "football:UEL:20261210:lyon:st-gilloise",
+     "sport": "soccer",
+     "league": "UEL",
+     "title": "Lyon v St. Gilloise",
+     "market": "1X2",
+     "selection": "A",
+     "start_utc": "2026-12-10T20:00:00+00:00",
+     "price": 3.1,
+     "fair_prob_ex_book": 0.334928,
+     "model_prob": null,
+     "odds_updated": "2026-12-10T05:01:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "pc-1e6fc1be94af",
+   "bookmaker": "1xBet",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 2.431,
+   "joint_prob_independent": 0.419663,
+   "computed_ev": 0.0202,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:UECL:20261210:sk-brann:sp-braga",
+     "sport": "soccer",
+     "league": "UECL",
+     "title": "SK Brann v Sp Braga",
+     "market": "1X2",
+     "selection": "A",
+     "start_utc": "2026-12-10T17:45:00+00:00",
+     "price": 1.87,
+     "fair_prob_ex_book": 0.542375,
+     "model_prob": null,
+     "odds_updated": "2026-12-10T05:01:58+00:00"
+    },
+    {
+     "event_id": "football:UEL:20261210:hapoel-be-er:juventus",
+     "sport": "soccer",
+     "league": "UEL",
+     "title": "Hapoel Be'er v Juventus",
+     "market": "1X2",
+     "selection": "A",
+     "start_utc": "2026-12-10T17:45:00+00:00",
+     "price": 1.3,
+     "fair_prob_ex_book": 0.773749,
+     "model_prob": null,
+     "odds_updated": "2026-12-10T05:01:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "pc-20978464d41d",
+   "bookmaker": "Coolbet",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 2.7664,
+   "joint_prob_independent": 0.368064,
+   "computed_ev": 0.018214,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:UECL:20261210:freiburg:panathinaikos",
+     "sport": "soccer",
+     "league": "UECL",
+     "title": "Freiburg v Panathinaikos",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-10T17:45:00+00:00",
+     "price": 1.82,
+     "fair_prob_ex_book": 0.549554,
+     "model_prob": null,
+     "odds_updated": "2026-12-10T05:01:58+00:00"
+    },
+    {
+     "event_id": "football:UEL:20261210:leverkusen:besiktas",
+     "sport": "soccer",
+     "league": "UEL",
+     "title": "Leverkusen v Besiktas",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-10T20:00:00+00:00",
+     "price": 1.52,
+     "fair_prob_ex_book": 0.669751,
+     "model_prob": null,
+     "odds_updated": "2026-12-10T05:01:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "pc-f4a6b72cbcaf",
+   "bookmaker": "Coolbet",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 4.35,
+   "joint_prob_independent": 0.232807,
+   "computed_ev": 0.012712,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:UECL:20261210:brighton:monaco",
+     "sport": "soccer",
+     "league": "UECL",
+     "title": "Brighton v Monaco",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-10T20:00:00+00:00",
+     "price": 1.5,
+     "fair_prob_ex_book": 0.666709,
+     "model_prob": null,
+     "odds_updated": "2026-12-10T05:01:58+00:00"
+    },
+    {
+     "event_id": "football:UEL:20261210:lech-poznan:ferencvaros",
+     "sport": "soccer",
+     "league": "UEL",
+     "title": "Lech Poznan v Ferencvaros",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2026-12-10T20:00:00+00:00",
+     "price": 2.9,
+     "fair_prob_ex_book": 0.349189,
+     "model_prob": null,
+     "odds_updated": "2026-12-10T05:01:58+00:00"
+    }
+   ]
+  }
+ ],
  "baseline_straight_picks": {
-  "straight_picks_seen": 0,
-  "usable_legs_today": 0,
-  "combinations_checked": 0,
+  "straight_picks_seen": 5,
+  "usable_legs_today": 5,
+  "combinations_checked": 26,
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-10T01:09:35+00:00",
-  "credits_spent_last_run": 9,
-  "credits_remaining": "360"
+  "at": "2026-12-10T05:02:12+00:00",
+  "credits_spent_last_run": 7,
+  "credits_remaining": "353"
  },
- "ledger_rows_added": 0,
+ "ledger_rows_added": 4,
  "shadow_settlement": {
-  "rows": 19,
+  "rows": 23,
   "won": 3,
   "lost": 16,
   "void": 0,
-  "open": 0,
+  "open": 4,
   "expected_wins_settled": 4.988,
   "by_legs": {
    "2": {
     "won": 2,
     "lost": 14,
     "void": 0,
-    "open": 0
+    "open": 4
    },
    "3": {
     "won": 1,
@@ -87,8 +276,7 @@
   }
  },
  "why_not_3_to_5": [
-  "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
-  "Only 0 leg(s) are at or above fair value at any bookmaker.",
+  "Legs cluster in few competitions, and two legs from one competition are never combined.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]
