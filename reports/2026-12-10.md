@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-10
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 10 Dec 00:00 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 10 Dec 05:53 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -10,9 +10,9 @@ All times America/New_York. Generated Thu 10 Dec 00:00 EST. Model `dc-0.1`.*
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
 | Events discovered | 190 |
 | Events with fresh odds | 117 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 73 |
-| Markets evaluated | 731 |
-| Events passing all rules | 14 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 63 |
+| Markets evaluated | 657 |
+| Events passing all rules | 9 |
 | Published today | **5** |
 | Highest estimated EV | -0.7% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Cardiff v Southampton (E1) | 1X2 H | 3.25 LeoVegas | 32.9% | +6.9% | +6.9% | ok |
-| Portsmouth v Birmingham (E1) | 1X2 D | 3.43 GTbets | 31.0% | +6.2% | +6.2% | ok |
 | Angers v Strasbourg (F1) | 1X2 H | 4.30 LeoVegas | 24.7% | +6.1% | +6.1% | ok |
 | Stuttgart v Union Berlin (D1) | 1X2 A | 7.80 1xBet | 13.6% | +6.1% | +6.1% | odds outside range |
-| Bolton v Wrexham (E1) | 1X2 H | 2.95 LeoVegas | 35.8% | +5.6% | +5.6% | ok |
 | Cagliari v Venezia (I1) | 1X2 D | 3.50 Unibet | 30.1% | +5.2% | +5.2% | ok |
-| Stoke v West Brom (E1) | 1X2 A | 2.80 LeoVegas | 37.6% | +5.2% | +5.2% | ok |
 | Angers v Strasbourg (F1) | 1X2 D | 4.10 LeoVegas | 25.6% | +5.2% | +5.2% | ok |
-| Blackburn v Derby (E1) | 1X2 A | 3.75 LeoVegas | 28.0% | +4.9% | +4.9% | ok |
 | Lazio v Roma (I1) | 1X2 D | 3.85 Unibet | 27.1% | +4.2% | +4.2% | ok |
+| Lyon v Marseille (F1) | 1X2 D | 3.90 LeoVegas | 26.6% | +3.8% | +3.8% | ok |
+| Napoli v Milan (I1) | 1X2 H | 2.45 1xBet | 42.3% | +3.7% | +3.7% | ok |
+| Lecce v Sassuolo (I1) | 1X2 D | 3.65 1xBet | 28.4% | +3.7% | +3.7% | ok |
+| Como v Bologna (I1) | 1X2 D | 4.40 Unibet | 23.5% | +3.5% | +3.5% | ok |
+| Paderborn v Elversberg (D1) | 1X2 A | 3.06 1xBet | 33.8% | +3.4% | +3.4% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
