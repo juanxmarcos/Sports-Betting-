@@ -495,3 +495,12 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2026-12-06T08:51:57+00:00,2026-12-06,"[""8a9d550e1d0583ec"", ""90127d6d9559983d"", ""b7e0eff4c7a0b7a0"", ""cd88c3b249a6767d""]",DraftKings,computed_product_not_a_quote,9.1102,0.110584,0.007449
 2026-12-07T09:47:27+00:00,2026-12-07,"[""445767feeee10fa7"", ""b070b97582d0e746""]",BetOnline.ag,computed_product_not_a_quote,3.036,0.333929,0.013809
 2026-12-07T09:47:27+00:00,2026-12-07,"[""445767feeee10fa7"", ""b070b97582d0e746""]",Pinnacle,computed_product_not_a_quote,3.036,0.333929,0.013809
+2026-12-11T06:04:55+00:00,2026-12-11,"[""0aca09299d716225"", ""91ab946e5a573604""]",DraftKings,computed_product_not_a_quote,6.1875,0.181696,0.124246
+2026-12-11T06:04:55+00:00,2026-12-11,"[""0aca09299d716225"", ""6218d982a22dda70""]",DraftKings,computed_product_not_a_quote,5.9125,0.18085,0.069278
+2026-12-11T06:04:55+00:00,2026-12-11,"[""0aca09299d716225"", ""c5d288e70e491143""]",DraftKings,computed_product_not_a_quote,5.25,0.192289,0.009515
+2026-12-11T06:04:55+00:00,2026-12-11,"[""6218d982a22dda70"", ""91ab946e5a573604""]",DraftKings,computed_product_not_a_quote,4.8375,0.218488,0.056937
+2026-12-11T06:04:55+00:00,2026-12-11,"[""0aca09299d716225"", ""6218d982a22dda70"", ""91ab946e5a573604""]",DraftKings,computed_product_not_a_quote,13.3031,0.084732,0.127199
+2026-12-11T06:04:55+00:00,2026-12-11,"[""0aca09299d716225"", ""91ab946e5a573604"", ""c5d288e70e491143""]",DraftKings,computed_product_not_a_quote,11.8125,0.090091,0.064199
+2026-12-11T06:04:55+00:00,2026-12-11,"[""0aca09299d716225"", ""6218d982a22dda70"", ""c5d288e70e491143""]",DraftKings,computed_product_not_a_quote,11.2875,0.089671,0.012166
+2026-12-11T06:04:55+00:00,2026-12-11,"[""6218d982a22dda70"", ""91ab946e5a573604"", ""c5d288e70e491143""]",DraftKings,computed_product_not_a_quote,9.2352,0.108334,0.000485
+2026-12-11T06:04:55+00:00,2026-12-11,"[""0aca09299d716225"", ""6218d982a22dda70"", ""91ab946e5a573604"", ""c5d288e70e491143""]",DraftKings,computed_product_not_a_quote,25.3969,0.042013,0.066994

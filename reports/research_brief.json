@@ -1,7 +1,68 @@
 {
-  "generated": "2026-12-11T03:56:02+00:00",
+  "generated": "2026-12-11T06:05:02+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "91ab946e5a573604",
+      "event_id": "football:D1:20261211:hamburg:schalke-04",
+      "league": "D1",
+      "kickoff_utc": "2026-12-11T19:30:00+00:00",
+      "home": "Hamburg",
+      "away": "Schalke 04",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 2.25,
+      "bookmaker": "consensus",
+      "final_prob": 0.4685194364234225,
+      "ev": 0.054168731952700666
+    },
+    {
+      "rec_id": "6218d982a22dda70",
+      "event_id": "football:I1:20261211:udinese:frosinone",
+      "league": "I1",
+      "kickoff_utc": "2026-12-11T19:45:00+00:00",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "market": "1X2",
+      "selection": "A",
+      "line": null,
+      "odds": 2.15,
+      "bookmaker": "consensus",
+      "final_prob": 0.46633778708603635,
+      "ev": 0.0026262422349780934
+    },
+    {
+      "rec_id": "0aca09299d716225",
+      "event_id": "football:E1:20261211:bolton:wrexham",
+      "league": "E1",
+      "kickoff_utc": "2026-12-11T20:00:00+00:00",
+      "home": "Bolton",
+      "away": "Wrexham",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 2.75,
+      "bookmaker": "consensus",
+      "final_prob": 0.38780973683510994,
+      "ev": 0.06647677629655235
+    },
+    {
+      "rec_id": "c5d288e70e491143",
+      "event_id": "football:P1:20261211:academico-viseu:arouca",
+      "league": "P1",
+      "kickoff_utc": "2026-12-11T20:15:00+00:00",
+      "home": "Academico Viseu",
+      "away": "Arouca",
+      "market": "OU",
+      "selection": "under",
+      "line": 2.5,
+      "odds": 1.9091,
+      "bookmaker": "consensus",
+      "final_prob": 0.49583216797173446,
+      "ev": -0.05340680812516174
+    }
+  ],
   "upcoming_events": [
     {
       "event_id": "tennis:ATP:20261211:187761",
