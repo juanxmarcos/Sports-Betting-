@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-11T06:05:02+00:00",
+  "generated": "2026-12-11T11:52:24+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -31,6 +31,21 @@
       "bookmaker": "consensus",
       "final_prob": 0.46633778708603635,
       "ev": 0.0026262422349780934
+    },
+    {
+      "rec_id": "fb23f20ffe48bcac",
+      "event_id": "football:B1:20261211:genk:oud-heverlee-leuven",
+      "league": "B1",
+      "kickoff_utc": "2026-12-11T19:45:00+00:00",
+      "home": "Genk",
+      "away": "Oud-Heverlee Leuven",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.6061,
+      "bookmaker": "consensus",
+      "final_prob": 0.6226481161170216,
+      "ev": 3.513929554843642e-05
     },
     {
       "rec_id": "0aca09299d716225",
@@ -511,6 +526,20 @@
       "kickoff_utc": "2026-12-13T03:00:00+00:00",
       "home": "Portland Trail Blazers",
       "away": "Atlanta Hawks"
+    },
+    {
+      "event_id": "football:N1:20261213:psv-eindhoven:telstar",
+      "league": "N1",
+      "kickoff_utc": "2026-12-13T11:15:00+00:00",
+      "home": "PSV Eindhoven",
+      "away": "Telstar"
+    },
+    {
+      "event_id": "football:I1:20261213:lazio:roma",
+      "league": "I1",
+      "kickoff_utc": "2026-12-13T11:30:00+00:00",
+      "home": "Lazio",
+      "away": "Roma"
     }
   ]
 }

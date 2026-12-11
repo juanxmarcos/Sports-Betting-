@@ -1,13 +1,13 @@
-# Sports Betting Doyen — diagnostics (2026-12-11 06:04 UTC)
+# Sports Betting Doyen — diagnostics (2026-12-11 11:52 UTC)
 
 ## Opportunity funnel (next 7 days)
 
-**SOCCER**: events discovered 90 → complete history 90 → valid forecast 90 → fresh odds available 89 → stale odds only 0 → three plus bookmakers 84 → fully evaluated 84 → markets evaluated 339 → markets positive ev 70 → events positive ev 54 → events passing all rules 12 → final recommendations 4
-  - market rejections: EV below threshold (206), too few bookmakers (87), odds outside range (30), extreme disagreement (review) (2)
-  - primary blocker per event: prices are in line with the sharp market (59), qualified (12), value only at long odds outside the allowed range (11), too few bookmakers price these markets (5), extreme disagreement (review) (2), no bookmaker prices yet (1)
+**SOCCER**: events discovered 90 → complete history 90 → valid forecast 90 → fresh odds available 89 → stale odds only 0 → three plus bookmakers 78 → fully evaluated 78 → markets evaluated 305 → markets positive ev 66 → events positive ev 50 → events passing all rules 12 → final recommendations 5
+  - market rejections: EV below threshold (188), too few bookmakers (71), odds outside range (30), extreme disagreement (review) (2)
+  - primary blocker per event: prices are in line with the sharp market (53), qualified (12), too few bookmakers price these markets (11), value only at long odds outside the allowed range (11), extreme disagreement (review) (2), no bookmaker prices yet (1)
 
 **NFL**: events discovered 15 → complete history 15 → valid forecast 15 → fresh odds available 15 → stale odds only 0 → three plus bookmakers 15 → fully evaluated 15 → markets evaluated 184 → markets positive ev 8 → events positive ev 6 → events passing all rules 2 → final recommendations 0
-  - market rejections: EV below threshold (92), too few bookmakers (84), odds outside range (6)
+  - market rejections: EV below threshold (90), too few bookmakers (86), odds outside range (6)
   - primary blocker per event: prices are in line with the sharp market (10), value only at long odds outside the allowed range (3), qualified (2)
 
 **NBA**: events discovered 43 → complete history 43 → valid forecast 43 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
@@ -25,26 +25,26 @@
 
 ## The Odds API
 
-{'skipped': None, 'credits_remaining_after': '337', 'credits_spent': 7, 'fetched': ['soccer_portugal_primeira_liga', 'americanfootball_nfl', 'soccer_epl', 'soccer_spl', 'soccer_netherlands_eredivisie'], 'matched': 44, 'unmatched': ['soccer_portugal_primeira_liga: Moreirense FC v Famalicão', 'soccer_portugal_primeira_liga: Vitória SC v Alverca'], 'skipped_no_matching_event': ['basketball_nba'], 'bookmakers_requested': None, 'bookmakers_ignored': None, 'cost_mismatch': None}
+{'skipped': None, 'credits_remaining_after': '337', 'credits_spent': 0, 'fetched': [], 'matched': 0, 'unmatched': [], 'skipped_no_matching_event': ['basketball_nba'], 'bookmakers_requested': None, 'bookmakers_ignored': None, 'cost_mismatch': None}
 
 ## Providers
 
-- football-data:fixtures: last success 2026-12-11T06:02:50+00:00
-- football-data:E0: last success 2026-12-11T06:02:50+00:00
-- football-data:E1: last success 2026-12-11T06:02:50+00:00
-- football-data:SP1: last success 2026-12-11T06:02:50+00:00
-- football-data:D1: last success 2026-12-11T06:02:51+00:00
-- football-data:I1: last success 2026-12-11T06:02:51+00:00
-- football-data:F1: last success 2026-12-11T06:02:51+00:00
-- football-data:N1: last success 2026-12-11T06:02:51+00:00
-- football-data:P1: last success 2026-12-11T06:02:51+00:00
-- football-data:B1: last success 2026-12-11T06:02:51+00:00
-- football-data:SC0: last success 2026-12-11T06:02:51+00:00
-- espn:international: last success 2026-12-11T06:04:16+00:00
-- the-odds-api: last success 2026-12-11T06:04:40+00:00 · last error 2026-11-26T05:17:11+00:00 The Odds API quota/rate limit reached (HTTP 429)
-- espn:nfl: last success 2026-12-11T06:04:17+00:00
-- espn:nba: last success 2026-12-11T06:04:18+00:00
-- espn:tennis: last success 2026-12-11T06:04:52+00:00
+- football-data:fixtures: last success 2026-12-11T11:50:17+00:00
+- football-data:E0: last success 2026-12-11T11:50:19+00:00
+- football-data:E1: last success 2026-12-11T11:50:20+00:00
+- football-data:SP1: last success 2026-12-11T11:50:22+00:00
+- football-data:D1: last success 2026-12-11T11:50:23+00:00
+- football-data:I1: last success 2026-12-11T11:50:25+00:00
+- football-data:F1: last success 2026-12-11T11:50:26+00:00
+- football-data:N1: last success 2026-12-11T11:50:28+00:00
+- football-data:P1: last success 2026-12-11T11:50:29+00:00
+- football-data:B1: last success 2026-12-11T11:50:30+00:00
+- football-data:SC0: last success 2026-12-11T11:50:32+00:00
+- espn:international: last success 2026-12-11T11:51:37+00:00
+- the-odds-api: last success 2026-12-11T11:51:55+00:00 · last error 2026-11-26T05:17:11+00:00 The Odds API quota/rate limit reached (HTTP 429)
+- espn:nfl: last success 2026-12-11T11:51:37+00:00
+- espn:nba: last success 2026-12-11T11:51:38+00:00
+- espn:tennis: last success 2026-12-11T11:52:12+00:00
 - espn:golf: last success 2026-11-12T20:55:40+00:00
-- espn:context: last success 2026-12-11T06:04:33+00:00
-- espn:club-fixtures: last success 2026-12-11T06:03:32+00:00
+- espn:context: last success 2026-12-11T11:51:49+00:00
+- espn:club-fixtures: last success 2026-12-11T11:51:00+00:00
