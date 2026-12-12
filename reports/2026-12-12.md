@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-12
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sat 12 Dec 01:01 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sat 12 Dec 07:00 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -9,10 +9,10 @@ All times America/New_York. Generated Sat 12 Dec 01:01 EST. Model `dc-0.1`.*
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
 | Events discovered | 190 |
-| Events with fresh odds | 112 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 109 |
-| Markets evaluated | 871 |
-| Events passing all rules | 9 |
+| Events with fresh odds | 113 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 91 |
+| Markets evaluated | 806 |
+| Events passing all rules | 10 |
 | Published today | **5** |
 | Highest estimated EV | +5.3% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -190,12 +190,12 @@ Sources:
 | Sunderland v Nott'm Forest (E0) | 1X2 A | 2.45 BetAnything | 44.8% | +9.8% | +9.8% | ok |
 | Atalanta v Genoa (I1) | 1X2 A | 4.50 Bet365 | 23.6% | +6.3% | +6.3% | ok |
 | Rennes v Monaco (F1) | 1X2 H | 2.53 1xBet | 42.0% | +6.2% | +6.2% | ok |
+| Estoril v Santa Clara (P1) | 1X2 A | 2.70 DraftKings | 39.0% | +5.4% | +5.4% | ok |
 | Frosinone v Lazio (I1) | 1X2 H | 2.94 1xBet | 35.9% | +5.4% | +5.4% | ok |
 | Liverpool v Leeds (E0) | 1X2 A | 4.19 BetAnything | 25.1% | +5.2% | +5.2% | ok |
+| Kortrijk v Lommel SK (B1) | 1X2 A | 3.55 DraftKings | 29.5% | +4.7% | +4.7% | ok |
 | Arsenal v Bournemouth (E0) | 1X2 A | 6.00 Bet365 | 17.3% | +4.0% | +4.0% | ok |
-| Betis v Santander (SP1) | 1X2 A | 6.50 Betfred | 16.0% | +3.9% | +3.9% | odds outside range |
-| Stoke v West Brom (E1) | 1X2 D | 3.40 LeoVegas | 30.5% | +3.6% | +3.6% | ok |
-| Lecce v Sassuolo (I1) | 1X2 D | 3.65 1xBet | 28.3% | +3.3% | +3.3% | ok |
+| Beveren v Cercle Brugge (B1) | 1X2 H | 2.60 DraftKings | 40.0% | +3.9% | +3.9% | ok |
 | Hull v Tottenham (E0) | 1X2 H | 4.90 Unibet | 21.1% | +3.2% | +3.2% | ok |
 
 
@@ -210,7 +210,7 @@ de-vigged consensus under the standard rules.
 
 | Kick-off | Competition | Match | Model H/D/A | Book H/D/A (no-vig) | Largest model–book gap |
 |---|---|---|---|---|---|
-| Sun 13 Dec 15:30 EST | International Friendly | United States v Jamaica | 76/16/7 | — |  |
+| Sun 13 Dec 15:30 EST | International Friendly | United States v Jamaica | 76/16/7 | 75/15/10 | 1X2 H @ 1.29: model EV -1.1% |
 
 ⚠ bias = the model is backing an underdog against a heavy bookmaker favourite (>70%). Out of sample the model
 is underconfident on heavy favourites, so these gaps are most likely model error, not value.
