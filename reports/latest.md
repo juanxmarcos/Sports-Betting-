@@ -1,7 +1,7 @@
-# Sports Betting Doyen — Daily Report, 2026-12-11
+# Sports Betting Doyen — Daily Report, 2026-12-12
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 11 Dec 22:45 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sat 12 Dec 01:01 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -9,39 +9,194 @@ All times America/New_York. Generated Fri 11 Dec 22:45 EST. Model `dc-0.1`.*
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
 | Events discovered | 190 |
-| Events with fresh odds | 110 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 108 |
-| Markets evaluated | 963 |
+| Events with fresh odds | 112 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 109 |
+| Markets evaluated | 871 |
 | Events passing all rules | 9 |
-| Published today | **0** |
-| Highest estimated EV | — |
+| Published today | **5** |
+| Highest estimated EV | +5.3% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
 
 
 
-## No qualifying opportunities today
+## Ranked selections
 
-Nothing passed the selection rules (minimum EV 3%, positive EV at
-the pessimistic 10th-percentile probability, at least 3 bookmakers, odds
-1.3–6.0, at least 12 matches per team, fresh odds).
-No pick is better than a weak pick.
+Ranking: by **pessimistic EV** (EV computed with the 10th-percentile model probability from
+parameter uncertainty), so that thinly estimated edges rank below robust ones.
+
+
+### 1. Man City to win — Man City v Chelsea
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E0 |
+| Kick-off | Sat 12 Dec 12:30 EST |
+| Market / selection | 1X2 — **Man City to win** |
+| Best price | **1.60** @ consensus |
+| Model probability (raw) | 63.3% |
+| Market no-vig probability | 60.1% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 63.3% |
+| Fair odds | 1.58 |
+| Expected value | **+1.3%** (pessimistic +1.3%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 21 |
+| Odds snapshot | Sat 12 Dec 01:02 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.60) exceeds the estimated fair
+price (1.58). The
+model rates this outcome 3.1 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 2. Villarreal to win — Villarreal v Vallecano
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — SP1 |
+| Kick-off | Sat 12 Dec 10:15 EST |
+| Market / selection | 1X2 — **Villarreal to win** |
+| Best price | **1.62** @ consensus |
+| Model probability (raw) | 62.7% |
+| Market no-vig probability | 60.1% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 62.7% |
+| Fair odds | 1.59 |
+| Expected value | **+1.9%** (pessimistic +1.9%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Sat 12 Dec 01:02 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.62) exceeds the estimated fair
+price (1.59). The
+model rates this outcome 2.7 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 3. Minnesota Timberwolves to win — Phoenix Suns v Minnesota Timberwolves
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Sat 12 Dec 21:00 EST |
+| Market / selection | ML — **Minnesota Timberwolves to win** |
+| Best price | **1.77** @ consensus |
+| Model probability (raw) | 60.9% |
+| Market no-vig probability | 54.5% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 59.5% |
+| Fair odds | 1.68 |
+| Expected value | **+5.3%** (pessimistic +5.3%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Sat 12 Dec 01:02 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.77) exceeds the estimated fair
+price (1.68). The
+model rates this outcome 6.3 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 4. Sp Lisbon to win — Gil Vicente v Sp Lisbon
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — P1 |
+| Kick-off | Sat 12 Dec 15:30 EST |
+| Market / selection | 1X2 — **Sp Lisbon to win** |
+| Best price | **1.75** @ consensus |
+| Model probability (raw) | 64.0% |
+| Market no-vig probability | 53.8% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 58.8% |
+| Fair odds | 1.70 |
+| Expected value | **+3.0%** (pessimistic +3.0%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 15 |
+| Odds snapshot | Sat 12 Dec 01:02 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.75) exceeds the estimated fair
+price (1.70). The
+model rates this outcome 10.2 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 5. Brest to win — Brest v Troyes
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — F1 |
+| Kick-off | Sat 12 Dec 14:45 EST |
+| Market / selection | 1X2 — **Brest to win** |
+| Best price | **1.75** @ consensus |
+| Model probability (raw) | 58.3% |
+| Market no-vig probability | 55.4% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 58.3% |
+| Fair odds | 1.72 |
+| Expected value | **+2.0%** (pessimistic +2.0%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 19 |
+| Odds snapshot | Sat 12 Dec 01:02 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.75) exceeds the estimated fair
+price (1.72). The
+model rates this outcome 2.8 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
 
 
 ## Closest candidates (transparency)
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Hoffenheim v Bayern Munich (D1) | 1X2 H | 4.62 1xBet | 24.2% | +11.8% | +11.8% | ok |
-| Hoffenheim v Bayern Munich (D1) | 1X2 D | 4.80 Unibet | 22.5% | +8.1% | +8.1% | ok |
+| Sunderland v Nott'm Forest (E0) | 1X2 A | 2.45 BetAnything | 44.8% | +9.8% | +9.8% | ok |
 | Atalanta v Genoa (I1) | 1X2 A | 4.50 Bet365 | 23.6% | +6.3% | +6.3% | ok |
-| Ajax v Cambuur (N1) | 1X2 A | 8.50 Unibet | 12.5% | +5.8% | +5.8% | odds outside range |
+| Rennes v Monaco (F1) | 1X2 H | 2.53 1xBet | 42.0% | +6.2% | +6.2% | ok |
 | Frosinone v Lazio (I1) | 1X2 H | 2.94 1xBet | 35.9% | +5.4% | +5.4% | ok |
-| Crystal Palace v Man United (E0) | 1X2 H | 3.45 Unibet | 30.4% | +4.9% | +4.9% | ok |
-| Hoffenheim v Bayern Munich (D1) | 1X2 A | 1.87 Betfair Exchange | 57.4% | +4.8% | +4.8% | ok |
+| Liverpool v Leeds (E0) | 1X2 A | 4.19 BetAnything | 25.1% | +5.2% | +5.2% | ok |
+| Arsenal v Bournemouth (E0) | 1X2 A | 6.00 Bet365 | 17.3% | +4.0% | +4.0% | ok |
 | Betis v Santander (SP1) | 1X2 A | 6.50 Betfred | 16.0% | +3.9% | +3.9% | odds outside range |
-| Lyon v Marseille (F1) | 1X2 D | 3.80 LeoVegas | 27.3% | +3.8% | +3.8% | ok |
 | Stoke v West Brom (E1) | 1X2 D | 3.40 LeoVegas | 30.5% | +3.6% | +3.6% | ok |
+| Lecce v Sassuolo (I1) | 1X2 D | 3.65 1xBet | 28.3% | +3.3% | +3.3% | ok |
+| Hull v Tottenham (E0) | 1X2 H | 4.90 Unibet | 21.1% | +3.2% | +3.2% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
