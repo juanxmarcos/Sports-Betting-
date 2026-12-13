@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-13
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sun 13 Dec 04:49 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sun 13 Dec 09:07 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -49,7 +49,9 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.60). The
 model rates this outcome 3.4 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · supports] Commanders' Dec. 11, 2026 injury report rules out WRs Luke McCaffrey and Antonio Williams and DE Charles Omenihu for Sunday's game vs Houston; QB Jayden Daniels (ankle/hand/elbow) practiced fully Thu-Fri with no game status. ([source](https://www.commanders.com/news/game-status-commanders-texans-week-14), 2026-12-13T14:07:48+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -80,7 +82,9 @@ Sources:
 price (1.61). The
 model rates this outcome 5.5 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Packers' Dec. 10, 2026 practice report shows Bills OLB Greg Rousseau (knee) did not practice Wed or Thu (game status pending); Packers also had WR Skyy Moore and EDGE Lukas Van Ness DNP and Micah Parsons limited. ([source](https://www.packers.com/news/packers-bills-injury-report-dec-10-2026), 2026-12-13T14:07:49+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -142,7 +146,9 @@ Sources:
 price (1.64). The
 model rates this outcome 2.8 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Eagles' Dec. 11, 2026 injury report lists TE Dallas Goedert, CBs Jonathan Jones, Kelee Ringo and Riq Woolen, and LB Jeremiah Trotter Jr. out vs Indianapolis; RB Tank Bigsby and S Kenny Moore II questionable. ([source](https://www.philadelphiaeagles.com/news/colts-vs-eagles-injury-report-2026-nfl-week-14-jeremiah-trotter-jr-riq-woolen-dallas-goedert), 2026-12-13T14:07:49+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +193,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Hibernian v St Johnstone (SC0) | 1X2 A | 4.60 Unibet | 25.7% | +18.2% | +18.2% | ok |
-| Southampton v Blackburn (E1) | 1X2 A | 6.25 LeoVegas | 17.9% | +11.6% | +11.6% | odds outside range |
-| Bristol City v Cardiff (E1) | 1X2 A | 2.95 LeoVegas | 37.2% | +9.6% | +9.6% | ok |
-| Man City v Hull (E0) | 1X2 A | 14.10 1xBet | 7.8% | +9.4% | +9.4% | odds outside range |
-| Barcelona v Sociedad (SP1) | 1X2 A | 19.00 Nordic Bet | 5.7% | +9.1% | +9.1% | odds outside range |
-| Mainz v FC Koln (D1) | 1X2 A | 4.60 Unibet | 23.5% | +8.2% | +8.2% | ok |
-| Millwall v Charlton (E1) | 1X2 A | 5.00 LeoVegas | 21.4% | +7.2% | +7.2% | ok |
-| Middlesbrough v Portsmouth (E1) | 1X2 D | 5.20 LeoVegas | 20.6% | +7.1% | +7.1% | ok |
-| Hoffenheim v Bayern Munich (D1) | 1X2 H | 3.95 Unibet | 27.1% | +7.0% | +7.0% | ok |
-| Watford v Bolton (E1) | 1X2 A | 2.85 LeoVegas | 37.5% | +6.9% | +6.9% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
