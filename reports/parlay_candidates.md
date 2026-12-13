@@ -1,4 +1,4 @@
-# Parlay candidates (shadow) — 2026-12-13 00:36 New York
+# Parlay candidates (shadow) — 2026-12-13 04:49 New York
 
 Developer-only. **Nothing here is published.** Prices are computed products of single-market quotes (`computed_product_not_a_quote`), not bookmaker combined quotes. Method `parlay-fullslate-shadow-v1`; no network request, no API credit.
 
@@ -6,19 +6,19 @@ Developer-only. **Nothing here is published.** Prices are computed products of s
 
 | Measure | Stage-1 (published picks) | Full-slate engine |
 |---|---|---|
-| Legs considered today | 5 picks | 59 events |
-| Usable legs | 5 | 9 (candidate legs 60, events with a leg 41) |
-| Combinations checked | 26 | 27 (bounded; truncated: False) |
-| Passed leg/combination screens | 7 | 19 |
+| Legs considered today | 0 picks | 58 events |
+| Usable legs | 0 | 7 (candidate legs 35, events with a leg 24) |
+| Combinations checked | 0 | 27 (bounded; truncated: False) |
+| Passed leg/combination screens | 0 | 19 |
 
 | Sport | Events today | Fresh prices | Stored model prob | Events with candidate legs |
 |---|---|---|---|---|
 | nba | 6 | 6 | 6 | 4 |
-| nfl | 13 | 13 | 13 | 10 |
-| soccer | 35 | 35 | 35 | 27 |
-| tennis | 5 | 0 | 0 | 0 |
+| nfl | 13 | 13 | 13 | 3 |
+| soccer | 35 | 35 | 35 | 17 |
+| tennis | 4 | 0 | 0 | 0 |
 
-Excluded: {"event: model and market disagree strongly": 4, "event: no fresh result-market prices": 5, "event: probability outside research band": 7, "event: too few independent bookmakers": 2, "leg: no bookmaker at or above fair value": 32}
+Excluded: {"event: model and market disagree strongly": 3, "event: no fresh result-market prices": 4, "event: probability outside research band": 3, "event: too few independent bookmakers": 24, "leg: no bookmaker at or above fair value": 17}
 
 | Legs | Combinations evaluated | Kept (positive computed EV, beam-capped) |
 |---|---|---|
@@ -28,15 +28,15 @@ Excluded: {"event: model and market disagree strongly": 4, "event: no fresh resu
 | 5 | 1 | 0 |
 | 6 | 0 | 0 |
 
-The Odds API (read from job log, not called here): last run 2026-12-13T05:37:34+00:00, spent 7, remaining 305.
+The Odds API (read from job log, not called here): last run 2026-12-13T09:51:10+00:00, spent 0, remaining 305.
 
 ## 2. Shadow shortlist (not shown on the homepage)
 
 - `pc-ccba6e60a699` 4 legs at **1xBet**: computed product 60.4785, joint prob (if independent) 0.018, computed EV +7.6%. Blocked: no verified bookmaker combined quote (price shown is a computed product); joint calibration criteria not met
-  - Sunderland v Nott'm Forest (E0) — 1X2 D @ 3.31 (fair ex-book 0.305; model 0.312463; 2026-12-13T14:00:00+00:00)
-  - Lorient v Lille (F1) — 1X2 D @ 3.27 (fair ex-book 0.311; model 0.286774; 2026-12-13T14:00:00+00:00)
-  - La Coruna v Ath Bilbao (SP1) — 1X2 A @ 2.29 (fair ex-book 0.448; model 0.360036; 2026-12-13T15:15:00+00:00)
-  - Sacramento Kings v New Orleans Pelicans (NBA) — ML home @ 2.44 (fair ex-book 0.418; model 0.439028; 2026-12-14T02:00:00+00:00)
+  - Sunderland v Nott'm Forest (E0) — 1X2 D @ 3.31 (fair ex-book 0.305; model 0.312461; 2026-12-13T14:00:00+00:00)
+  - Lorient v Lille (F1) — 1X2 D @ 3.27 (fair ex-book 0.311; model 0.286773; 2026-12-13T14:00:00+00:00)
+  - La Coruna v Ath Bilbao (SP1) — 1X2 A @ 2.29 (fair ex-book 0.448; model 0.360031; 2026-12-13T15:15:00+00:00)
+  - Sacramento Kings v New Orleans Pelicans (NBA) — ML home @ 2.44 (fair ex-book 0.418; model 0.439039; 2026-12-14T02:00:00+00:00)
 
 ## 3. Shadow settlement (`ledger/parlay_candidates_shadow.csv`, read-only from final scores)
 
