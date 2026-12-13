@@ -590,3 +590,10 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2026-12-12T06:03:03+00:00,2026-12-12,"[""55535e0a2d72e006"", ""b7403b009e69193c"", ""c5d7bc54efd1bcdf"", ""cd75905a80f4cb04""]",DraftKings,computed_product_not_a_quote,8.0377,0.137794,0.10755
 2026-12-12T06:03:03+00:00,2026-12-12,"[""55535e0a2d72e006"", ""92655dcb861448f4"", ""b7403b009e69193c"", ""c5d7bc54efd1bcdf""]",DraftKings,computed_product_not_a_quote,8.1775,0.136174,0.113568
 2026-12-12T06:03:03+00:00,2026-12-12,"[""55535e0a2d72e006"", ""92655dcb861448f4"", ""b7403b009e69193c"", ""c5d7bc54efd1bcdf"", ""cd75905a80f4cb04""]",DraftKings,computed_product_not_a_quote,14.4679,0.081079,0.173038
+2026-12-13T05:37:55+00:00,2026-12-13,"[""41d225d44a489a79"", ""83f4e221be120ec1""]",DraftKings,computed_product_not_a_quote,2.7798,0.386287,0.073783
+2026-12-13T05:37:55+00:00,2026-12-13,"[""41d225d44a489a79"", ""bb12fd88121889fe""]",DraftKings,computed_product_not_a_quote,2.8161,0.360257,0.014517
+2026-12-13T05:37:55+00:00,2026-12-13,"[""83f4e221be120ec1"", ""db49e5627c80dfce""]",DraftKings,computed_product_not_a_quote,2.7066,0.387038,0.047539
+2026-12-13T05:37:55+00:00,2026-12-13,"[""404bb94e9f0a38be"", ""83f4e221be120ec1""]",DraftKings,computed_product_not_a_quote,2.7419,0.378041,0.036565
+2026-12-13T05:37:55+00:00,2026-12-13,"[""41d225d44a489a79"", ""83f4e221be120ec1"", ""bb12fd88121889fe""]",DraftKings,computed_product_not_a_quote,4.6329,0.223683,0.036307
+2026-12-13T05:37:55+00:00,2026-12-13,"[""83f4e221be120ec1"", ""bb12fd88121889fe"", ""db49e5627c80dfce""]",DraftKings,computed_product_not_a_quote,4.5109,0.224118,0.010978
+2026-12-13T05:37:55+00:00,2026-12-13,"[""404bb94e9f0a38be"", ""83f4e221be120ec1"", ""bb12fd88121889fe""]",DraftKings,computed_product_not_a_quote,4.5699,0.218908,0.000387
