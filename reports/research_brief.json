@@ -1,78 +1,84 @@
 {
-  "generated": "2026-12-14T02:14:26+00:00",
+  "generated": "2026-12-14T10:18:59+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "61acbf400310382f",
+      "event_id": "football:I1:20261214:atalanta:genoa",
+      "league": "I1",
+      "kickoff_utc": "2026-12-14T17:30:00+00:00",
+      "home": "Atalanta",
+      "away": "Genoa",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.82,
+      "bookmaker": "consensus",
+      "final_prob": 0.555484138479621,
+      "ev": 0.01098113203291029
+    },
+    {
+      "rec_id": "126215e64fadea64",
+      "event_id": "football:P1:20261214:benfica:sp-braga",
+      "league": "P1",
+      "kickoff_utc": "2026-12-14T20:15:00+00:00",
+      "home": "Benfica",
+      "away": "Sp Braga",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.6897,
+      "bookmaker": "consensus",
+      "final_prob": 0.573425203347312,
+      "ev": -0.031083433904046998
+    },
+    {
+      "rec_id": "3e1d401cc3ccfa57",
+      "event_id": "nba:NBA:20261215:401910104",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-15T00:00:00+00:00",
+      "home": "Charlotte Hornets",
+      "away": "Toronto Raptors",
+      "market": "ML",
+      "selection": "away",
+      "line": null,
+      "odds": 1.83,
+      "bookmaker": "consensus",
+      "final_prob": 0.5601656325813121,
+      "ev": 0.025103107623801302
+    },
+    {
+      "rec_id": "24aca39fde04b95f",
+      "event_id": "nba:NBA:20261215:401910110",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-15T01:00:00+00:00",
+      "home": "Memphis Grizzlies",
+      "away": "Golden State Warriors",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.9658,
+      "bookmaker": "consensus",
+      "final_prob": 0.5397442422228889,
+      "ev": 0.061029231361754865
+    },
+    {
+      "rec_id": "88950e7cff5668e5",
+      "event_id": "nba:NBA:20261215:401910114",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-15T03:00:00+00:00",
+      "home": "Los Angeles Lakers",
+      "away": "New Orleans Pelicans",
+      "market": "TOTAL",
+      "selection": "under",
+      "line": 229.5,
+      "odds": 1.685,
+      "bookmaker": "consensus",
+      "final_prob": 0.5436369871428558,
+      "ev": -0.08397167666428795
+    }
+  ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261214:187590",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187599",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187598",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187596",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187595",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187594",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187593",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187592",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187589",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261214:187588",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-14T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
     {
       "event_id": "tennis:WTA:20261214:187600",
       "league": "TENNIS:WTA",
@@ -310,6 +316,69 @@
       "kickoff_utc": "2026-12-16T01:00:00+00:00",
       "home": "Cleveland Cavaliers",
       "away": "San Antonio Spurs"
+    },
+    {
+      "event_id": "nba:NBA:20261216:401910116",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-16T04:00:00+00:00",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets"
+    },
+    {
+      "event_id": "tennis:WTA:20261216:187606",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-16T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261216:187607",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-16T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261216:187608",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-16T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261216:187609",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-16T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261216:187610",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-16T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261216:187613",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-16T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261216:187614",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-16T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261216:187615",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-16T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
     }
   ]
 }
