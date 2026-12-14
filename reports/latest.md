@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-14
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 14 Dec 05:17 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 14 Dec 09:08 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -49,7 +49,9 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.74). The
 model rates this outcome 5.4 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · suspension · neutral] Per Sports Mole's 14 Dec 2026 preview, Benfica are without suspended Tomas Araujo and Jhon Duran (one-match ban) while Braga are without suspended Gabri Martinez, so absences affect both sides ahead of the 20:15 local kickoff. ([source](https://sportsmole.co.uk/football/benfica/preview/benfica-vs-braga-prediction-team-news-lineups_611086.html), 2026-12-14T14:08:37+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -111,7 +113,9 @@ Sources:
 price (1.80). The
 model rates this outcome 2.5 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [interpretation · injury · against] Pazzi di Fanta's 14 Dec 2026 probable lineups say Atalanta midfielder Kessie is recovering from lumbar pain and his availability is in doubt; Genoa's Ostigard is also out. ([source](https://www.pazzidifanta.com/news/atalanta-genoa-probabili-formazioni-15-giornata-seriea-2026-27-461368), 2026-12-14T14:08:37+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +191,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Sunderland v Crystal Palace (E0) | 1X2 A | 3.40 Unibet | 30.8% | +4.9% | +4.9% | ok |
-| Brighton v Ipswich (E0) | 1X2 H | 1.40 1xBet | 74.2% | +3.8% | +3.8% | ok |
-| Leeds v Fulham (E0) | 1X2 H | 1.93 1xBet | 53.8% | +3.8% | +3.8% | ok |
-| Brentford v Newcastle (E0) | 1X2 D | 4.20 Unibet | 24.7% | +3.8% | +3.8% | ok |
-| Juventus v Monza (I1) | 1X2 A | 9.80 Betfair Exchange | 11.1% | +3.8% | +3.8% | odds outside range |
-| Genoa v Udinese (I1) | 1X2 D | 3.44 1xBet | 30.1% | +3.7% | +3.7% | ok |
-| Nott'm Forest v Everton (E0) | 1X2 A | 3.85 Unibet | 26.8% | +3.1% | +3.1% | ok |
-| Vallecano v Malaga (SP1) | 1X2 A | 5.60 Unibet | 18.4% | +3.0% | +3.0% | ok |
-| La Coruna v Real Madrid (SP1) | 1X2 A | 1.34 1xBet | 76.8% | +2.9% | +2.9% | EV below threshold |
-| Sassuolo v Parma (I1) | 1X2 D | 3.93 1xBet | 26.2% | +2.8% | +2.8% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
