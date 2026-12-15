@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-15
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 15 Dec 09:07 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 15 Dec 11:17 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 173 |
+| Events discovered | 170 |
 | Events with fresh odds | 99 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 28 |
-| Markets evaluated | 675 |
-| Events passing all rules | 4 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 17 |
+| Markets evaluated | 521 |
+| Events passing all rules | 1 |
 | Published today | **2** |
 | Highest estimated EV | -3.4% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -49,9 +49,7 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.94). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · against] Dec 15 2026 injury report: Portland's Damian Lillard is doubtful (right calf; missed last seven games) with Jrue Holiday, Shaedon Sharpe, Vit Krejci and Yang Hansen out and Toumani Camara questionable (illness); thinned Portland backcourt is a mild negative for the over. ([source](https://www.blazersedge.com/trail-blazers-news/119775/portland-trail-blazers-denver-nuggets-injury-report-damian-lillard-jrue-holiday), 2026-12-15T14:07:35+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -82,9 +80,7 @@ Sources:
 price (1.94). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · against] Spurs injury report for Dec 15 2026 at Cleveland lists De'Aaron Fox and Keldon Johnson (hamstring), Luke Kornet (personal) and Jayden Quaintance (knee) as out, Dylan Harper (ankle) day-to-day; reduced Spurs depth is a mild negative for the over. ([source](https://sports.yahoo.com/nba/articles/san-antonio-spurs-announce-injury-052550038.html), 2026-12-15T14:07:35+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -98,6 +94,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Antwerp v Oud-Heverlee Leuven (B1) | 1X2 H | 2.30 DraftKings | 47.2% | -100.0% | -100.0% | too few bookmakers |
+| Antwerp v Oud-Heverlee Leuven (B1) | 1X2 D | 3.60 DraftKings | 26.6% | -100.0% | -100.0% | too few bookmakers |
+| Antwerp v Oud-Heverlee Leuven (B1) | 1X2 A | 2.65 DraftKings | 26.2% | -100.0% | -100.0% | too few bookmakers |
+| Beveren v Mechelen (B1) | 1X2 H | 1.91 DraftKings | 48.3% | -100.0% | -100.0% | too few bookmakers |
+| Beveren v Mechelen (B1) | 1X2 D | 3.70 DraftKings | 23.6% | -100.0% | -100.0% | too few bookmakers |
+| Beveren v Mechelen (B1) | 1X2 A | 3.55 DraftKings | 28.1% | -100.0% | -100.0% | too few bookmakers |
+| Cercle Brugge v Waregem (B1) | 1X2 H | 2.20 DraftKings | 42.6% | -100.0% | -100.0% | too few bookmakers |
+| Cercle Brugge v Waregem (B1) | 1X2 D | 3.50 DraftKings | 23.2% | -100.0% | -100.0% | too few bookmakers |
+| Cercle Brugge v Waregem (B1) | 1X2 A | 2.95 DraftKings | 34.2% | -100.0% | -100.0% | too few bookmakers |
+| Lommel SK v RAAL La Louviere (B1) | 1X2 H | 2.35 DraftKings | 54.9% | -100.0% | -100.0% | too few bookmakers |
 
 
 ## International fixtures — model monitoring (not recommendations)
