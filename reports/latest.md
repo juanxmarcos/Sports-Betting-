@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-15
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 15 Dec 11:17 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 15 Dec 15:17 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 170 |
-| Events with fresh odds | 99 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 17 |
-| Markets evaluated | 521 |
-| Events passing all rules | 1 |
+| Events discovered | 168 |
+| Events with fresh odds | 101 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 29 |
+| Markets evaluated | 592 |
+| Events passing all rules | 2 |
 | Published today | **2** |
 | Highest estimated EV | -3.4% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -94,16 +94,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Antwerp v Oud-Heverlee Leuven (B1) | 1X2 H | 2.30 DraftKings | 47.2% | -100.0% | -100.0% | too few bookmakers |
-| Antwerp v Oud-Heverlee Leuven (B1) | 1X2 D | 3.60 DraftKings | 26.6% | -100.0% | -100.0% | too few bookmakers |
-| Antwerp v Oud-Heverlee Leuven (B1) | 1X2 A | 2.65 DraftKings | 26.2% | -100.0% | -100.0% | too few bookmakers |
-| Beveren v Mechelen (B1) | 1X2 H | 1.91 DraftKings | 48.3% | -100.0% | -100.0% | too few bookmakers |
-| Beveren v Mechelen (B1) | 1X2 D | 3.70 DraftKings | 23.6% | -100.0% | -100.0% | too few bookmakers |
-| Beveren v Mechelen (B1) | 1X2 A | 3.55 DraftKings | 28.1% | -100.0% | -100.0% | too few bookmakers |
-| Cercle Brugge v Waregem (B1) | 1X2 H | 2.20 DraftKings | 42.6% | -100.0% | -100.0% | too few bookmakers |
-| Cercle Brugge v Waregem (B1) | 1X2 D | 3.50 DraftKings | 23.2% | -100.0% | -100.0% | too few bookmakers |
-| Cercle Brugge v Waregem (B1) | 1X2 A | 2.95 DraftKings | 34.2% | -100.0% | -100.0% | too few bookmakers |
-| Lommel SK v RAAL La Louviere (B1) | 1X2 H | 2.35 DraftKings | 54.9% | -100.0% | -100.0% | too few bookmakers |
+| Atalanta v Napoli (I1) | 1X2 H | 2.92 1xBet | 35.8% | +4.6% | +4.6% | ok |
+| Torino v Cagliari (I1) | 1X2 D | 3.50 Unibet | 29.9% | +4.5% | +4.5% | ok |
+| Venezia v Monza (I1) | 1X2 D | 3.62 1xBet | 28.3% | +2.5% | +2.5% | EV below threshold |
+| Sassuolo v Parma (I1) | 1X2 D | 3.93 1xBet | 25.9% | +1.9% | +1.9% | EV below threshold |
+| Roma v Juventus (I1) | 1X2 D | 3.85 Unibet | 26.3% | +1.4% | +1.4% | EV below threshold |
+| Sassuolo v Parma (I1) | 1X2 A | 4.53 1xBet | 22.4% | +1.3% | +1.3% | EV below threshold |
+| Lecce v Inter (I1) | 1X2 A | 1.34 1xBet | 75.5% | +1.2% | +1.2% | EV below threshold |
+| Roma v Juventus (I1) | 1X2 H | 1.99 1xBet | 50.7% | +0.9% | +0.9% | EV below threshold |
+| Fiorentina v Bologna (I1) | 1X2 D | 3.45 Unibet | 29.0% | +0.2% | +0.2% | EV below threshold |
+| Frosinone v Lazio (I1) | 1X2 D | 4.10 Unibet | 24.4% | +0.1% | +0.1% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

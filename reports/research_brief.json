@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-15T16:19:11+00:00",
+  "generated": "2026-12-15T20:19:17+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -34,27 +34,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261215:187592",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-15T17:15:00+00:00",
-      "home": "Weronika Falkowska",
-      "away": "Ekaterina Alexandrova"
-    },
-    {
-      "event_id": "tennis:WTA:20261215:187593",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-15T18:45:00+00:00",
-      "home": "Tamara Korpatsch",
-      "away": "Anna-Lena Friedsam"
-    },
-    {
-      "event_id": "tennis:WTA:20261215:187595",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-15T20:15:00+00:00",
-      "home": "Gina Feistel",
-      "away": "Greet Minnen"
-    },
     {
       "event_id": "nba:NBA:20261216:401910115",
       "league": "NBA",
@@ -285,6 +264,132 @@
       "kickoff_utc": "2026-12-17T05:00:00+00:00",
       "home": "TBD",
       "away": "Alice Tubello"
+    },
+    {
+      "event_id": "football:UECL:20261217:ajax:getafe",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Ajax",
+      "away": "Getafe"
+    },
+    {
+      "event_id": "football:UECL:20261217:monaco:lincoln-red-imps",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Monaco",
+      "away": "Lincoln Red Imps"
+    },
+    {
+      "event_id": "football:UECL:20261217:atalanta:mj-llby-aif",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Atalanta",
+      "away": "Mj\u00e4llby AIF"
+    },
+    {
+      "event_id": "football:UECL:20261217:borac-banja-luka:riga-fc",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Borac Banja Luka",
+      "away": "Riga FC"
+    },
+    {
+      "event_id": "football:UECL:20261217:sp-braga:egnatia",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Sp Braga",
+      "away": "Egnatia"
+    },
+    {
+      "event_id": "football:UECL:20261217:cska-sofia:fc-thun",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "CSKA Sofia",
+      "away": "FC Thun"
+    },
+    {
+      "event_id": "football:UECL:20261217:fc-lugano:st-truiden",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "FC Lugano",
+      "away": "St Truiden"
+    },
+    {
+      "event_id": "football:UECL:20261217:fc-midtjylland:hajduk-split",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "FC Midtjylland",
+      "away": "Hajduk Split"
+    },
+    {
+      "event_id": "football:UECL:20261217:fc-nordsj-lland:kups-kuopio",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "FC Nordsj\u00e6lland",
+      "away": "KuPS Kuopio"
+    },
+    {
+      "event_id": "football:UECL:20261217:twente:kairat-almaty",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Twente",
+      "away": "Kairat Almaty"
+    },
+    {
+      "event_id": "football:UECL:20261217:inter-d-escaldes:agf",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Inter D'Escaldes",
+      "away": "AGF"
+    },
+    {
+      "event_id": "football:UECL:20261217:jablonec:iberia-1999",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Jablonec",
+      "away": "Iberia 1999"
+    },
+    {
+      "event_id": "football:UECL:20261217:gent:sk-brann",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Gent",
+      "away": "SK Brann"
+    },
+    {
+      "event_id": "football:UECL:20261217:kauno-zalgiris:freiburg",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Kauno Zalgiris",
+      "away": "Freiburg"
+    },
+    {
+      "event_id": "football:UECL:20261217:pafos:hearts",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Pafos",
+      "away": "Hearts"
+    },
+    {
+      "event_id": "football:UECL:20261217:panathinaikos:brighton",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Panathinaikos",
+      "away": "Brighton"
+    },
+    {
+      "event_id": "football:UECL:20261217:red-star-belgrade:trabzonspor",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Red Star Belgrade",
+      "away": "Trabzonspor"
+    },
+    {
+      "event_id": "football:UECL:20261217:universitatea-craiova:f-c-k-benhavn",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Universitatea Craiova",
+      "away": "F.C. K\u00f8benhavn"
     }
   ]
 }
