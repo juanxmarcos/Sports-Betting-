@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-15
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 15 Dec 02:58 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 15 Dec 09:07 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -49,7 +49,9 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.94). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Dec 15 2026 injury report: Portland's Damian Lillard is doubtful (right calf; missed last seven games) with Jrue Holiday, Shaedon Sharpe, Vit Krejci and Yang Hansen out and Toumani Camara questionable (illness); thinned Portland backcourt is a mild negative for the over. ([source](https://www.blazersedge.com/trail-blazers-news/119775/portland-trail-blazers-denver-nuggets-injury-report-damian-lillard-jrue-holiday), 2026-12-15T14:07:35+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -80,7 +82,9 @@ Sources:
 price (1.94). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Spurs injury report for Dec 15 2026 at Cleveland lists De'Aaron Fox and Keldon Johnson (hamstring), Luke Kornet (personal) and Jayden Quaintance (knee) as out, Dylan Harper (ankle) day-to-day; reduced Spurs depth is a mild negative for the over. ([source](https://sports.yahoo.com/nba/articles/san-antonio-spurs-announce-injury-052550038.html), 2026-12-15T14:07:35+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -94,16 +98,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Genoa v Udinese (I1) | 1X2 D | 3.44 1xBet | 30.1% | +3.7% | +3.7% | ok |
-| Sassuolo v Parma (I1) | 1X2 D | 3.93 1xBet | 26.2% | +2.8% | +2.8% | EV below threshold |
-| Torino v Cagliari (I1) | 1X2 H | 2.18 1xBet | 46.9% | +2.2% | +2.2% | EV below threshold |
-| Milan v Como (I1) | 1X2 H | 2.70 Unibet | 37.8% | +2.0% | +2.0% | EV below threshold |
-| Atalanta v Napoli (I1) | 1X2 H | 3.04 1xBet | 33.5% | +2.0% | +2.0% | EV below threshold |
-| Roma v Juventus (I1) | 1X2 H | 2.13 1xBet | 47.7% | +1.5% | +1.5% | EV below threshold |
-| Frosinone v Lazio (I1) | 1X2 A | 2.33 1xBet | 43.5% | +1.4% | +1.4% | EV below threshold |
-| Lecce v Inter (I1) | 1X2 A | 1.34 1xBet | 75.7% | +1.4% | +1.4% | EV below threshold |
-| Venezia v Monza (I1) | 1X2 D | 3.62 1xBet | 27.9% | +1.2% | +1.2% | EV below threshold |
-| Sassuolo v Parma (I1) | 1X2 A | 4.53 1xBet | 22.2% | +0.8% | +0.8% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
