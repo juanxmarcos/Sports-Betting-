@@ -1,7 +1,7 @@
-# Sports Betting Doyen — Daily Report, 2026-12-15
+# Sports Betting Doyen — Daily Report, 2026-12-16
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 15 Dec 23:53 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 16 Dec 01:02 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -9,23 +9,178 @@ All times America/New_York. Generated Tue 15 Dec 23:53 EST. Model `dc-0.1`.*
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
 | Events discovered | 170 |
-| Events with fresh odds | 110 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 36 |
-| Markets evaluated | 589 |
-| Events passing all rules | 6 |
-| Published today | **0** |
-| Highest estimated EV | — |
+| Events with fresh odds | 112 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 48 |
+| Markets evaluated | 725 |
+| Events passing all rules | 8 |
+| Published today | **5** |
+| Highest estimated EV | +0.8% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
 
 
 
-## No qualifying opportunities today
+## Ranked selections
 
-Nothing passed the selection rules (minimum EV 3%, positive EV at
-the pessimistic 10th-percentile probability, at least 3 bookmakers, odds
-1.3–6.0, at least 12 matches per team, fresh odds).
-No pick is better than a weak pick.
+Ranking: by **pessimistic EV** (EV computed with the 10th-percentile model probability from
+parameter uncertainty), so that thinly estimated edges rank below robust ones.
+
+
+### 1. Minnesota Timberwolves to win — Minnesota Timberwolves v Los Angeles Lakers
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Wed 16 Dec 21:30 EST |
+| Market / selection | ML — **Minnesota Timberwolves to win** |
+| Best price | **1.68** @ consensus |
+| Model probability (raw) | 60.2% |
+| Market no-vig probability | 56.8% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 60.2% |
+| Fair odds | 1.66 |
+| Expected value | **+0.8%** (pessimistic +0.8%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 20 |
+| Odds snapshot | Wed 16 Dec 01:04 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.68) exceeds the estimated fair
+price (1.66). The
+model rates this outcome 3.4 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 2. Dallas Mavericks to win — Brooklyn Nets v Dallas Mavericks
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Wed 16 Dec 19:30 EST |
+| Market / selection | ML — **Dallas Mavericks to win** |
+| Best price | **1.61** @ consensus |
+| Model probability (raw) | 59.8% |
+| Market no-vig probability | 59.1% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 59.8% |
+| Fair odds | 1.67 |
+| Expected value | **-3.4%** (pessimistic -3.4%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 20 |
+| Odds snapshot | Wed 16 Dec 01:04 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.61) exceeds the estimated fair
+price (1.67). The
+model rates this outcome 0.7 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 3. Orlando Magic to win — Orlando Magic v Cleveland Cavaliers
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Wed 16 Dec 19:00 EST |
+| Market / selection | ML — **Orlando Magic to win** |
+| Best price | **1.63** @ consensus |
+| Model probability (raw) | 59.3% |
+| Market no-vig probability | 58.8% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 59.3% |
+| Fair odds | 1.69 |
+| Expected value | **-3.4%** (pessimistic -3.4%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 9 |
+| Odds snapshot | Wed 16 Dec 01:04 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.63) exceeds the estimated fair
+price (1.69). The
+model rates this outcome 0.5 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 4. Over 220.5 points — New Orleans Pelicans v New York Knicks
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Wed 16 Dec 20:00 EST |
+| Market / selection | TOTAL — **Over 220.5 points** |
+| Best price | **1.60** @ consensus |
+| Model probability (raw) | 57.3% |
+| Market no-vig probability | 57.3% (bookmakers' consensus (margin removed)) |
+| Final probability (blend) | 57.3% |
+| Fair odds | 1.74 |
+| Expected value | **-8.0%** (pessimistic -8.0%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 2 |
+| Odds snapshot | Wed 16 Dec 01:04 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.60) exceeds the estimated fair
+price (1.74). The edge
+comes mainly from the price being out of line with the consensus of other bookmakers.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 5. Chicago Bulls to win — Chicago Bulls v Utah Jazz
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Wed 16 Dec 20:00 EST |
+| Market / selection | ML — **Chicago Bulls to win** |
+| Best price | **1.73** @ consensus |
+| Model probability (raw) | 55.5% |
+| Market no-vig probability | 53.5% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 55.5% |
+| Fair odds | 1.80 |
+| Expected value | **-4.2%** (pessimistic -4.2%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 20 |
+| Odds snapshot | Wed 16 Dec 01:04 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.73) exceeds the estimated fair
+price (1.80). The
+model rates this outcome 2.1 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
 
 
 ## Closest candidates (transparency)
