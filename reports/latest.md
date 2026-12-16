@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-16
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Wed 16 Dec 01:02 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 16 Dec 04:59 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 170 |
+| Events discovered | 169 |
 | Events with fresh odds | 112 |
 | Events fully evaluated (3+ independent bookmakers, complete history) | 48 |
-| Markets evaluated | 725 |
-| Events passing all rules | 8 |
+| Markets evaluated | 679 |
+| Events passing all rules | 7 |
 | Published today | **5** |
 | Highest estimated EV | +0.8% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -205,8 +205,8 @@ No national-team fixtures in the next 48h.
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 163 · W 69 / L 93 / P 1 ·
-profit -25.81u · yield -15.8%
-(95% CI -31.6% to +1.0%) ·
+Settled 164 · W 70 / L 93 / P 1 ·
+profit -24.94u · yield -15.2%
+(95% CI -31.1% to +0.6%) ·
 avg CLV -1.4% · max drawdown 30.43u.
-*Only 163 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 164 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*

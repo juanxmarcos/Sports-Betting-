@@ -1,4 +1,4 @@
-# Parlay candidates (shadow) — 2026-12-16 01:02 New York
+# Parlay candidates (shadow) — 2026-12-16 04:59 New York
 
 Developer-only. **Nothing here is published.** Prices are computed products of single-market quotes (`computed_product_not_a_quote`), not bookmaker combined quotes. Method `parlay-fullslate-shadow-v1`; no network request, no API credit.
 
@@ -6,17 +6,17 @@ Developer-only. **Nothing here is published.** Prices are computed products of s
 
 | Measure | Stage-1 (published picks) | Full-slate engine |
 |---|---|---|
-| Legs considered today | 5 picks | 19 events |
-| Usable legs | 5 | 2 (candidate legs 19, events with a leg 10) |
-| Combinations checked | 26 | 0 (bounded; truncated: False) |
+| Legs considered today | 0 picks | 18 events |
+| Usable legs | 0 | 2 (candidate legs 19, events with a leg 10) |
+| Combinations checked | 0 | 0 (bounded; truncated: False) |
 | Passed leg/combination screens | 0 | 0 |
 
 | Sport | Events today | Fresh prices | Stored model prob | Events with candidate legs |
 |---|---|---|---|---|
 | nba | 13 | 13 | 13 | 10 |
-| tennis | 6 | 0 | 0 | 0 |
+| tennis | 5 | 0 | 0 | 0 |
 
-Excluded: {"event: model and market disagree strongly": 1, "event: no fresh result-market prices": 6, "event: probability outside research band": 2, "leg: no bookmaker at or above fair value": 8}
+Excluded: {"event: model and market disagree strongly": 1, "event: no fresh result-market prices": 5, "event: probability outside research band": 2, "leg: no bookmaker at or above fair value": 8}
 
 | Legs | Combinations evaluated | Kept (positive computed EV, beam-capped) |
 |---|---|---|
@@ -26,7 +26,7 @@ Excluded: {"event: model and market disagree strongly": 1, "event: no fresh resu
 | 5 | 0 | 0 |
 | 6 | 0 | 0 |
 
-The Odds API (read from job log, not called here): last run 2026-12-16T06:04:34+00:00, spent 7, remaining 266.
+The Odds API (read from job log, not called here): last run 2026-12-16T10:00:38+00:00, spent None, remaining None.
 
 ## 2. Shadow shortlist (not shown on the homepage)
 
