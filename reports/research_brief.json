@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T07:15:14+00:00",
+  "generated": "2026-12-17T14:02:51+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,34 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261217:187608",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-17T09:00:00+00:00",
-      "home": "Ekaterine Gorgodze",
-      "away": "Joanna Garland"
-    },
-    {
-      "event_id": "tennis:WTA:20261217:187614",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-17T10:30:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261217:187606",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-17T11:30:00+00:00",
-      "home": "Jenny Lim",
-      "away": "Aneta Kucmova"
-    },
-    {
-      "event_id": "tennis:WTA:20261217:187607",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-17T13:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
     {
       "event_id": "tennis:WTA:20261217:187613",
       "league": "TENNIS:WTA",
@@ -442,6 +414,62 @@
       "kickoff_utc": "2026-12-19T05:00:00+00:00",
       "home": "TBD",
       "away": "TBD"
+    },
+    {
+      "event_id": "football:E0:20261219:brentford:newcastle",
+      "league": "E0",
+      "kickoff_utc": "2026-12-19T12:30:00+00:00",
+      "home": "Brentford",
+      "away": "Newcastle"
+    },
+    {
+      "event_id": "football:E1:20261219:birmingham:west-ham",
+      "league": "E1",
+      "kickoff_utc": "2026-12-19T12:30:00+00:00",
+      "home": "Birmingham",
+      "away": "West Ham"
+    },
+    {
+      "event_id": "football:E1:20261219:bristol-city:cardiff",
+      "league": "E1",
+      "kickoff_utc": "2026-12-19T12:30:00+00:00",
+      "home": "Bristol City",
+      "away": "Cardiff"
+    },
+    {
+      "event_id": "football:E1:20261219:millwall:charlton",
+      "league": "E1",
+      "kickoff_utc": "2026-12-19T12:30:00+00:00",
+      "home": "Millwall",
+      "away": "Charlton"
+    },
+    {
+      "event_id": "football:E1:20261219:swansea:preston",
+      "league": "E1",
+      "kickoff_utc": "2026-12-19T12:30:00+00:00",
+      "home": "Swansea",
+      "away": "Preston"
+    },
+    {
+      "event_id": "football:E1:20261219:watford:bolton",
+      "league": "E1",
+      "kickoff_utc": "2026-12-19T12:30:00+00:00",
+      "home": "Watford",
+      "away": "Bolton"
+    },
+    {
+      "event_id": "football:SP1:20261219:sevilla:santander",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-19T13:00:00+00:00",
+      "home": "Sevilla",
+      "away": "Santander"
+    },
+    {
+      "event_id": "football:I1:20261219:sassuolo:parma",
+      "league": "I1",
+      "kickoff_utc": "2026-12-19T14:00:00+00:00",
+      "home": "Sassuolo",
+      "away": "Parma"
     }
   ]
 }
