@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-17T07:15:06+00:00",
+  "generated": "2026-12-17T16:59:48+00:00",
   "funnel_7d": {
     "soccer": {
       "funnel": {
@@ -8,23 +8,23 @@
         "3_valid_forecast": 83,
         "4_fresh_odds_available": 83,
         "4b_stale_odds_only": 0,
-        "5_three_plus_bookmakers": 19,
-        "5b_fully_evaluated": 19,
-        "6_markets_evaluated": 265,
-        "7_markets_positive_ev": 22,
-        "8_events_positive_ev": 17,
-        "9_events_passing_all_rules": 4,
+        "5_three_plus_bookmakers": 16,
+        "5b_fully_evaluated": 16,
+        "6_markets_evaluated": 287,
+        "7_markets_positive_ev": 19,
+        "8_events_positive_ev": 14,
+        "9_events_passing_all_rules": 3,
         "10_final_recommendations": 0
       },
       "market_rejections": {
-        "too few bookmakers": 208,
-        "EV below threshold": 47,
-        "odds outside range": 6
+        "too few bookmakers": 239,
+        "EV below threshold": 41,
+        "odds outside range": 4
       },
       "primary_blocker_by_event": {
-        "too few bookmakers": 64,
-        "EV below threshold": 14,
-        "qualified": 4,
+        "too few bookmakers": 67,
+        "EV below threshold": 12,
+        "qualified": 3,
         "odds outside range": 1
       }
     },
@@ -35,22 +35,22 @@
         "3_valid_forecast": 16,
         "4_fresh_odds_available": 16,
         "4b_stale_odds_only": 0,
-        "5_three_plus_bookmakers": 16,
-        "5b_fully_evaluated": 16,
-        "6_markets_evaluated": 196,
-        "7_markets_positive_ev": 11,
-        "8_events_positive_ev": 7,
+        "5_three_plus_bookmakers": 15,
+        "5b_fully_evaluated": 15,
+        "6_markets_evaluated": 184,
+        "7_markets_positive_ev": 10,
+        "8_events_positive_ev": 6,
         "9_events_passing_all_rules": 0,
         "10_final_recommendations": 1
       },
       "market_rejections": {
-        "EV below threshold": 112,
-        "too few bookmakers": 76,
-        "odds outside range": 8
+        "EV below threshold": 110,
+        "too few bookmakers": 68,
+        "odds outside range": 6
       },
       "primary_blocker_by_event": {
-        "EV below threshold": 10,
-        "odds outside range": 4,
+        "EV below threshold": 11,
+        "odds outside range": 3,
         "too few bookmakers": 2
       }
     },
@@ -61,29 +61,27 @@
         "3_valid_forecast": 57,
         "4_fresh_odds_available": 3,
         "4b_stale_odds_only": 0,
-        "5_three_plus_bookmakers": 3,
-        "5b_fully_evaluated": 3,
-        "6_markets_evaluated": 46,
-        "7_markets_positive_ev": 6,
-        "8_events_positive_ev": 3,
-        "9_events_passing_all_rules": 1,
+        "5_three_plus_bookmakers": 0,
+        "5b_fully_evaluated": 0,
+        "6_markets_evaluated": 16,
+        "7_markets_positive_ev": 0,
+        "8_events_positive_ev": 0,
+        "9_events_passing_all_rules": 0,
         "10_final_recommendations": 2
       },
       "market_rejections": {
-        "EV below threshold": 37,
-        "too few bookmakers": 8
+        "too few bookmakers": 16
       },
       "primary_blocker_by_event": {
         "no odds": 54,
-        "EV below threshold": 2,
-        "qualified": 1
+        "too few bookmakers": 3
       }
     },
     "tennis": {
       "funnel": {
-        "1_events_discovered": 10,
-        "2_complete_history": 6,
-        "3_valid_forecast": 10,
+        "1_events_discovered": 4,
+        "2_complete_history": 2,
+        "3_valid_forecast": 4,
         "4_fresh_odds_available": 0,
         "4b_stale_odds_only": 0,
         "5_three_plus_bookmakers": 0,
@@ -96,35 +94,33 @@
       },
       "market_rejections": {},
       "primary_blocker_by_event": {
-        "no odds": 10
+        "no odds": 4
       }
     }
   },
   "funnel_48h": {
     "soccer": {
       "funnel": {
-        "1_events_discovered": 6,
-        "2_complete_history": 6,
-        "3_valid_forecast": 6,
-        "4_fresh_odds_available": 6,
+        "1_events_discovered": 34,
+        "2_complete_history": 34,
+        "3_valid_forecast": 34,
+        "4_fresh_odds_available": 34,
         "4b_stale_odds_only": 0,
-        "5_three_plus_bookmakers": 3,
-        "5b_fully_evaluated": 3,
-        "6_markets_evaluated": 22,
-        "7_markets_positive_ev": 3,
-        "8_events_positive_ev": 3,
-        "9_events_passing_all_rules": 1,
+        "5_three_plus_bookmakers": 2,
+        "5b_fully_evaluated": 2,
+        "6_markets_evaluated": 116,
+        "7_markets_positive_ev": 2,
+        "8_events_positive_ev": 1,
+        "9_events_passing_all_rules": 0,
         "10_final_recommendations": 0
       },
       "market_rejections": {
-        "too few bookmakers": 13,
-        "EV below threshold": 6,
-        "odds outside range": 2
+        "too few bookmakers": 110,
+        "EV below threshold": 6
       },
       "primary_blocker_by_event": {
-        "too few bookmakers": 3,
-        "EV below threshold": 2,
-        "qualified": 1
+        "too few bookmakers": 32,
+        "EV below threshold": 2
       }
     },
     "nfl": {
@@ -134,21 +130,19 @@
         "3_valid_forecast": 1,
         "4_fresh_odds_available": 1,
         "4b_stale_odds_only": 0,
-        "5_three_plus_bookmakers": 1,
-        "5b_fully_evaluated": 1,
-        "6_markets_evaluated": 16,
-        "7_markets_positive_ev": 1,
-        "8_events_positive_ev": 1,
+        "5_three_plus_bookmakers": 0,
+        "5b_fully_evaluated": 0,
+        "6_markets_evaluated": 4,
+        "7_markets_positive_ev": 0,
+        "8_events_positive_ev": 0,
         "9_events_passing_all_rules": 0,
         "10_final_recommendations": 1
       },
       "market_rejections": {
-        "too few bookmakers": 8,
-        "EV below threshold": 6,
-        "odds outside range": 2
+        "too few bookmakers": 4
       },
       "primary_blocker_by_event": {
-        "odds outside range": 1
+        "too few bookmakers": 1
       }
     },
     "nba": {
@@ -158,29 +152,27 @@
         "3_valid_forecast": 15,
         "4_fresh_odds_available": 3,
         "4b_stale_odds_only": 0,
-        "5_three_plus_bookmakers": 3,
-        "5b_fully_evaluated": 3,
-        "6_markets_evaluated": 46,
-        "7_markets_positive_ev": 6,
-        "8_events_positive_ev": 3,
-        "9_events_passing_all_rules": 1,
+        "5_three_plus_bookmakers": 0,
+        "5b_fully_evaluated": 0,
+        "6_markets_evaluated": 16,
+        "7_markets_positive_ev": 0,
+        "8_events_positive_ev": 0,
+        "9_events_passing_all_rules": 0,
         "10_final_recommendations": 2
       },
       "market_rejections": {
-        "EV below threshold": 37,
-        "too few bookmakers": 8
+        "too few bookmakers": 16
       },
       "primary_blocker_by_event": {
         "no odds": 12,
-        "EV below threshold": 2,
-        "qualified": 1
+        "too few bookmakers": 3
       }
     },
     "tennis": {
       "funnel": {
-        "1_events_discovered": 10,
-        "2_complete_history": 6,
-        "3_valid_forecast": 10,
+        "1_events_discovered": 4,
+        "2_complete_history": 2,
+        "3_valid_forecast": 4,
         "4_fresh_odds_available": 0,
         "4b_stale_odds_only": 0,
         "5_three_plus_bookmakers": 0,
@@ -193,90 +185,90 @@
       },
       "market_rejections": {},
       "primary_blocker_by_event": {
-        "no odds": 10
+        "no odds": 4
       }
     }
   },
   "providers": {
     "football-data:fixtures": {
-      "last_success": "2026-12-17T07:12:52+00:00",
+      "last_success": "2026-12-17T16:57:38+00:00",
       "last_error": null,
       "rows": 0
     },
     "football-data:E0": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:40+00:00",
       "last_error": null,
       "rows": 150
     },
     "football-data:E1": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:42+00:00",
       "last_error": null,
       "rows": 252
     },
     "football-data:SP1": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:43+00:00",
       "last_error": null,
       "rows": 162
     },
     "football-data:D1": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:44+00:00",
       "last_error": null,
       "rows": 117
     },
     "football-data:I1": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:46+00:00",
       "last_error": null,
       "rows": 150
     },
     "football-data:F1": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:47+00:00",
       "last_error": null,
       "rows": 126
     },
     "football-data:N1": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:49+00:00",
       "last_error": null,
       "rows": 142
     },
     "football-data:P1": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:50+00:00",
       "last_error": null,
       "rows": 125
     },
     "football-data:B1": {
-      "last_success": "2026-12-17T07:12:53+00:00",
+      "last_success": "2026-12-17T16:57:51+00:00",
       "last_error": null,
       "rows": 126
     },
     "football-data:SC0": {
-      "last_success": "2026-12-17T07:12:54+00:00",
+      "last_success": "2026-12-17T16:57:53+00:00",
       "last_error": null,
       "rows": 105
     },
     "espn:international": {
-      "last_success": "2026-12-17T07:14:19+00:00",
+      "last_success": "2026-12-17T16:59:08+00:00",
       "last_error": null,
       "rows": 55
     },
     "the-odds-api": {
-      "last_success": "2026-12-17T07:14:52+00:00",
+      "last_success": "2026-12-17T16:59:33+00:00",
       "last_error": "2026-12-16T10:00:39+00:00 The Odds API quota/rate limit reached (HTTP 429)",
-      "rows": 2117
+      "rows": 0
     },
     "espn:nfl": {
-      "last_success": "2026-12-17T07:14:20+00:00",
+      "last_success": "2026-12-17T16:59:09+00:00",
       "last_error": null,
       "rows": 17
     },
     "espn:nba": {
-      "last_success": "2026-12-17T07:14:21+00:00",
+      "last_success": "2026-12-17T16:59:10+00:00",
       "last_error": null,
       "rows": 81
     },
     "espn:tennis": {
-      "last_success": "2026-12-17T07:15:03+00:00",
+      "last_success": "2026-12-17T16:59:44+00:00",
       "last_error": null,
-      "rows": 10
+      "rows": 4
     },
     "espn:golf": {
       "last_success": "2026-11-12T20:55:40+00:00",
@@ -284,12 +276,12 @@
       "rows": 2
     },
     "espn:context": {
-      "last_success": "2026-12-17T07:14:45+00:00",
+      "last_success": "2026-12-17T16:59:28+00:00",
       "last_error": null,
-      "rows": 4
+      "rows": 16
     },
     "espn:club-fixtures": {
-      "last_success": "2026-12-17T07:13:26+00:00",
+      "last_success": "2026-12-17T16:58:25+00:00",
       "last_error": null,
       "rows": 0
     }
@@ -323,16 +315,10 @@
   "odds_api": {
     "skipped": null,
     "credits_remaining_after": "250",
-    "credits_spent": 7,
-    "fetched": [
-      "basketball_nba",
-      "americanfootball_nfl",
-      "soccer_uefa_europa_conference_league"
-    ],
-    "matched": 36,
-    "unmatched": [
-      "soccer_uefa_europa_conference_league: Universitatea Craiova v FC Copenhagen"
-    ],
+    "credits_spent": 0,
+    "fetched": [],
+    "matched": 0,
+    "unmatched": [],
     "skipped_no_matching_event": [],
     "bookmakers_requested": null,
     "bookmakers_ignored": null,

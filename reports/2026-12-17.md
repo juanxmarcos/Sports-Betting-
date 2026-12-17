@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-17
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 17 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 17 Dec 11:57 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 166 |
+| Events discovered | 160 |
 | Events with fresh odds | 102 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 38 |
-| Markets evaluated | 507 |
-| Events passing all rules | 5 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 31 |
+| Markets evaluated | 487 |
+| Events passing all rules | 3 |
 | Published today | **5** |
 | Highest estimated EV | -1.6% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -111,9 +111,7 @@ Sources:
 price (1.83). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · against] As of 2026-12-17, SI's Week 15 preview lists Chargers LB Daiyan Henley, WR Tre Harris, RB Kimani Vidal and Alex Harkey as questionable vs the 49ers, who have no major injuries listed. ([source](https://www.si.com/betting/49ers-vs-chargers-prediction-odds-spread-injuries-trends-for-nfl-week-15-2026), 2026-12-17T14:03:12+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -189,6 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| PSV Eindhoven v Zwolle (N1) | 1X2 A | 20.00 Unibet | 5.5% | +9.7% | +9.7% | odds outside range |
+| Cambuur v Groningen (N1) | 1X2 H | 2.80 Unibet | 38.0% | +6.3% | +6.3% | ok |
+| For Sittard v Sparta Rotterdam (N1) | 1X2 A | 2.75 Unibet | 38.2% | +4.9% | +4.9% | ok |
+| Atalanta v Napoli (I1) | 1X2 H | 2.92 1xBet | 35.4% | +3.3% | +3.3% | ok |
+| Venezia v Monza (I1) | 1X2 D | 3.62 1xBet | 28.3% | +2.5% | +2.5% | EV below threshold |
+| Sassuolo v Parma (I1) | 1X2 D | 3.93 1xBet | 26.0% | +2.3% | +2.3% | EV below threshold |
+| Go Ahead Eagles v Ajax (N1) | 1X2 H | 5.00 Unibet | 20.4% | +2.0% | +2.0% | EV below threshold |
+| Feyenoord v Twente (N1) | 1X2 H | 2.25 Unibet | 45.2% | +1.7% | +1.7% | EV below threshold |
+| Sassuolo v Parma (I1) | 1X2 A | 4.53 1xBet | 22.4% | +1.7% | +1.7% | EV below threshold |
+| PSV Eindhoven v Zwolle (N1) | 1X2 H | 1.16 Betfair Exchange | 88.2% | +1.6% | +1.6% | odds outside range |
 
 
 ## International fixtures — model monitoring (not recommendations)
