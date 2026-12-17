@@ -1,7 +1,83 @@
 {
-  "generated": "2026-12-17T02:56:18+00:00",
+  "generated": "2026-12-17T07:15:14+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "f375329b080c8ded",
+      "event_id": "football:UECL:20261217:cska-sofia:fc-thun",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "CSKA Sofia",
+      "away": "FC Thun",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.6667,
+      "bookmaker": "consensus",
+      "final_prob": 0.5791764689160309,
+      "ev": -0.03468657925765117
+    },
+    {
+      "rec_id": "12acee0d10f7332b",
+      "event_id": "football:UECL:20261217:gent:sk-brann",
+      "league": "UECL",
+      "kickoff_utc": "2026-12-17T20:00:00+00:00",
+      "home": "Gent",
+      "away": "SK Brann",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.72,
+      "bookmaker": "consensus",
+      "final_prob": 0.5419061437523723,
+      "ev": -0.06792143274591955
+    },
+    {
+      "rec_id": "101b436e2b14be18",
+      "event_id": "nba:NBA:20261218:401910130",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-18T00:00:00+00:00",
+      "home": "Indiana Pacers",
+      "away": "Portland Trail Blazers",
+      "market": "ML",
+      "selection": "away",
+      "line": null,
+      "odds": 1.77,
+      "bookmaker": "consensus",
+      "final_prob": 0.5560375858986742,
+      "ev": -0.015813472959346542
+    },
+    {
+      "rec_id": "98b3589e521a0b76",
+      "event_id": "nfl:NFL:20261218:401873124",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-18T01:15:00+00:00",
+      "home": "Los Angeles Chargers",
+      "away": "San Francisco 49ers",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": 11.5,
+      "odds": 1.79,
+      "bookmaker": "consensus",
+      "final_prob": 0.5462391593720698,
+      "ev": -0.022231904723995055
+    },
+    {
+      "rec_id": "d0e4b83ee3c026ce",
+      "event_id": "nba:NBA:20261218:401910132",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-18T02:00:00+00:00",
+      "home": "Denver Nuggets",
+      "away": "Atlanta Hawks",
+      "market": "TOTAL",
+      "selection": "over",
+      "line": 232.5,
+      "odds": 1.815,
+      "bookmaker": "consensus",
+      "final_prob": 0.5231747167111299,
+      "ev": -0.050437889169299255
+    }
+  ],
   "upcoming_events": [
     {
       "event_id": "tennis:WTA:20261217:187608",
@@ -352,6 +428,20 @@
       "kickoff_utc": "2026-12-19T01:00:00+00:00",
       "home": "San Antonio Spurs",
       "away": "Chicago Bulls"
+    },
+    {
+      "event_id": "tennis:WTA:20261219:187616",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-19T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20261219:187617",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-19T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
     }
   ]
 }
