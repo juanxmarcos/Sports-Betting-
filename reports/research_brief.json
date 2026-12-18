@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T06:33:45+00:00",
+  "generated": "2026-12-18T14:02:33+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,27 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261218:187604",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-18T10:30:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261218:187605",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-18T12:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261218:187611",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-18T13:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
     {
       "event_id": "tennis:WTA:20261218:187612",
       "league": "TENNIS:WTA",
@@ -582,6 +561,90 @@
       "kickoff_utc": "2026-12-20T05:00:00+00:00",
       "home": "TBD",
       "away": "TBD"
+    },
+    {
+      "event_id": "football:N1:20261220:nijmegen:den-haag",
+      "league": "N1",
+      "kickoff_utc": "2026-12-20T11:15:00+00:00",
+      "home": "Nijmegen",
+      "away": "Den Haag"
+    },
+    {
+      "event_id": "football:I1:20261220:fiorentina:bologna",
+      "league": "I1",
+      "kickoff_utc": "2026-12-20T11:30:00+00:00",
+      "home": "Fiorentina",
+      "away": "Bologna"
+    },
+    {
+      "event_id": "football:SC0:20261220:aberdeen:celtic",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-20T12:00:00+00:00",
+      "home": "Aberdeen",
+      "away": "Celtic"
+    },
+    {
+      "event_id": "football:B1:20261220:standard:anderlecht",
+      "league": "B1",
+      "kickoff_utc": "2026-12-20T12:30:00+00:00",
+      "home": "Standard",
+      "away": "Anderlecht"
+    },
+    {
+      "event_id": "football:SP1:20261220:vallecano:malaga",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-20T13:00:00+00:00",
+      "home": "Vallecano",
+      "away": "Malaga"
+    },
+    {
+      "event_id": "football:N1:20261220:feyenoord:twente",
+      "league": "N1",
+      "kickoff_utc": "2026-12-20T13:30:00+00:00",
+      "home": "Feyenoord",
+      "away": "Twente"
+    },
+    {
+      "event_id": "football:N1:20261220:cambuur:groningen",
+      "league": "N1",
+      "kickoff_utc": "2026-12-20T13:30:00+00:00",
+      "home": "Cambuur",
+      "away": "Groningen"
+    },
+    {
+      "event_id": "football:E0:20261220:brighton:ipswich",
+      "league": "E0",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "home": "Brighton",
+      "away": "Ipswich"
+    },
+    {
+      "event_id": "football:E0:20261220:nott-m-forest:everton",
+      "league": "E0",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "home": "Nott'm Forest",
+      "away": "Everton"
+    },
+    {
+      "event_id": "football:E0:20261220:sunderland:crystal-palace",
+      "league": "E0",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "home": "Sunderland",
+      "away": "Crystal Palace"
+    },
+    {
+      "event_id": "football:I1:20261220:torino:cagliari",
+      "league": "I1",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "home": "Torino",
+      "away": "Cagliari"
+    },
+    {
+      "event_id": "football:I1:20261220:venezia:monza",
+      "league": "I1",
+      "kickoff_utc": "2026-12-20T14:00:00+00:00",
+      "home": "Venezia",
+      "away": "Monza"
     }
   ]
 }

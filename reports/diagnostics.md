@@ -1,4 +1,4 @@
-# Sports Betting Doyen — diagnostics (2026-12-18 06:33 UTC)
+# Sports Betting Doyen — diagnostics (2026-12-18 14:03 UTC)
 
 ## Opportunity funnel (next 7 days)
 
@@ -14,14 +14,14 @@
   - market rejections: EV below threshold (87), too few bookmakers (78), odds outside range (5)
   - primary blocker per event: no bookmaker prices yet (42), prices are in line with the sharp market (7), value only at long odds outside the allowed range (3), too few bookmakers price these markets (2)
 
-**TENNIS**: events discovered 4 → complete history 3 → valid forecast 4 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
-  - primary blocker per event: no bookmaker prices yet (4)
+**TENNIS**: events discovered 1 → complete history 1 → valid forecast 1 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
+  - primary blocker per event: no bookmaker prices yet (1)
 
 ## Odds freshness (events in next 48h)
 
-- soccer: {'events_with_odds': 83, 'median_odds_age_h': 0.0, 'median_bookmakers': 19, 'share_3plus_books': 0.87}
-- nfl: {'events_with_odds': 16, 'median_odds_age_h': 0.0, 'median_bookmakers': 22.0, 'share_3plus_books': 1.0}
-- nba: {'events_with_odds': 12, 'median_odds_age_h': 0.0, 'median_bookmakers': 18.0, 'share_3plus_books': 1.0}
+- soccer: {'events_with_odds': 83, 'median_odds_age_h': 7.5, 'median_bookmakers': 19, 'share_3plus_books': 0.87}
+- nfl: {'events_with_odds': 16, 'median_odds_age_h': 7.5, 'median_bookmakers': 22.0, 'share_3plus_books': 1.0}
+- nba: {'events_with_odds': 12, 'median_odds_age_h': 7.5, 'median_bookmakers': 18.0, 'share_3plus_books': 1.0}
 - tennis: {'events_with_odds': 0, 'median_odds_age_h': None, 'median_bookmakers': None, 'share_3plus_books': None}
 
 ## The Odds API

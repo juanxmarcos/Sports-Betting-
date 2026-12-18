@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-18
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 18 Dec 01:31 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Fri 18 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -49,7 +49,9 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.62). The
 model rates this outcome 4.8 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Magic's Paolo Banchero and Franz Wagner are both out (ankle) for the 2026-12-18 game at the Nets; Nets' Mo Wagner is probable (knee management). ([source](https://sports.yahoo.com/nba/articles/nets-mo-wagner-left-knee-035722876.html), 2026-12-18T14:03:12+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -80,7 +82,9 @@ Sources:
 price (1.68). The
 model rates this outcome 5.6 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [interpretation · injury · neutral] Preview reports (bet365 NL, via search summary) list Telstar's Owusu and Caschili and Willem II's Hoogma and Lachkar as injured for 2026-12-18; no suspensions; lineups unconfirmed. ([source](https://news.bet365.nl/nl-nl/article/telstar-willem-ii-opstellingen-voorspellingen-en-tv-zender/2026121523525154427), 2026-12-18T14:03:12+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -111,7 +115,9 @@ Sources:
 price (1.69). The
 model rates this outcome 4.8 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] Timberwolves list Anthony Edwards (knee) and Donte DiVincenzo (Achilles) out for the 2026-12-18 home game vs the Lakers, with Luka Doncic (calf) day-to-day. ([source](https://kfan.iheart.com/content/2026-12-18-lakers-vs-timberwolves-injury-report-dec-18/), 2026-12-18T14:03:12+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -142,7 +148,9 @@ Sources:
 price (1.77). The
 model rates this outcome 8.3 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · supports] Warriors list Jimmy Butler, Moses Moody and Kristaps Porzingis out, with Stephen Curry (elbow), Draymond Green and De'Anthony Melton questionable, for the 2026-12-18 game at Toronto. ([source](https://sports.yahoo.com/nba/articles/golden-state-warriors-release-injury-034532673.html), 2026-12-18T14:03:12+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +195,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Arsenal v Man United (E0) | 1X2 A | 8.50 Unibet | 12.7% | +7.6% | +7.6% | odds outside range |
-| Southampton v Blackburn (E1) | 1X2 A | 5.60 LeoVegas | 19.1% | +7.0% | +7.0% | ok |
-| Man City v Hull (E0) | 1X2 A | 12.40 1xBet | 8.5% | +5.5% | +5.5% | odds outside range |
-| West Brom v Sheffield United (E1) | 1X2 A | 4.00 LeoVegas | 26.2% | +4.8% | +4.8% | ok |
-| Ath Bilbao v Betis (SP1) | 1X2 H | 2.09 1xBet | 50.0% | +4.6% | +4.6% | ok |
-| Osasuna v Villarreal (SP1) | 1X2 A | 2.37 1xBet | 43.7% | +3.6% | +3.6% | ok |
-| Barcelona v Sociedad (SP1) | 1X2 A | 20.00 1xBet | 5.2% | +3.6% | +3.6% | odds outside range |
-| Burnley v Stoke (E1) | 1X2 A | 2.88 LeoVegas | 35.8% | +3.1% | +3.1% | ok |
-| Augsburg v Paderborn (D1) | 1X2 H | 1.70 1xBet | 60.4% | +2.7% | +2.7% | EV below threshold |
-| Bayern Munich v Werder Bremen (D1) | 1X2 H | 1.41 1xBet | 72.8% | +2.6% | +2.6% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
