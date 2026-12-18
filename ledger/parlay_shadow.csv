@@ -640,3 +640,13 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2026-12-14T10:18:55+00:00,2026-12-14,"[""3e1d401cc3ccfa57"", ""61acbf400310382f""]",Winamax,computed_product_not_a_quote,3.1304,0.311163,-0.025935
 2026-12-14T10:18:55+00:00,2026-12-14,"[""126215e64fadea64"", ""24aca39fde04b95f"", ""61acbf400310382f""]",DraftKings,computed_product_not_a_quote,6.0763,0.171924,0.044655
 2026-12-14T10:18:55+00:00,2026-12-14,"[""126215e64fadea64"", ""3e1d401cc3ccfa57"", ""61acbf400310382f""]",DraftKings,computed_product_not_a_quote,5.6791,0.178429,0.013318
+2026-12-18T06:33:40+00:00,2026-12-18,"[""1ed608160b05b51f"", ""ad63f7e7d8e6ce09""]",DraftKings,computed_product_not_a_quote,3.2944,0.337602,0.112205
+2026-12-18T06:33:40+00:00,2026-12-18,"[""0a4160055f0718c0"", ""ad63f7e7d8e6ce09""]",DraftKings,computed_product_not_a_quote,3.1921,0.318249,0.01589
+2026-12-18T06:33:40+00:00,2026-12-18,"[""1ed608160b05b51f"", ""44e63945851be9ca""]",DraftKings,computed_product_not_a_quote,3.1302,0.353702,0.10715
+2026-12-18T06:33:40+00:00,2026-12-18,"[""1ed608160b05b51f"", ""a9251a82cb22bc0f""]",DraftKings,computed_product_not_a_quote,3.0065,0.367959,0.106252
+2026-12-18T06:33:40+00:00,2026-12-18,"[""0a4160055f0718c0"", ""1ed608160b05b51f""]",DraftKings,computed_product_not_a_quote,3.033,0.334946,0.01588
+2026-12-18T06:33:40+00:00,2026-12-18,"[""0a4160055f0718c0"", ""44e63945851be9ca""]",DraftKings,computed_product_not_a_quote,3.033,0.333427,0.011272
+2026-12-18T06:33:40+00:00,2026-12-18,"[""0a4160055f0718c0"", ""a9251a82cb22bc0f""]",DraftKings,computed_product_not_a_quote,2.9131,0.346867,0.010452
+2026-12-18T06:33:40+00:00,2026-12-18,"[""0a4160055f0718c0"", ""1ed608160b05b51f"", ""ad63f7e7d8e6ce09""]",DraftKings,computed_product_not_a_quote,5.6476,0.189703,0.071364
+2026-12-18T06:33:40+00:00,2026-12-18,"[""0a4160055f0718c0"", ""1ed608160b05b51f"", ""44e63945851be9ca""]",DraftKings,computed_product_not_a_quote,5.366,0.19875,0.066494
+2026-12-18T06:33:40+00:00,2026-12-18,"[""0a4160055f0718c0"", ""1ed608160b05b51f"", ""a9251a82cb22bc0f""]",DraftKings,computed_product_not_a_quote,5.1539,0.206761,0.065629

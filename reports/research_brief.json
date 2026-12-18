@@ -1,31 +1,84 @@
 {
-  "generated": "2026-12-18T01:52:46+00:00",
+  "generated": "2026-12-18T06:33:45+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
-      "rec_id": "d0e4b83ee3c026ce",
-      "event_id": "nba:NBA:20261218:401910132",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-18T02:00:00+00:00",
-      "home": "Denver Nuggets",
-      "away": "Atlanta Hawks",
-      "market": "TOTAL",
-      "selection": "over",
-      "line": 232.5,
-      "odds": 1.815,
+      "rec_id": "1ed608160b05b51f",
+      "event_id": "football:N1:20261218:telstar:willem-ii",
+      "league": "N1",
+      "kickoff_utc": "2026-12-18T19:00:00+00:00",
+      "home": "Telstar",
+      "away": "Willem II",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.7692,
       "bookmaker": "consensus",
-      "final_prob": 0.5231747167111299,
-      "ev": -0.050437889169299255
+      "final_prob": 0.5960818265522626,
+      "ev": 0.05458796753626305
+    },
+    {
+      "rec_id": "0a4160055f0718c0",
+      "event_id": "football:I1:20261218:lecce:inter",
+      "league": "I1",
+      "kickoff_utc": "2026-12-18T19:45:00+00:00",
+      "home": "Lecce",
+      "away": "Inter",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.7143,
+      "bookmaker": "consensus",
+      "final_prob": 0.561912743574034,
+      "ev": -0.036712983691033596
+    },
+    {
+      "rec_id": "ad63f7e7d8e6ce09",
+      "event_id": "nba:NBA:20261219:401910139",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-19T00:00:00+00:00",
+      "home": "Toronto Raptors",
+      "away": "Golden State Warriors",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.8621,
+      "bookmaker": "consensus",
+      "final_prob": 0.5663681223033025,
+      "ev": 0.05463408054097951
+    },
+    {
+      "rec_id": "a9251a82cb22bc0f",
+      "event_id": "nba:NBA:20261219:401910137",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-19T00:30:00+00:00",
+      "home": "Brooklyn Nets",
+      "away": "Orlando Magic",
+      "market": "ML",
+      "selection": "away",
+      "line": null,
+      "odds": 1.6993,
+      "bookmaker": "consensus",
+      "final_prob": 0.6172960399936825,
+      "ev": 0.04897116076126484
+    },
+    {
+      "rec_id": "44e63945851be9ca",
+      "event_id": "nba:NBA:20261219:401910142",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-19T01:00:00+00:00",
+      "home": "Minnesota Timberwolves",
+      "away": "Los Angeles Lakers",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.7692,
+      "bookmaker": "consensus",
+      "final_prob": 0.5933782337448328,
+      "ev": 0.049804771141358284
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "nba:NBA:20261218:401910132",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-18T02:00:00+00:00",
-      "home": "Denver Nuggets",
-      "away": "Atlanta Hawks"
-    },
     {
       "event_id": "tennis:WTA:20261218:187604",
       "league": "TENNIS:WTA",
@@ -515,6 +568,20 @@
       "kickoff_utc": "2026-12-20T01:20:00+00:00",
       "home": "Buffalo Bills",
       "away": "Chicago Bears"
+    },
+    {
+      "event_id": "nba:NBA:20261220:401910148",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-20T02:00:00+00:00",
+      "home": "Denver Nuggets",
+      "away": "Los Angeles Lakers"
+    },
+    {
+      "event_id": "tennis:WTA:20261220:187618",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-20T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
     }
   ]
 }
