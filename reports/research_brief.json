@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-18T14:02:33+00:00",
+  "generated": "2026-12-18T16:32:43+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,13 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20261218:187612",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-18T14:30:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
     {
       "event_id": "football:I1:20261218:frosinone:lazio",
       "league": "I1",
@@ -645,6 +638,62 @@
       "kickoff_utc": "2026-12-20T14:00:00+00:00",
       "home": "Venezia",
       "away": "Monza"
+    },
+    {
+      "event_id": "football:D1:20261220:freiburg:stuttgart",
+      "league": "D1",
+      "kickoff_utc": "2026-12-20T14:30:00+00:00",
+      "home": "Freiburg",
+      "away": "Stuttgart"
+    },
+    {
+      "event_id": "football:SC0:20261220:rangers:hearts",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-20T14:30:00+00:00",
+      "home": "Rangers",
+      "away": "Hearts"
+    },
+    {
+      "event_id": "football:B1:20261220:st-truiden:kortrijk",
+      "league": "B1",
+      "kickoff_utc": "2026-12-20T15:00:00+00:00",
+      "home": "St Truiden",
+      "away": "Kortrijk"
+    },
+    {
+      "event_id": "football:SP1:20261220:celta:ath-madrid",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-20T15:15:00+00:00",
+      "home": "Celta",
+      "away": "Ath Madrid"
+    },
+    {
+      "event_id": "football:P1:20261220:nacional:moreirense",
+      "league": "P1",
+      "kickoff_utc": "2026-12-20T15:30:00+00:00",
+      "home": "Nacional",
+      "away": "Moreirense"
+    },
+    {
+      "event_id": "football:N1:20261220:go-ahead-eagles:ajax",
+      "league": "N1",
+      "kickoff_utc": "2026-12-20T15:45:00+00:00",
+      "home": "Go Ahead Eagles",
+      "away": "Ajax"
+    },
+    {
+      "event_id": "football:E0:20261220:arsenal:man-united",
+      "league": "E0",
+      "kickoff_utc": "2026-12-20T16:30:00+00:00",
+      "home": "Arsenal",
+      "away": "Man United"
+    },
+    {
+      "event_id": "football:D1:20261220:union-berlin:hoffenheim",
+      "league": "D1",
+      "kickoff_utc": "2026-12-20T16:30:00+00:00",
+      "home": "Union Berlin",
+      "away": "Hoffenheim"
     }
   ]
 }
