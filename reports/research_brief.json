@@ -1,7 +1,83 @@
 {
-  "generated": "2026-12-19T01:47:26+00:00",
+  "generated": "2026-12-19T06:10:42+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "eaf0df3fc3461908",
+      "event_id": "football:D1:20261219:elversberg:hamburg",
+      "league": "D1",
+      "kickoff_utc": "2026-12-19T14:30:00+00:00",
+      "home": "Elversberg",
+      "away": "Hamburg",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.73,
+      "bookmaker": "consensus",
+      "final_prob": 0.5922217928012679,
+      "ev": 0.02454370154619334
+    },
+    {
+      "rec_id": "8a8463d644117d40",
+      "event_id": "football:SC0:20261219:dundee-united:kilmarnock",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-19T15:00:00+00:00",
+      "home": "Dundee United",
+      "away": "Kilmarnock",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.6897,
+      "bookmaker": "consensus",
+      "final_prob": 0.5736069027528196,
+      "ev": -0.03077641641856077
+    },
+    {
+      "rec_id": "de7207eb953491fa",
+      "event_id": "football:SC0:20261219:hibernian:st-johnstone",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-19T15:00:00+00:00",
+      "home": "Hibernian",
+      "away": "St Johnstone",
+      "market": "1X2",
+      "selection": "H",
+      "line": null,
+      "odds": 1.73,
+      "bookmaker": "consensus",
+      "final_prob": 0.568955409816333,
+      "ev": -0.015707141017743953
+    },
+    {
+      "rec_id": "09ce7b7357119a0d",
+      "event_id": "football:E0:20261219:liverpool:tottenham",
+      "league": "E0",
+      "kickoff_utc": "2026-12-19T17:30:00+00:00",
+      "home": "Liverpool",
+      "away": "Tottenham",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.6667,
+      "bookmaker": "consensus",
+      "final_prob": 0.6031673009524179,
+      "ev": 0.005298940497394877
+    },
+    {
+      "rec_id": "06aee1f8de2ae7f4",
+      "event_id": "football:P1:20261219:alverca:gil-vicente",
+      "league": "P1",
+      "kickoff_utc": "2026-12-19T18:00:00+00:00",
+      "home": "Alverca",
+      "away": "Gil Vicente",
+      "market": "OU",
+      "selection": "under",
+      "line": 2.5,
+      "odds": 1.6452,
+      "bookmaker": "consensus",
+      "final_prob": 0.5827983134405552,
+      "ev": -0.041180214727598585
+    }
+  ],
   "upcoming_events": [
     {
       "event_id": "football:E0:20261219:brentford:newcastle",
@@ -716,6 +792,13 @@
       "kickoff_utc": "2026-12-21T01:20:00+00:00",
       "home": "Minnesota Vikings",
       "away": "Detroit Lions"
+    },
+    {
+      "event_id": "nba:NBA:20261221:401910158",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-21T03:00:00+00:00",
+      "home": "LA Clippers",
+      "away": "Indiana Pacers"
     }
   ]
 }
