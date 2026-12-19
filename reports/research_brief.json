@@ -1,224 +1,8 @@
 {
-  "generated": "2026-12-18T16:32:43+00:00",
+  "generated": "2026-12-19T01:47:26+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [
-    {
-      "rec_id": "1ed608160b05b51f",
-      "event_id": "football:N1:20261218:telstar:willem-ii",
-      "league": "N1",
-      "kickoff_utc": "2026-12-18T19:00:00+00:00",
-      "home": "Telstar",
-      "away": "Willem II",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.7692,
-      "bookmaker": "consensus",
-      "final_prob": 0.5960818265522626,
-      "ev": 0.05458796753626305
-    },
-    {
-      "rec_id": "0a4160055f0718c0",
-      "event_id": "football:I1:20261218:lecce:inter",
-      "league": "I1",
-      "kickoff_utc": "2026-12-18T19:45:00+00:00",
-      "home": "Lecce",
-      "away": "Inter",
-      "market": "OU",
-      "selection": "under",
-      "line": 3.5,
-      "odds": 1.7143,
-      "bookmaker": "consensus",
-      "final_prob": 0.561912743574034,
-      "ev": -0.036712983691033596
-    },
-    {
-      "rec_id": "ad63f7e7d8e6ce09",
-      "event_id": "nba:NBA:20261219:401910139",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T00:00:00+00:00",
-      "home": "Toronto Raptors",
-      "away": "Golden State Warriors",
-      "market": "ML",
-      "selection": "home",
-      "line": null,
-      "odds": 1.8621,
-      "bookmaker": "consensus",
-      "final_prob": 0.5663681223033025,
-      "ev": 0.05463408054097951
-    },
-    {
-      "rec_id": "a9251a82cb22bc0f",
-      "event_id": "nba:NBA:20261219:401910137",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T00:30:00+00:00",
-      "home": "Brooklyn Nets",
-      "away": "Orlando Magic",
-      "market": "ML",
-      "selection": "away",
-      "line": null,
-      "odds": 1.6993,
-      "bookmaker": "consensus",
-      "final_prob": 0.6172960399936825,
-      "ev": 0.04897116076126484
-    },
-    {
-      "rec_id": "44e63945851be9ca",
-      "event_id": "nba:NBA:20261219:401910142",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T01:00:00+00:00",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Lakers",
-      "market": "ML",
-      "selection": "home",
-      "line": null,
-      "odds": 1.7692,
-      "bookmaker": "consensus",
-      "final_prob": 0.5933782337448328,
-      "ev": 0.049804771141358284
-    }
-  ],
+  "open_selections": [],
   "upcoming_events": [
-    {
-      "event_id": "football:I1:20261218:frosinone:lazio",
-      "league": "I1",
-      "kickoff_utc": "2026-12-18T17:30:00+00:00",
-      "home": "Frosinone",
-      "away": "Lazio"
-    },
-    {
-      "event_id": "football:N1:20261218:telstar:willem-ii",
-      "league": "N1",
-      "kickoff_utc": "2026-12-18T19:00:00+00:00",
-      "home": "Telstar",
-      "away": "Willem II"
-    },
-    {
-      "event_id": "football:D1:20261218:bayern-munich:werder-bremen",
-      "league": "D1",
-      "kickoff_utc": "2026-12-18T19:30:00+00:00",
-      "home": "Bayern Munich",
-      "away": "Werder Bremen"
-    },
-    {
-      "event_id": "football:I1:20261218:lecce:inter",
-      "league": "I1",
-      "kickoff_utc": "2026-12-18T19:45:00+00:00",
-      "home": "Lecce",
-      "away": "Inter"
-    },
-    {
-      "event_id": "football:B1:20261218:antwerp:oud-heverlee-leuven",
-      "league": "B1",
-      "kickoff_utc": "2026-12-18T19:45:00+00:00",
-      "home": "Antwerp",
-      "away": "Oud-Heverlee Leuven"
-    },
-    {
-      "event_id": "football:E1:20261218:west-brom:sheffield-united",
-      "league": "E1",
-      "kickoff_utc": "2026-12-18T20:00:00+00:00",
-      "home": "West Brom",
-      "away": "Sheffield United"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910133",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T00:00:00+00:00",
-      "home": "Charlotte Hornets",
-      "away": "Oklahoma City Thunder"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910135",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T00:00:00+00:00",
-      "home": "Washington Wizards",
-      "away": "New York Knicks"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910139",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T00:00:00+00:00",
-      "home": "Toronto Raptors",
-      "away": "Golden State Warriors"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910136",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T00:30:00+00:00",
-      "home": "Boston Celtics",
-      "away": "Utah Jazz"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910137",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T00:30:00+00:00",
-      "home": "Brooklyn Nets",
-      "away": "Orlando Magic"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910138",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T00:30:00+00:00",
-      "home": "Detroit Pistons",
-      "away": "Cleveland Cavaliers"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910134",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T01:00:00+00:00",
-      "home": "Miami Heat",
-      "away": "LA Clippers"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910140",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T01:00:00+00:00",
-      "home": "Memphis Grizzlies",
-      "away": "Houston Rockets"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910141",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T01:00:00+00:00",
-      "home": "Milwaukee Bucks",
-      "away": "Phoenix Suns"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910142",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T01:00:00+00:00",
-      "home": "Minnesota Timberwolves",
-      "away": "Los Angeles Lakers"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910143",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T01:00:00+00:00",
-      "home": "New Orleans Pelicans",
-      "away": "Sacramento Kings"
-    },
-    {
-      "event_id": "nba:NBA:20261219:401910144",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-19T01:00:00+00:00",
-      "home": "San Antonio Spurs",
-      "away": "Chicago Bulls"
-    },
-    {
-      "event_id": "tennis:WTA:20261219:187616",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-19T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20261219:187617",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2026-12-19T05:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
     {
       "event_id": "football:E0:20261219:brentford:newcastle",
       "league": "E0",
@@ -416,6 +200,13 @@
       "away": "AZ Alkmaar"
     },
     {
+      "event_id": "tennis:WTA:20261219:187617",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-19T15:30:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
       "event_id": "football:I1:20261219:milan:como",
       "league": "I1",
       "kickoff_utc": "2026-12-19T17:00:00+00:00",
@@ -449,6 +240,13 @@
       "kickoff_utc": "2026-12-19T17:30:00+00:00",
       "home": "RB Leipzig",
       "away": "Dortmund"
+    },
+    {
+      "event_id": "tennis:WTA:20261219:187616",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2026-12-19T17:30:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
     },
     {
       "event_id": "football:N1:20261219:for-sittard:sparta-rotterdam",
@@ -694,6 +492,230 @@
       "kickoff_utc": "2026-12-20T16:30:00+00:00",
       "home": "Union Berlin",
       "away": "Hoffenheim"
+    },
+    {
+      "event_id": "football:I1:20261220:genoa:udinese",
+      "league": "I1",
+      "kickoff_utc": "2026-12-20T17:00:00+00:00",
+      "home": "Genoa",
+      "away": "Udinese"
+    },
+    {
+      "event_id": "football:SP1:20261220:alaves:elche",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-20T17:30:00+00:00",
+      "home": "Alaves",
+      "away": "Elche"
+    },
+    {
+      "event_id": "football:SP1:20261220:getafe:levante",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-20T17:30:00+00:00",
+      "home": "Getafe",
+      "away": "Levante"
+    },
+    {
+      "event_id": "football:B1:20261220:st-gilloise:club-brugge",
+      "league": "B1",
+      "kickoff_utc": "2026-12-20T17:30:00+00:00",
+      "home": "St. Gilloise",
+      "away": "Club Brugge"
+    },
+    {
+      "event_id": "football:P1:20261220:estrela:maritimo",
+      "league": "P1",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Estrela",
+      "away": "Maritimo"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873133",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Green Bay Packers",
+      "away": "Miami Dolphins"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873131",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Tennessee Titans",
+      "away": "Indianapolis Colts"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873130",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "New York Giants",
+      "away": "Cleveland Browns"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873128",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Pittsburgh Steelers",
+      "away": "Baltimore Ravens"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873134",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Tampa Bay Buccaneers",
+      "away": "New Orleans Saints"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873127",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Washington Commanders",
+      "away": "Atlanta Falcons"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873129",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Carolina Panthers",
+      "away": "Cincinnati Bengals"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873132",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Houston Texans",
+      "away": "Jacksonville Jaguars"
+    },
+    {
+      "event_id": "football:B1:20261220:westerlo:gent",
+      "league": "B1",
+      "kickoff_utc": "2026-12-20T18:15:00+00:00",
+      "home": "Westerlo",
+      "away": "Gent"
+    },
+    {
+      "event_id": "football:D1:20261220:schalke-04:m-gladbach",
+      "league": "D1",
+      "kickoff_utc": "2026-12-20T18:30:00+00:00",
+      "home": "Schalke 04",
+      "away": "M'gladbach"
+    },
+    {
+      "event_id": "football:N1:20261220:psv-eindhoven:zwolle",
+      "league": "N1",
+      "kickoff_utc": "2026-12-20T19:00:00+00:00",
+      "home": "PSV Eindhoven",
+      "away": "Zwolle"
+    },
+    {
+      "event_id": "football:I1:20261220:atalanta:napoli",
+      "league": "I1",
+      "kickoff_utc": "2026-12-20T19:45:00+00:00",
+      "home": "Atalanta",
+      "away": "Napoli"
+    },
+    {
+      "event_id": "football:SP1:20261220:la-coruna:real-madrid",
+      "league": "SP1",
+      "kickoff_utc": "2026-12-20T20:00:00+00:00",
+      "home": "La Coruna",
+      "away": "Real Madrid"
+    },
+    {
+      "event_id": "nba:NBA:20261220:401910149",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-20T20:00:00+00:00",
+      "home": "Brooklyn Nets",
+      "away": "Washington Wizards"
+    },
+    {
+      "event_id": "football:P1:20261220:santa-clara:guimaraes",
+      "league": "P1",
+      "kickoff_utc": "2026-12-20T20:30:00+00:00",
+      "home": "Santa Clara",
+      "away": "Guimaraes"
+    },
+    {
+      "event_id": "nba:NBA:20261220:401910150",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-20T20:30:00+00:00",
+      "home": "Toronto Raptors",
+      "away": "Houston Rockets"
+    },
+    {
+      "event_id": "nba:NBA:20261220:401910151",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-20T21:00:00+00:00",
+      "home": "Memphis Grizzlies",
+      "away": "Phoenix Suns"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873135",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T21:05:00+00:00",
+      "home": "Arizona Cardinals",
+      "away": "New York Jets"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873137",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T21:25:00+00:00",
+      "home": "Las Vegas Raiders",
+      "away": "Denver Broncos"
+    },
+    {
+      "event_id": "nfl:NFL:20261220:401873136",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T21:25:00+00:00",
+      "home": "Los Angeles Rams",
+      "away": "Dallas Cowboys"
+    },
+    {
+      "event_id": "nba:NBA:20261220:401910152",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-20T23:00:00+00:00",
+      "home": "Cleveland Cavaliers",
+      "away": "Utah Jazz"
+    },
+    {
+      "event_id": "nba:NBA:20261220:401910153",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-20T23:00:00+00:00",
+      "home": "Miami Heat",
+      "away": "Sacramento Kings"
+    },
+    {
+      "event_id": "nba:NBA:20261221:401910154",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-21T00:00:00+00:00",
+      "home": "Atlanta Hawks",
+      "away": "Oklahoma City Thunder"
+    },
+    {
+      "event_id": "nba:NBA:20261221:401910155",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-21T00:00:00+00:00",
+      "home": "New Orleans Pelicans",
+      "away": "San Antonio Spurs"
+    },
+    {
+      "event_id": "nba:NBA:20261221:401910156",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-21T01:00:00+00:00",
+      "home": "Boston Celtics",
+      "away": "Detroit Pistons"
+    },
+    {
+      "event_id": "nba:NBA:20261221:401910157",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-21T01:00:00+00:00",
+      "home": "Milwaukee Bucks",
+      "away": "Golden State Warriors"
+    },
+    {
+      "event_id": "nfl:NFL:20261221:401873138",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-21T01:20:00+00:00",
+      "home": "Minnesota Vikings",
+      "away": "Detroit Lions"
     }
   ]
 }
