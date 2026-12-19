@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-19
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sat 19 Dec 01:08 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sat 19 Dec 10:37 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 146 |
-| Events with fresh odds | 101 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 93 |
-| Markets evaluated | 682 |
-| Events passing all rules | 8 |
+| Events discovered | 140 |
+| Events with fresh odds | 77 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 29 |
+| Markets evaluated | 302 |
+| Events passing all rules | 4 |
 | Published today | **5** |
 | Highest estimated EV | +2.5% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| RB Leipzig v Dortmund (D1) | 1X2 H | 2.00 Betfred | 55.1% | +10.3% | +10.3% | extreme disagreement (review) |
-| Osasuna v Villarreal (SP1) | OU under 2.5 | 2.35 DraftKings | 45.7% | +7.3% | +7.3% | ok |
-| RB Leipzig v Dortmund (D1) | AH away -0.5 | 2.05 DraftKings | 52.0% | +6.7% | +6.7% | ok |
 | Celta v Ath Madrid (SP1) | 1X2 H | 4.10 Unibet | 25.9% | +6.3% | +6.3% | ok |
 | Ath Bilbao v Betis (SP1) | 1X2 H | 2.09 1xBet | 50.1% | +4.8% | +4.8% | ok |
 | Arsenal v Man United (E0) | 1X2 A | 8.10 1xBet | 12.9% | +4.4% | +4.4% | odds outside range |
-| Roma v Juventus (I1) | 1X2 A | 4.21 1xBet | 24.7% | +3.9% | +3.9% | ok |
-| Millwall v Charlton (E1) | 1X2 A | 4.60 LeoVegas | 22.5% | +3.5% | +3.5% | ok |
 | Getafe v Levante (SP1) | 1X2 D | 3.38 1xBet | 30.5% | +3.2% | +3.2% | ok |
 | Genoa v Udinese (I1) | 1X2 D | 3.31 1xBet | 31.2% | +3.1% | +3.1% | ok |
+| Alaves v Elche (SP1) | 1X2 D | 3.94 1xBet | 26.0% | +2.6% | +2.6% | EV below threshold |
+| Torino v Cagliari (I1) | 1X2 H | 2.11 1xBet | 48.5% | +2.3% | +2.3% | EV below threshold |
+| Freiburg v Stuttgart (D1) | 1X2 A | 3.75 1xBet | 27.2% | +1.9% | +1.9% | EV below threshold |
+| Freiburg v Stuttgart (D1) | 1X2 D | 4.00 Unibet | 25.4% | +1.7% | +1.7% | EV below threshold |
+| Rangers v Hearts (SC0) | 1X2 A | 5.25 Unibet | 19.3% | +1.5% | +1.5% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
