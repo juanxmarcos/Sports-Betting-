@@ -666,3 +666,7 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2026-12-19T06:10:37+00:00,2026-12-19,"[""de7207eb953491fa"", ""eaf0df3fc3461908""]",Tipico,computed_product_not_a_quote,2.754,0.336948,-0.072046
 2026-12-19T06:10:37+00:00,2026-12-19,"[""de7207eb953491fa"", ""eaf0df3fc3461908""]",Unibet,computed_product_not_a_quote,2.8688,0.336948,-0.033364
 2026-12-19T06:10:37+00:00,2026-12-19,"[""de7207eb953491fa"", ""eaf0df3fc3461908""]",William Hill,computed_product_not_a_quote,3.0275,0.336948,0.020109
+2026-12-20T06:15:15+00:00,2026-12-20,"[""416d4d9bd423d255"", ""e169889a3fd4409b""]",DraftKings,computed_product_not_a_quote,3.1071,0.329835,0.024816
+2026-12-20T06:15:15+00:00,2026-12-20,"[""416d4d9bd423d255"", ""74ff3ed0995433a6""]",DraftKings,computed_product_not_a_quote,3.2506,0.310588,0.009604
+2026-12-20T06:15:15+00:00,2026-12-20,"[""498185102f151474"", ""e169889a3fd4409b""]",DraftKings,computed_product_not_a_quote,2.7451,0.372289,0.021974
+2026-12-20T06:15:15+00:00,2026-12-20,"[""498185102f151474"", ""74ff3ed0995433a6""]",DraftKings,computed_product_not_a_quote,2.872,0.350564,0.006805

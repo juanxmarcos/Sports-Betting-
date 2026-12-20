@@ -1,15 +1,84 @@
 {
-  "generated": "2026-12-20T01:31:10+00:00",
+  "generated": "2026-12-20T06:15:18+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
-  "upcoming_events": [
+  "open_selections": [
     {
-      "event_id": "nba:NBA:20261220:401910148",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-20T02:00:00+00:00",
-      "home": "Denver Nuggets",
-      "away": "Los Angeles Lakers"
+      "rec_id": "e169889a3fd4409b",
+      "event_id": "football:D1:20261220:freiburg:stuttgart",
+      "league": "D1",
+      "kickoff_utc": "2026-12-20T14:30:00+00:00",
+      "home": "Freiburg",
+      "away": "Stuttgart",
+      "market": "OU",
+      "selection": "over",
+      "line": 2.5,
+      "odds": 1.6061,
+      "bookmaker": "consensus",
+      "final_prob": 0.6048409686898962,
+      "ev": -0.028564920187157616
     },
+    {
+      "rec_id": "498185102f151474",
+      "event_id": "nfl:NFL:20261220:401873128",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Pittsburgh Steelers",
+      "away": "Baltimore Ravens",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.7092,
+      "bookmaker": "consensus",
+      "final_prob": 0.6155154440088966,
+      "ev": 0.05203899690000613
+    },
+    {
+      "rec_id": "416d4d9bd423d255",
+      "event_id": "nfl:NFL:20261220:401873131",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "Tennessee Titans",
+      "away": "Indianapolis Colts",
+      "market": "ML",
+      "selection": "away",
+      "line": null,
+      "odds": 1.9346,
+      "bookmaker": "consensus",
+      "final_prob": 0.545325865928571,
+      "ev": 0.054987420225413475
+    },
+    {
+      "rec_id": "70cc3cbbbaa7ba4a",
+      "event_id": "nfl:NFL:20261220:401873130",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-20T18:00:00+00:00",
+      "home": "New York Giants",
+      "away": "Cleveland Browns",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": -2.5,
+      "odds": 1.8333,
+      "bookmaker": "consensus",
+      "final_prob": 0.5232290461520269,
+      "ev": -0.04076418968948903
+    },
+    {
+      "rec_id": "74ff3ed0995433a6",
+      "event_id": "nba:NBA:20261220:401910149",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-20T20:00:00+00:00",
+      "home": "Brooklyn Nets",
+      "away": "Washington Wizards",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.6803,
+      "bookmaker": "consensus",
+      "final_prob": 0.5695458507364423,
+      "ev": -0.04299210700755607
+    }
+  ],
+  "upcoming_events": [
     {
       "event_id": "football:N1:20261220:nijmegen:den-haag",
       "league": "N1",
@@ -478,6 +547,20 @@
       "kickoff_utc": "2026-12-22T01:15:00+00:00",
       "home": "Kansas City Chiefs",
       "away": "New England Patriots"
+    },
+    {
+      "event_id": "nba:NBA:20261222:401910167",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-22T03:00:00+00:00",
+      "home": "Los Angeles Lakers",
+      "away": "Indiana Pacers"
+    },
+    {
+      "event_id": "nba:NBA:20261222:401910168",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-22T03:30:00+00:00",
+      "home": "LA Clippers",
+      "away": "Denver Nuggets"
     }
   ]
 }
