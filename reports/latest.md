@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-20
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sun 20 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sun 20 Dec 10:52 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 137 |
-| Events with fresh odds | 94 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 63 |
-| Markets evaluated | 561 |
-| Events passing all rules | 6 |
+| Events discovered | 124 |
+| Events with fresh odds | 77 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 19 |
+| Markets evaluated | 334 |
+| Events passing all rules | 4 |
 | Published today | **5** |
 | Highest estimated EV | +5.5% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -173,9 +173,7 @@ Sources:
 price (1.91). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · supports] Browns' official Dec 18, 2026 injury report lists RB Quinshon Judkins and DT Mike Hall Jr. out (concussions) and WR Denzel Boston questionable (concussion) for the Dec 20 game at the Giants. ([source](https://www.clevelandbrowns.com/news/denzel-boston-questionable-for-week-15-against-the-giants-injury-report), 2026-12-20T14:03:27+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -189,11 +187,36 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| RAAL La Louviere v Beveren (B1) | 1X2 D | 3.53 1xBet | 31.3% | +10.5% | +10.5% | ok |
+| Dundee v St Mirren (SC0) | 1X2 D | 3.60 Pinnacle | 29.5% | +6.1% | +6.1% | ok |
+| Falkirk v Dundee United (SC0) | 1X2 A | 2.55 Unibet | 40.9% | +4.2% | +4.2% | extreme disagreement (review) |
+| Ath Bilbao v Betis (SP1) | 1X2 H | 2.02 1xBet | 51.2% | +3.5% | +3.5% | ok |
+| Everton v Sunderland (E0) | 1X2 H | 1.94 1xBet | 53.3% | +3.4% | +3.4% | ok |
+| Celtic v Motherwell (SC0) | 1X2 H | 1.29 888sport | 79.9% | +3.1% | +3.1% | odds outside range |
+| Chelsea v Aston Villa (E0) | 1X2 A | 3.60 1xBet | 28.5% | +2.5% | +2.5% | EV below threshold |
+| Kilmarnock v Rangers (SC0) | 1X2 A | 1.32 Unibet | 77.6% | +2.4% | +2.4% | EV below threshold |
+| Fulham v Brighton (E0) | 1X2 A | 2.08 1xBet | 48.8% | +1.5% | +1.5% | EV below threshold |
+| Aston Villa v Leeds (E0) | 1X2 D | 3.58 1xBet | 28.2% | +1.1% | +1.1% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
 
-No national-team fixtures in the next 48h.
+1 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
+trained on 50097 internationals; 0 with multi-bookmaker odds).
+The model's gaps against bookmakers are **monitoring signals, not selections**: no free historical international
+odds exist to validate the model against the market, so it has weight 0. Real (paper) international selections
+appear in *Ranked selections* only when The Odds API supplies 3+ bookmakers and a price beats the sharp
+de-vigged consensus under the standard rules.
+
+| Kick-off | Competition | Match | Model H/D/A | Book H/D/A (no-vig) | Largest model–book gap |
+|---|---|---|---|---|---|
+| Sun 27 Dec 10:00 EST | International Friendly | Saudi Arabia v Qatar | 56/27/17 | — |  |
+
+⚠ bias = the model is backing an underdog against a heavy bookmaker favourite (>70%). Out of sample the model
+is underconfident on heavy favourites, so these gaps are most likely model error, not value.
+
+
+
 
 ## Track record (paper, fixed 1-unit stakes)
 
