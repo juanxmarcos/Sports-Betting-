@@ -1,4 +1,4 @@
-# Parlay candidates (shadow) — 2026-12-19 10:37 New York
+# Parlay candidates (shadow) — 2026-12-19 20:29 New York
 
 Developer-only. **Nothing here is published.** Prices are computed products of single-market quotes (`computed_product_not_a_quote`), not bookmaker combined quotes. Method `parlay-fullslate-shadow-v1`; no network request, no API credit.
 
@@ -6,19 +6,16 @@ Developer-only. **Nothing here is published.** Prices are computed products of s
 
 | Measure | Stage-1 (published picks) | Full-slate engine |
 |---|---|---|
-| Legs considered today | 0 picks | 20 events |
+| Legs considered today | 0 picks | 1 events |
 | Usable legs | 0 | 0 (candidate legs 0, events with a leg 0) |
 | Combinations checked | 0 | 0 (bounded; truncated: False) |
 | Passed leg/combination screens | 0 | 0 |
 
 | Sport | Events today | Fresh prices | Stored model prob | Events with candidate legs |
 |---|---|---|---|---|
-| nba | 4 | 4 | 4 | 0 |
-| nfl | 2 | 2 | 2 | 0 |
-| soccer | 13 | 13 | 13 | 0 |
-| tennis | 1 | 0 | 0 | 0 |
+| nba | 1 | 1 | 1 | 0 |
 
-Excluded: {"event: no fresh result-market prices": 1, "event: too few independent bookmakers": 19, "leg: no bookmaker at or above fair value": 0}
+Excluded: {"event: model and market disagree strongly": 1, "leg: no bookmaker at or above fair value": 0}
 
 | Legs | Combinations evaluated | Kept (positive computed EV, beam-capped) |
 |---|---|---|
@@ -28,7 +25,7 @@ Excluded: {"event: no fresh result-market prices": 1, "event: too few independen
 | 5 | 0 | 0 |
 | 6 | 0 | 0 |
 
-The Odds API (read from job log, not called here): last run 2026-12-19T15:39:09+00:00, spent 0, remaining 217.
+The Odds API (read from job log, not called here): last run 2026-12-20T01:30:48+00:00, spent 10, remaining 207.
 
 ## 2. Shadow shortlist (not shown on the homepage)
 
@@ -36,8 +33,8 @@ The Odds API (read from job log, not called here): last run 2026-12-19T15:39:09+
 
 ## 3. Shadow settlement (`ledger/parlay_candidates_shadow.csv`, read-only from final scores)
 
-- Rows: 34; won 7, lost 25, void 0, open 2; expected wins among settled (product of fair probs): 7.638
-- By legs: {"2": {"won": 6, "lost": 18, "void": 0, "open": 2}, "3": {"won": 1, "lost": 3, "void": 0, "open": 0}, "4": {"won": 0, "lost": 2, "void": 0, "open": 0}, "5": {"won": 0, "lost": 2, "void": 0, "open": 0}}
+- Rows: 34; won 8, lost 26, void 0, open 0; expected wins among settled (product of fair probs): 8.383
+- By legs: {"2": {"won": 7, "lost": 19, "void": 0, "open": 0}, "3": {"won": 1, "lost": 3, "void": 0, "open": 0}, "4": {"won": 0, "lost": 2, "void": 0, "open": 0}, "5": {"won": 0, "lost": 2, "void": 0, "open": 0}}
 - Far too small for any conclusion; walk-forward multi-leg validation is follow-up work (issue #35, PR B).
 
 ## 4. Why not 3–5 recommended parlays today
