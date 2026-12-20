@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-20
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sun 20 Dec 01:13 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sun 20 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -173,7 +173,9 @@ Sources:
 price (1.91). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · supports] Browns' official Dec 18, 2026 injury report lists RB Quinshon Judkins and DT Mike Hall Jr. out (concussions) and WR Denzel Boston questionable (concussion) for the Dec 20 game at the Giants. ([source](https://www.clevelandbrowns.com/news/denzel-boston-questionable-for-week-15-against-the-giants-injury-report), 2026-12-20T14:03:27+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +189,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| RAAL La Louviere v Beveren (B1) | 1X2 D | 3.53 1xBet | 31.3% | +10.5% | +10.5% | ok |
-| Dundee v St Mirren (SC0) | 1X2 D | 3.60 Pinnacle | 29.5% | +6.1% | +6.1% | ok |
-| Nijmegen v Den Haag (N1) | 1X2 A | 6.75 Unibet | 15.6% | +5.5% | +5.5% | odds outside range |
-| Genoa v Udinese (I1) | 1X2 D | 3.31 1xBet | 31.6% | +4.6% | +4.6% | ok |
-| Falkirk v Dundee United (SC0) | 1X2 A | 2.55 Unibet | 40.9% | +4.2% | +4.2% | extreme disagreement (review) |
-| Celtic v Motherwell (SC0) | 1X2 H | 1.29 888sport | 80.4% | +3.7% | +3.7% | odds outside range |
-| Ath Bilbao v Betis (SP1) | 1X2 H | 2.02 1xBet | 51.2% | +3.5% | +3.5% | ok |
-| Everton v Sunderland (E0) | 1X2 H | 1.94 1xBet | 53.3% | +3.4% | +3.4% | ok |
-| Alaves v Elche (SP1) | 1X2 D | 3.94 1xBet | 26.2% | +3.2% | +3.2% | ok |
-| Vallecano v Malaga (SP1) | 1X2 H | 1.60 1xBet | 64.2% | +2.7% | +2.7% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
