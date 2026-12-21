@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-21T14:02:38+00:00",
+  "generated": "2026-12-21T20:00:31+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,13 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:P1:20261221:rio-ave:benfica",
-      "league": "P1",
-      "kickoff_utc": "2026-12-21T18:45:00+00:00",
-      "home": "Rio Ave",
-      "away": "Benfica"
-    },
     {
       "event_id": "football:E0:20261221:chelsea:aston-villa",
       "league": "E0",

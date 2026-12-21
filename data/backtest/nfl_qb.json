@@ -2,17 +2,17 @@
   "tune": {
     "n": 798,
     "base": 0.62812,
-    "with_qb_change": 0.62641,
-    "qb_change_points_coef": -3.81
+    "with_qb_change": 0.62615,
+    "qb_change_points_coef": -3.83
   },
   "test": {
-    "n": 1074,
-    "base": 0.63574,
-    "with_qb_change": 0.63644,
-    "qb_change_points_coef": -2.6,
+    "n": 1075,
+    "base": 0.6358,
+    "with_qb_change": 0.63652,
+    "qb_change_points_coef": -2.1,
     "diff_ci95": [
-      -0.0036,
-      0.00489
+      -0.00317,
+      0.00474
     ]
   },
   "adopt": false

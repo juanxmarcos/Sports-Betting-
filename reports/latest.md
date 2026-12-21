@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-21
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 21 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 21 Dec 14:58 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 114 |
-| Events with fresh odds | 70 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 57 |
-| Markets evaluated | 462 |
-| Events passing all rules | 8 |
+| Events discovered | 113 |
+| Events with fresh odds | 69 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 67 |
+| Markets evaluated | 549 |
+| Events passing all rules | 5 |
 | Published today | **5** |
 | Highest estimated EV | -4.3% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -190,6 +190,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Gent v Antwerp (B1) | 1X2 D | 4.10 Tipico | 26.0% | +6.8% | +6.8% | ok |
+| Sp Lisbon v Estoril (P1) | 1X2 A | 17.50 Betfair Exchange | 6.2% | +3.9% | +3.9% | odds outside range |
+| Genk v Lommel SK (B1) | 1X2 D | 5.70 Tipico | 18.2% | +3.8% | +3.8% | ok |
+| Chelsea v Aston Villa (E0) | 1X2 D | 4.00 Coolbet | 25.8% | +3.1% | +3.1% | ok |
+| Standard v St. Gilloise (B1) | 1X2 H | 6.00 Tipico | 17.1% | +2.9% | +2.9% | EV below threshold |
+| Tottenham v Bournemouth (E0) | 1X2 D | 3.80 Unibet | 27.0% | +2.8% | +2.8% | EV below threshold |
+| Hull v Liverpool (E0) | 1X2 A | 1.61 GTbets | 63.8% | +2.7% | +2.7% | EV below threshold |
+| Aston Villa v Leeds (E0) | 1X2 D | 3.60 Unibet | 28.5% | +2.5% | +2.5% | EV below threshold |
+| Cardiff v Millwall (E1) | 1X2 A | 3.30 LeoVegas | 30.9% | +2.0% | +2.0% | EV below threshold |
+| Everton v Sunderland (E0) | 1X2 D | 3.67 1xBet | 27.8% | +2.0% | +2.0% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
