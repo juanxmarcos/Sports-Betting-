@@ -1,15 +1,84 @@
 {
-  "generated": "2026-12-21T01:38:39+00:00",
+  "generated": "2026-12-21T07:14:56+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
-  "upcoming_events": [
+  "open_selections": [
     {
-      "event_id": "nba:NBA:20261221:401910158",
+      "rec_id": "b0a004a5d61b7325",
+      "event_id": "nba:NBA:20261222:401910161",
       "league": "NBA",
-      "kickoff_utc": "2026-12-21T03:00:00+00:00",
-      "home": "LA Clippers",
-      "away": "Indiana Pacers"
+      "kickoff_utc": "2026-12-22T00:00:00+00:00",
+      "home": "Orlando Magic",
+      "away": "Sacramento Kings",
+      "market": "SPREAD",
+      "selection": "away",
+      "line": -11.5,
+      "odds": 1.8547,
+      "bookmaker": "consensus",
+      "final_prob": 0.5162507389912225,
+      "ev": -0.04250975439297955
     },
+    {
+      "rec_id": "fa18c41ac62ca1df",
+      "event_id": "nba:NBA:20261222:401910159",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-22T00:00:00+00:00",
+      "home": "Charlotte Hornets",
+      "away": "Philadelphia 76ers",
+      "market": "TOTAL",
+      "selection": "over",
+      "line": 212.5,
+      "odds": 1.8696,
+      "bookmaker": "consensus",
+      "final_prob": 0.510406178793912,
+      "ev": -0.045744608126902064
+    },
+    {
+      "rec_id": "6fe1d5ff8d2ddd28",
+      "event_id": "nba:NBA:20261222:401910160",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-22T00:00:00+00:00",
+      "home": "Cleveland Cavaliers",
+      "away": "New York Knicks",
+      "market": "SPREAD",
+      "selection": "away",
+      "line": -2.5,
+      "odds": 1.8772,
+      "bookmaker": "consensus",
+      "final_prob": 0.5092825998442648,
+      "ev": -0.04397470357234612
+    },
+    {
+      "rec_id": "780ba5c5a1bfd30a",
+      "event_id": "nba:NBA:20261222:401910163",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-22T00:30:00+00:00",
+      "home": "Miami Heat",
+      "away": "Chicago Bulls",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": -7.5,
+      "odds": 1.8696,
+      "bookmaker": "consensus",
+      "final_prob": 0.5116044544982731,
+      "ev": -0.04350431187002868
+    },
+    {
+      "rec_id": "f93ff9decf1042b1",
+      "event_id": "nba:NBA:20261222:401910167",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-22T03:00:00+00:00",
+      "home": "Los Angeles Lakers",
+      "away": "Indiana Pacers",
+      "market": "SPREAD",
+      "selection": "away",
+      "line": -10.5,
+      "odds": 1.8547,
+      "bookmaker": "consensus",
+      "final_prob": 0.5150349303168843,
+      "ev": -0.044764714741274636
+    }
+  ],
+  "upcoming_events": [
     {
       "event_id": "football:P1:20261221:rio-ave:benfica",
       "league": "P1",
@@ -142,6 +211,13 @@
       "kickoff_utc": "2026-12-23T01:00:00+00:00",
       "home": "Oklahoma City Thunder",
       "away": "Detroit Pistons"
+    },
+    {
+      "event_id": "nba:NBA:20261223:401910171",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-23T03:30:00+00:00",
+      "home": "Golden State Warriors",
+      "away": "Dallas Mavericks"
     }
   ]
 }
