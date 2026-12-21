@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-21
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 21 Dec 02:13 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 21 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -49,7 +49,10 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.94). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · supports] Yahoo Sports preview dated 2026-12-21 lists Orlando's Paolo Banchero (ankle), Franz Wagner (ankle), Jonathan Isaac (knee), Izaiyah Nelson (ankle) and Noah Penda (hamstring) as out vs Sacramento on 2026-12-21. ([source](https://sports.yahoo.com/nba/articles/bane-magic-host-acuff-kings-070247788.html), 2026-12-21T14:03:40+00:00)
+- [verified_fact · injury · against] Yahoo Sports preview dated 2026-12-21 lists Kings forward Keegan Murray as day-to-day (ankle) for the 2026-12-21 game at Orlando; Ben Simmons is out for the season (Achilles). ([source](https://sports.yahoo.com/nba/articles/bane-magic-host-acuff-kings-070247788.html), 2026-12-21T14:03:40+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +190,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Club Brugge v Charleroi (B1) | 1X2 A | 6.94 1xBet | 15.8% | +9.8% | +9.8% | odds outside range |
-| Mechelen v Waregem (B1) | 1X2 D | 3.49 Pinnacle | 31.3% | +9.2% | +9.2% | ok |
-| Oud-Heverlee Leuven v Westerlo (B1) | 1X2 A | 3.51 Pinnacle | 30.8% | +8.0% | +8.0% | ok |
-| Aston Villa v Leeds (E0) | 1X2 D | 3.65 Unibet | 28.4% | +3.5% | +3.5% | ok |
-| Hearts v Hibernian (SC0) | 1X2 A | 5.60 Unibet | 18.4% | +2.9% | +2.9% | EV below threshold |
-| Man United v Nott'm Forest (E0) | 1X2 A | 3.50 Unibet | 29.3% | +2.4% | +2.4% | EV below threshold |
-| Standard v St. Gilloise (B1) | 1X2 H | 6.00 Tipico | 17.0% | +1.8% | +1.8% | EV below threshold |
-| Hull v Liverpool (E0) | 1X2 A | 1.61 1xBet | 63.2% | +1.8% | +1.8% | EV below threshold |
-| Ipswich v Brentford (E0) | 1X2 A | 1.81 Unibet | 56.2% | +1.7% | +1.7% | EV below threshold |
-| Tottenham v Bournemouth (E0) | 1X2 D | 3.75 Unibet | 27.0% | +1.4% | +1.4% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
