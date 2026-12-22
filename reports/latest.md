@@ -1,19 +1,19 @@
 # Sports Betting Doyen — Daily Report, 2026-12-22
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 22 Dec 12:42 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 22 Dec 14:31 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 107 |
-| Events with fresh odds | 67 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 62 |
-| Markets evaluated | 465 |
-| Events passing all rules | 8 |
-| Published today | **4** |
+| Events discovered | 109 |
+| Events with fresh odds | 68 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 64 |
+| Markets evaluated | 530 |
+| Events passing all rules | 3 |
+| Published today | **5** |
 | Highest estimated EV | -3.5% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
@@ -57,7 +57,38 @@ model rates this outcome 0.6 pp above the de-vigged consensus.
 Sources: 
 
 
-### 2. Washington Wizards +1.5 — Washington Wizards v Toronto Raptors
+### 2. Over 3.5 goals — Sp Lisbon v Estoril
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — P1 |
+| Kick-off | Tue 22 Dec 15:45 EST |
+| Market / selection | OU — **Over 3.5 goals** |
+| Best price | **1.80** @ consensus |
+| Model probability (raw) | 54.4% |
+| Market no-vig probability | 52.2% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 52.8% |
+| Fair odds | 1.89 |
+| Expected value | **-5.0%** (pessimistic -5.0%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Tue 22 Dec 14:32 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.80) exceeds the estimated fair
+price (1.89). The
+model rates this outcome 2.2 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 3. Washington Wizards +1.5 — Washington Wizards v Toronto Raptors
 
 | Field | Value |
 |---|---|
@@ -88,7 +119,7 @@ comes mainly from the price being out of line with the consensus of other bookma
 Sources: 
 
 
-### 3. Under 228 points — Golden State Warriors v Dallas Mavericks
+### 4. Under 228 points — Golden State Warriors v Dallas Mavericks
 
 | Field | Value |
 |---|---|
@@ -119,7 +150,7 @@ model rates this outcome 0.0 pp above the de-vigged consensus.
 Sources: 
 
 
-### 4. Under 2.5 goals — Sp Braga v Academico Viseu
+### 5. Under 2.5 goals — Sp Braga v Academico Viseu
 
 | Field | Value |
 |---|---|
@@ -156,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Gent v Antwerp (B1) | 1X2 D | 4.10 Tipico | 26.0% | +6.8% | +6.8% | ok |
-| Genk v Lommel SK (B1) | 1X2 D | 5.70 Tipico | 18.2% | +3.8% | +3.8% | ok |
+| Gil Vicente v Arouca (P1) | 1X2 D | 3.37 Pinnacle | 31.4% | +5.8% | +5.8% | ok |
 | Kilmarnock v Rangers (SC0) | 1X2 H | 7.50 DraftKings | 13.8% | +3.6% | +3.6% | odds outside range |
-| Standard v St. Gilloise (B1) | 1X2 H | 6.00 Tipico | 17.1% | +2.9% | +2.9% | EV below threshold |
 | Tottenham v Bournemouth (E0) | 1X2 D | 3.80 Unibet | 27.0% | +2.8% | +2.8% | EV below threshold |
 | Hull v Liverpool (E0) | 1X2 A | 1.61 GTbets | 63.8% | +2.7% | +2.7% | EV below threshold |
 | Aston Villa v Leeds (E0) | 1X2 D | 3.60 Unibet | 28.5% | +2.5% | +2.5% | EV below threshold |
 | Cardiff v Millwall (E1) | 1X2 A | 3.30 LeoVegas | 30.9% | +2.0% | +2.0% | EV below threshold |
 | Everton v Sunderland (E0) | 1X2 D | 3.67 1xBet | 27.8% | +2.0% | +2.0% | EV below threshold |
-| Porto v Nacional (P1) | 1X2 H | 1.12 Pinnacle | 91.0% | +1.9% | +1.9% | odds outside range |
+| Man United v Nott'm Forest (E0) | 1X2 H | 2.23 1xBet | 45.6% | +1.6% | +1.6% | EV below threshold |
+| Ipswich v Brentford (E0) | 1X2 A | 1.80 GTbets | 56.3% | +1.3% | +1.3% | EV below threshold |
+| Coventry v Chelsea (E0) | 1X2 A | 1.72 1xBet | 58.8% | +1.2% | +1.2% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

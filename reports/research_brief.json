@@ -1,21 +1,21 @@
 {
-  "generated": "2026-12-22T17:44:31+00:00",
+  "generated": "2026-12-22T19:33:52+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
-      "rec_id": "074048e1269f2a85",
-      "event_id": "football:P1:20261222:sp-braga:academico-viseu",
+      "rec_id": "f0dde3808449dde2",
+      "event_id": "football:P1:20261222:sp-lisbon:estoril",
       "league": "P1",
-      "kickoff_utc": "2026-12-22T18:45:00+00:00",
-      "home": "Sp Braga",
-      "away": "Academico Viseu",
+      "kickoff_utc": "2026-12-22T20:45:00+00:00",
+      "home": "Sp Lisbon",
+      "away": "Estoril",
       "market": "OU",
-      "selection": "under",
-      "line": 2.5,
-      "odds": 2.2,
+      "selection": "over",
+      "line": 3.5,
+      "odds": 1.8,
       "bookmaker": "consensus",
-      "final_prob": 0.43457060590742075,
-      "ev": -0.043944667003674276
+      "final_prob": 0.5278455903866561,
+      "ev": -0.049877937304018904
     },
     {
       "rec_id": "eeb34fce46000794",
@@ -64,13 +64,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:P1:20261222:sp-braga:academico-viseu",
-      "league": "P1",
-      "kickoff_utc": "2026-12-22T18:45:00+00:00",
-      "home": "Sp Braga",
-      "away": "Academico Viseu"
-    },
     {
       "event_id": "football:P1:20261222:sp-lisbon:estoril",
       "league": "P1",
