@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-22
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 22 Dec 02:30 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 22 Dec 12:42 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -10,7 +10,7 @@ All times America/New_York. Generated Tue 22 Dec 02:30 EST. Model `dc-0.1`.*
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
 | Events discovered | 107 |
 | Events with fresh odds | 67 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 65 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 62 |
 | Markets evaluated | 465 |
 | Events passing all rules | 8 |
 | Published today | **4** |
@@ -158,14 +158,14 @@ Sources:
 |---|---|---|---|---|---|---|
 | Gent v Antwerp (B1) | 1X2 D | 4.10 Tipico | 26.0% | +6.8% | +6.8% | ok |
 | Genk v Lommel SK (B1) | 1X2 D | 5.70 Tipico | 18.2% | +3.8% | +3.8% | ok |
+| Kilmarnock v Rangers (SC0) | 1X2 H | 7.50 DraftKings | 13.8% | +3.6% | +3.6% | odds outside range |
 | Standard v St. Gilloise (B1) | 1X2 H | 6.00 Tipico | 17.1% | +2.9% | +2.9% | EV below threshold |
 | Tottenham v Bournemouth (E0) | 1X2 D | 3.80 Unibet | 27.0% | +2.8% | +2.8% | EV below threshold |
 | Hull v Liverpool (E0) | 1X2 A | 1.61 GTbets | 63.8% | +2.7% | +2.7% | EV below threshold |
 | Aston Villa v Leeds (E0) | 1X2 D | 3.60 Unibet | 28.5% | +2.5% | +2.5% | EV below threshold |
-| Porto v Nacional (P1) | 1X2 H | 1.12 Pinnacle | 91.4% | +2.4% | +2.4% | odds outside range |
 | Cardiff v Millwall (E1) | 1X2 A | 3.30 LeoVegas | 30.9% | +2.0% | +2.0% | EV below threshold |
 | Everton v Sunderland (E0) | 1X2 D | 3.67 1xBet | 27.8% | +2.0% | +2.0% | EV below threshold |
-| Man United v Nott'm Forest (E0) | 1X2 H | 2.23 1xBet | 45.6% | +1.6% | +1.6% | EV below threshold |
+| Porto v Nacional (P1) | 1X2 H | 1.12 Pinnacle | 91.0% | +1.9% | +1.9% | odds outside range |
 
 
 ## International fixtures — model monitoring (not recommendations)
