@@ -1,7 +1,68 @@
 {
-  "generated": "2026-12-22T03:36:46+00:00",
+  "generated": "2026-12-22T07:31:52+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "074048e1269f2a85",
+      "event_id": "football:P1:20261222:sp-braga:academico-viseu",
+      "league": "P1",
+      "kickoff_utc": "2026-12-22T18:45:00+00:00",
+      "home": "Sp Braga",
+      "away": "Academico Viseu",
+      "market": "OU",
+      "selection": "under",
+      "line": 2.5,
+      "odds": 2.2,
+      "bookmaker": "consensus",
+      "final_prob": 0.43457060590742075,
+      "ev": -0.043944667003674276
+    },
+    {
+      "rec_id": "eeb34fce46000794",
+      "event_id": "nba:NBA:20261223:401910169",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-23T00:00:00+00:00",
+      "home": "Washington Wizards",
+      "away": "Toronto Raptors",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": 1.5,
+      "odds": 1.77,
+      "bookmaker": "consensus",
+      "final_prob": 0.5244366711989664,
+      "ev": -0.07174709197782947
+    },
+    {
+      "rec_id": "5bc0bfcdffa3063a",
+      "event_id": "nba:NBA:20261223:401910170",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-23T01:00:00+00:00",
+      "home": "Oklahoma City Thunder",
+      "away": "Detroit Pistons",
+      "market": "ML",
+      "selection": "home",
+      "line": null,
+      "odds": 1.72,
+      "bookmaker": "consensus",
+      "final_prob": 0.5607790968160781,
+      "ev": -0.035459953476345785
+    },
+    {
+      "rec_id": "eaf2160da9859d6a",
+      "event_id": "nba:NBA:20261223:401910171",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-23T03:30:00+00:00",
+      "home": "Golden State Warriors",
+      "away": "Dallas Mavericks",
+      "market": "TOTAL",
+      "selection": "under",
+      "line": 228.0,
+      "odds": 1.83,
+      "bookmaker": "consensus",
+      "final_prob": 0.5237490427139142,
+      "ev": -0.041539251833537016
+    }
+  ],
   "upcoming_events": [
     {
       "event_id": "football:P1:20261222:sp-braga:academico-viseu",
