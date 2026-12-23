@@ -1,52 +1,7 @@
 {
-  "generated": "2026-12-22T19:33:52+00:00",
+  "generated": "2026-12-23T03:00:41+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "f0dde3808449dde2",
-      "event_id": "football:P1:20261222:sp-lisbon:estoril",
-      "league": "P1",
-      "kickoff_utc": "2026-12-22T20:45:00+00:00",
-      "home": "Sp Lisbon",
-      "away": "Estoril",
-      "market": "OU",
-      "selection": "over",
-      "line": 3.5,
-      "odds": 1.8,
-      "bookmaker": "consensus",
-      "final_prob": 0.5278455903866561,
-      "ev": -0.049877937304018904
-    },
-    {
-      "rec_id": "eeb34fce46000794",
-      "event_id": "nba:NBA:20261223:401910169",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-23T00:00:00+00:00",
-      "home": "Washington Wizards",
-      "away": "Toronto Raptors",
-      "market": "SPREAD",
-      "selection": "home",
-      "line": 1.5,
-      "odds": 1.77,
-      "bookmaker": "consensus",
-      "final_prob": 0.5244366711989664,
-      "ev": -0.07174709197782947
-    },
-    {
-      "rec_id": "5bc0bfcdffa3063a",
-      "event_id": "nba:NBA:20261223:401910170",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-23T01:00:00+00:00",
-      "home": "Oklahoma City Thunder",
-      "away": "Detroit Pistons",
-      "market": "ML",
-      "selection": "home",
-      "line": null,
-      "odds": 1.72,
-      "bookmaker": "consensus",
-      "final_prob": 0.5607790968160781,
-      "ev": -0.035459953476345785
-    },
     {
       "rec_id": "eaf2160da9859d6a",
       "event_id": "nba:NBA:20261223:401910171",
@@ -64,27 +19,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:P1:20261222:sp-lisbon:estoril",
-      "league": "P1",
-      "kickoff_utc": "2026-12-22T20:45:00+00:00",
-      "home": "Sp Lisbon",
-      "away": "Estoril"
-    },
-    {
-      "event_id": "nba:NBA:20261223:401910169",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-23T00:00:00+00:00",
-      "home": "Washington Wizards",
-      "away": "Toronto Raptors"
-    },
-    {
-      "event_id": "nba:NBA:20261223:401910170",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-23T01:00:00+00:00",
-      "home": "Oklahoma City Thunder",
-      "away": "Detroit Pistons"
-    },
     {
       "event_id": "nba:NBA:20261223:401910171",
       "league": "NBA",
@@ -196,6 +130,13 @@
       "kickoff_utc": "2026-12-24T03:30:00+00:00",
       "home": "LA Clippers",
       "away": "Golden State Warriors"
+    },
+    {
+      "event_id": "nfl:NFL:20261225:401873140",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans"
     }
   ]
 }
