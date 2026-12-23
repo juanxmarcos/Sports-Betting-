@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-23
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Wed 23 Dec 12:36 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 23 Dec 14:13 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -10,9 +10,9 @@ All times America/New_York. Generated Wed 23 Dec 12:36 EST. Model `dc-0.1`.*
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
 | Events discovered | 127 |
 | Events with fresh odds | 91 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 67 |
-| Markets evaluated | 543 |
-| Events passing all rules | 1 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 82 |
+| Markets evaluated | 691 |
+| Events passing all rules | 2 |
 | Published today | **5** |
 | Highest estimated EV | +1.7% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Genk v Lommel SK (B1) | 1X2 A | 7.80 1xBet | 16.8% | +30.8% | +30.8% | odds outside range |
 | Gil Vicente v Arouca (P1) | 1X2 D | 3.37 Pinnacle | 31.4% | +5.8% | +5.8% | ok |
 | Everton v Sunderland (E0) | 1X2 D | 3.67 1xBet | 28.0% | +2.7% | +2.7% | EV below threshold |
 | Man United v Nott'm Forest (E0) | 1X2 H | 2.20 1xBet | 46.5% | +2.4% | +2.4% | EV below threshold |
 | Hull v Liverpool (E0) | 1X2 D | 4.72 1xBet | 21.5% | +1.5% | +1.5% | EV below threshold |
+| Middlesbrough v Bolton (E1) | 1X2 H | 1.28 GTbets | 79.1% | +1.2% | +1.2% | odds outside range |
 | Newcastle v Man City (E0) | 1X2 A | 1.92 1xBet | 52.7% | +1.2% | +1.2% | EV below threshold |
+| West Brom v Preston (E1) | 1X2 H | 1.49 LeoVegas | 67.8% | +1.0% | +1.0% | EV below threshold |
 | Ipswich v Brentford (E0) | 1X2 A | 1.77 1xBet | 57.0% | +0.9% | +0.9% | EV below threshold |
 | Tottenham v Bournemouth (E0) | 1X2 A | 3.31 GTbets | 30.5% | +0.8% | +0.8% | EV below threshold |
 | Aston Villa v Leeds (E0) | 1X2 D | 3.57 1xBet | 28.2% | +0.8% | +0.8% | EV below threshold |
-| Middlesbrough v Bolton (E1) | 1X2 H | 1.28 GTbets | 78.7% | +0.7% | +0.7% | odds outside range |
 
 
 ## International fixtures — model monitoring (not recommendations)

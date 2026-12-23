@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23T17:36:06+00:00",
+ "generated": "2026-12-23T19:13:23+00:00",
  "date": "2026-12-23",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -20,15 +20,17 @@
    "nba": {
     "events": 15,
     "fresh_prices": 15,
-    "stored_model": 15
+    "stored_model": 15,
+    "events_with_candidate_legs": 12
    }
   },
-  "candidate_legs": 0,
-  "events_with_candidate_legs": 0,
-  "pool_legs": 0,
+  "candidate_legs": 19,
+  "events_with_candidate_legs": 12,
+  "pool_legs": 1,
   "excluded": {
-   "event: too few independent bookmakers": 15,
-   "leg: no bookmaker at or above fair value": 0
+   "event: model and market disagree strongly": 2,
+   "event: probability outside research band": 1,
+   "leg: no bookmaker at or above fair value": 11
   }
  },
  "search": {
@@ -60,9 +62,9 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-23T17:37:47+00:00",
-  "credits_spent_last_run": 0,
-  "credits_remaining": "151"
+  "at": "2026-12-23T19:14:34+00:00",
+  "credits_spent_last_run": 8,
+  "credits_remaining": "143"
  },
  "ledger_rows_added": 0,
  "shadow_settlement": {
@@ -101,7 +103,7 @@
  },
  "why_not_3_to_5": [
   "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
-  "Only 0 leg(s) are at or above fair value at any bookmaker.",
+  "Only 1 leg(s) are at or above fair value at any bookmaker.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]
