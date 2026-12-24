@@ -1,29 +1,24 @@
 {
-  "generated": "2026-12-24T02:58:53+00:00",
+  "generated": "2026-12-24T07:24:07+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "49fa67a8cc175dab",
+      "event_id": "nfl:NFL:20261225:401873140",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-25T01:15:00+00:00",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": 7.5,
+      "odds": 1.81,
+      "bookmaker": "consensus",
+      "final_prob": 0.529384368258824,
+      "ev": -0.04181429345152865
+    }
+  ],
   "upcoming_events": [
-    {
-      "event_id": "nba:NBA:20261224:401910184",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-24T03:00:00+00:00",
-      "home": "Los Angeles Lakers",
-      "away": "Denver Nuggets"
-    },
-    {
-      "event_id": "nba:NBA:20261224:401910185",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-24T03:00:00+00:00",
-      "home": "Sacramento Kings",
-      "away": "Dallas Mavericks"
-    },
-    {
-      "event_id": "nba:NBA:20261224:401910186",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-24T03:30:00+00:00",
-      "home": "LA Clippers",
-      "away": "Golden State Warriors"
-    },
     {
       "event_id": "nfl:NFL:20261225:401873140",
       "league": "NFL",
@@ -79,6 +74,13 @@
       "kickoff_utc": "2026-12-26T01:15:00+00:00",
       "home": "Seattle Seahawks",
       "away": "Los Angeles Rams"
+    },
+    {
+      "event_id": "nba:NBA:20261226:401909101",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-26T03:30:00+00:00",
+      "home": "Golden State Warriors",
+      "away": "Denver Nuggets"
     }
   ]
 }
