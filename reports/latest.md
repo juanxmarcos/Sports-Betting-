@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-24
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 24 Dec 02:22 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 24 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -49,7 +49,11 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.89). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · lineup · against] Per the Eagles' official Dec. 23, 2026 injury report, QB Joe Milton (ankle) is out and Tanner McKee was announced as the Eagles' starting QB for the Dec. 24 game vs Houston (Cole Payton is the backup). ([source](https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve), 2026-12-24T14:03:42+00:00)
+- [verified_fact · injury · against] Per the Eagles' official Dec. 23, 2026 injury report, RB Saquon Barkley (neck), CB Riq Woolen (quad) and DT Byron Young (pectoral) are out for the Dec. 24 game vs Houston, and DT Jalen Carter (neck, did not practice) is questionable. ([source](https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve), 2026-12-24T14:03:43+00:00)
+- [verified_fact · injury · supports] Houston's practice reports through Tue. Dec. 22, 2026 show LB Henry To'oTo'o, G Ed Ingram and DT Tommy Togiai did not practice ahead of the Dec. 24 game at Philadelphia; QB C.J. Stroud and most key defenders (Anderson, Hunter, Stingley) practiced fully Tuesday. ([source](https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve), 2026-12-24T14:03:43+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -63,16 +67,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Genk v Lommel SK (B1) | 1X2 A | 7.80 1xBet | 14.1% | +10.3% | +10.3% | odds outside range |
-| Hull v Liverpool (E0) | 1X2 H | 6.50 Unibet | 16.0% | +4.1% | +4.1% | odds outside range |
-| Hull v Liverpool (E0) | 1X2 D | 4.80 Unibet | 21.6% | +3.7% | +3.7% | ok |
-| Coventry v Chelsea (E0) | 1X2 D | 4.70 Unibet | 22.0% | +3.4% | +3.4% | ok |
-| Gent v Antwerp (B1) | 1X2 A | 4.80 Unibet | 21.5% | +3.0% | +3.0% | ok |
-| Tottenham v Brighton (E0) | 1X2 H | 2.73 1xBet | 37.4% | +2.2% | +2.2% | EV below threshold |
-| Tottenham v Bournemouth (E0) | 1X2 D | 3.75 Unibet | 27.2% | +2.1% | +2.1% | EV below threshold |
-| Ipswich v Brentford (E0) | 1X2 A | 1.77 1xBet | 57.6% | +2.0% | +2.0% | EV below threshold |
-| Coventry v Brentford (E0) | 1X2 H | 4.26 1xBet | 23.9% | +2.0% | +2.0% | EV below threshold |
-| Man United v Sunderland (E0) | 1X2 D | 4.30 Tipico | 23.6% | +1.7% | +1.7% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
