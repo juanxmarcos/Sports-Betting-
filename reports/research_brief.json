@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24T14:02:55+00:00",
+  "generated": "2026-12-24T17:29:34+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -109,6 +109,146 @@
       "kickoff_utc": "2026-12-26T12:30:00+00:00",
       "home": "Club Brugge",
       "away": "Charleroi"
+    },
+    {
+      "event_id": "football:E0:20261226:everton:sunderland",
+      "league": "E0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Everton",
+      "away": "Sunderland"
+    },
+    {
+      "event_id": "football:E0:20261226:fulham:brighton",
+      "league": "E0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Fulham",
+      "away": "Brighton"
+    },
+    {
+      "event_id": "football:E0:20261226:ipswich:brentford",
+      "league": "E0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Ipswich",
+      "away": "Brentford"
+    },
+    {
+      "event_id": "football:E0:20261226:tottenham:bournemouth",
+      "league": "E0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Tottenham",
+      "away": "Bournemouth"
+    },
+    {
+      "event_id": "football:E1:20261226:blackburn:birmingham",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Blackburn",
+      "away": "Birmingham"
+    },
+    {
+      "event_id": "football:E1:20261226:cardiff:millwall",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Cardiff",
+      "away": "Millwall"
+    },
+    {
+      "event_id": "football:E1:20261226:charlton:southampton",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Charlton",
+      "away": "Southampton"
+    },
+    {
+      "event_id": "football:E1:20261226:lincoln:west-brom",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Lincoln",
+      "away": "West Brom"
+    },
+    {
+      "event_id": "football:E1:20261226:portsmouth:watford",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Portsmouth",
+      "away": "Watford"
+    },
+    {
+      "event_id": "football:E1:20261226:preston:derby",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Preston",
+      "away": "Derby"
+    },
+    {
+      "event_id": "football:E1:20261226:qpr:bristol-city",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "QPR",
+      "away": "Bristol City"
+    },
+    {
+      "event_id": "football:E1:20261226:stoke:wrexham",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Stoke",
+      "away": "Wrexham"
+    },
+    {
+      "event_id": "football:E1:20261226:west-ham:norwich",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "West Ham",
+      "away": "Norwich"
+    },
+    {
+      "event_id": "football:E1:20261226:wolves:swansea",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Wolves",
+      "away": "Swansea"
+    },
+    {
+      "event_id": "football:B1:20261226:kortrijk:cercle-brugge",
+      "league": "B1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Kortrijk",
+      "away": "Cercle Brugge"
+    },
+    {
+      "event_id": "football:SC0:20261226:celtic:motherwell",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Celtic",
+      "away": "Motherwell"
+    },
+    {
+      "event_id": "football:SC0:20261226:dundee:st-mirren",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Dundee",
+      "away": "St Mirren"
+    },
+    {
+      "event_id": "football:SC0:20261226:falkirk:dundee-united",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Falkirk",
+      "away": "Dundee United"
+    },
+    {
+      "event_id": "football:SC0:20261226:st-johnstone:aberdeen",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "St Johnstone",
+      "away": "Aberdeen"
+    },
+    {
+      "event_id": "football:B1:20261226:oud-heverlee-leuven:westerlo",
+      "league": "B1",
+      "kickoff_utc": "2026-12-26T17:15:00+00:00",
+      "home": "Oud-Heverlee Leuven",
+      "away": "Westerlo"
     }
   ]
 }

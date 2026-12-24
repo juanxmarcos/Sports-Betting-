@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-24
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 24 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 24 Dec 12:27 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -10,8 +10,8 @@ All times America/New_York. Generated Thu 24 Dec 09:03 EST. Model `dc-0.1`.*
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
 | Events discovered | 132 |
 | Events with fresh odds | 90 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 82 |
-| Markets evaluated | 479 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 87 |
+| Markets evaluated | 619 |
 | Events passing all rules | 4 |
 | Published today | **1** |
 | Highest estimated EV | -4.2% |
@@ -49,11 +49,7 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.89). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · lineup · against] Per the Eagles' official Dec. 23, 2026 injury report, QB Joe Milton (ankle) is out and Tanner McKee was announced as the Eagles' starting QB for the Dec. 24 game vs Houston (Cole Payton is the backup). ([source](https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve), 2026-12-24T14:03:42+00:00)
-- [verified_fact · injury · against] Per the Eagles' official Dec. 23, 2026 injury report, RB Saquon Barkley (neck), CB Riq Woolen (quad) and DT Byron Young (pectoral) are out for the Dec. 24 game vs Houston, and DT Jalen Carter (neck, did not practice) is questionable. ([source](https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve), 2026-12-24T14:03:43+00:00)
-- [verified_fact · injury · supports] Houston's practice reports through Tue. Dec. 22, 2026 show LB Henry To'oTo'o, G Ed Ingram and DT Tommy Togiai did not practice ahead of the Dec. 24 game at Philadelphia; QB C.J. Stroud and most key defenders (Anderson, Hunter, Stingley) practiced fully Tuesday. ([source](https://www.philadelphiaeagles.com/news/texans-vs-eagles-injury-report-2026-week-16-christmas-eve), 2026-12-24T14:03:43+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -67,6 +63,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Coventry v Chelsea (E0) | 1X2 D | 4.70 Unibet | 22.0% | +3.4% | +3.4% | ok |
+| Hull v Liverpool (E0) | 1X2 H | 6.50 Unibet | 15.9% | +3.3% | +3.3% | odds outside range |
+| Gent v Antwerp (B1) | 1X2 A | 4.80 Unibet | 21.5% | +3.0% | +3.0% | ok |
+| Hull v Liverpool (E0) | 1X2 D | 4.80 Unibet | 21.5% | +3.0% | +3.0% | ok |
+| Tottenham v Bournemouth (E0) | 1X2 D | 3.75 Unibet | 27.3% | +2.2% | +2.2% | EV below threshold |
+| Tottenham v Brighton (E0) | 1X2 H | 2.73 1xBet | 37.4% | +2.2% | +2.2% | EV below threshold |
+| Ipswich v Brentford (E0) | 1X2 A | 1.77 1xBet | 57.6% | +2.0% | +2.0% | EV below threshold |
+| Lincoln v West Brom (E1) | 1X2 D | 3.55 LeoVegas | 28.7% | +2.0% | +2.0% | EV below threshold |
+| Coventry v Brentford (E0) | 1X2 H | 4.26 1xBet | 23.9% | +2.0% | +2.0% | EV below threshold |
+| Aston Villa v Leeds (E0) | 1X2 H | 2.31 1xBet | 44.1% | +1.8% | +1.8% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

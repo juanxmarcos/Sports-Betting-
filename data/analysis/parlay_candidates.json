@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-24T07:22:14+00:00",
+ "generated": "2026-12-24T17:27:52+00:00",
  "date": "2026-12-24",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -20,15 +20,15 @@
    "nfl": {
     "events": 1,
     "fresh_prices": 1,
-    "stored_model": 1,
-    "events_with_candidate_legs": 1
+    "stored_model": 1
    }
   },
-  "candidate_legs": 1,
-  "events_with_candidate_legs": 1,
+  "candidate_legs": 0,
+  "events_with_candidate_legs": 0,
   "pool_legs": 0,
   "excluded": {
-   "leg: no bookmaker at or above fair value": 1
+   "event: too few independent bookmakers": 1,
+   "leg: no bookmaker at or above fair value": 0
   }
  },
  "search": {
@@ -54,14 +54,14 @@
  "candidates_found": 0,
  "shortlist": [],
  "baseline_straight_picks": {
-  "straight_picks_seen": 1,
-  "usable_legs_today": 1,
+  "straight_picks_seen": 0,
+  "usable_legs_today": 0,
   "combinations_checked": 0,
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-24T07:23:49+00:00",
-  "credits_spent_last_run": 7,
+  "at": "2026-12-24T17:29:10+00:00",
+  "credits_spent_last_run": 0,
   "credits_remaining": "134"
  },
  "ledger_rows_added": 0,
