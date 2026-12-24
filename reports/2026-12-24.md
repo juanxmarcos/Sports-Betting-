@@ -1,17 +1,17 @@
 # Sports Betting Doyen — Daily Report, 2026-12-24
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 24 Dec 12:27 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 24 Dec 14:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 132 |
+| Events discovered | 133 |
 | Events with fresh odds | 90 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 87 |
-| Markets evaluated | 619 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 88 |
+| Markets evaluated | 669 |
 | Events passing all rules | 4 |
 | Published today | **1** |
 | Highest estimated EV | -4.2% |
@@ -65,14 +65,14 @@ Sources:
 |---|---|---|---|---|---|---|
 | Coventry v Chelsea (E0) | 1X2 D | 4.70 Unibet | 22.0% | +3.4% | +3.4% | ok |
 | Hull v Liverpool (E0) | 1X2 H | 6.50 Unibet | 15.9% | +3.3% | +3.3% | odds outside range |
-| Gent v Antwerp (B1) | 1X2 A | 4.80 Unibet | 21.5% | +3.0% | +3.0% | ok |
 | Hull v Liverpool (E0) | 1X2 D | 4.80 Unibet | 21.5% | +3.0% | +3.0% | ok |
 | Tottenham v Bournemouth (E0) | 1X2 D | 3.75 Unibet | 27.3% | +2.2% | +2.2% | EV below threshold |
 | Tottenham v Brighton (E0) | 1X2 H | 2.73 1xBet | 37.4% | +2.2% | +2.2% | EV below threshold |
 | Ipswich v Brentford (E0) | 1X2 A | 1.77 1xBet | 57.6% | +2.0% | +2.0% | EV below threshold |
-| Lincoln v West Brom (E1) | 1X2 D | 3.55 LeoVegas | 28.7% | +2.0% | +2.0% | EV below threshold |
 | Coventry v Brentford (E0) | 1X2 H | 4.26 1xBet | 23.9% | +2.0% | +2.0% | EV below threshold |
+| Charlton v Southampton (E1) | 1X2 H | 4.10 LeoVegas | 24.9% | +2.0% | +2.0% | EV below threshold |
 | Aston Villa v Leeds (E0) | 1X2 H | 2.31 1xBet | 44.1% | +1.8% | +1.8% | EV below threshold |
+| Man United v Sunderland (E0) | 1X2 D | 4.30 Tipico | 23.6% | +1.7% | +1.7% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
