@@ -1,7 +1,83 @@
 {
-  "generated": "2026-12-25T02:49:56+00:00",
+  "generated": "2026-12-25T07:40:24+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "f50c3ec6c2f571ef",
+      "event_id": "nba:NBA:20261225:401909097",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-25T17:00:00+00:00",
+      "home": "New York Knicks",
+      "away": "San Antonio Spurs",
+      "market": "TOTAL",
+      "selection": "under",
+      "line": 213.5,
+      "odds": 1.91,
+      "bookmaker": "consensus",
+      "final_prob": 0.5203964245119862,
+      "ev": -0.006042829182106413
+    },
+    {
+      "rec_id": "49764f862f81db42",
+      "event_id": "nfl:NFL:20261225:401873141",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-25T18:00:00+00:00",
+      "home": "Chicago Bears",
+      "away": "Green Bay Packers",
+      "market": "SPREAD",
+      "selection": "away",
+      "line": -3.5,
+      "odds": 1.795,
+      "bookmaker": "consensus",
+      "final_prob": 0.5336877134097522,
+      "ev": -0.04203055442949488
+    },
+    {
+      "rec_id": "80401934df814c99",
+      "event_id": "nfl:NFL:20261225:401873142",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-25T21:30:00+00:00",
+      "home": "Denver Broncos",
+      "away": "Buffalo Bills",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": 3.5,
+      "odds": 1.77,
+      "bookmaker": "consensus",
+      "final_prob": 0.5335520789060845,
+      "ev": -0.055612820336230495
+    },
+    {
+      "rec_id": "cc9b03383872e0bd",
+      "event_id": "nba:NBA:20261225:401909099",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-25T22:00:00+00:00",
+      "home": "Los Angeles Lakers",
+      "away": "Philadelphia 76ers",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": 1.5,
+      "odds": 1.795,
+      "bookmaker": "consensus",
+      "final_prob": 0.5261250457582493,
+      "ev": -0.05560554286394259
+    },
+    {
+      "rec_id": "19ad08cbb97e418d",
+      "event_id": "nba:NBA:20261226:401909100",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-26T01:00:00+00:00",
+      "home": "Minnesota Timberwolves",
+      "away": "Oklahoma City Thunder",
+      "market": "TOTAL",
+      "selection": "over",
+      "line": 222.5,
+      "odds": 1.8,
+      "bookmaker": "consensus",
+      "final_prob": 0.5152443167440949,
+      "ev": -0.07256022986062916
+    }
+  ],
   "upcoming_events": [
     {
       "event_id": "nba:NBA:20261225:401909097",
@@ -324,6 +400,13 @@
       "kickoff_utc": "2026-12-27T01:00:00+00:00",
       "home": "Dallas Mavericks",
       "away": "Phoenix Suns"
+    },
+    {
+      "event_id": "nba:NBA:20261227:401910194",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-27T03:30:00+00:00",
+      "home": "LA Clippers",
+      "away": "Memphis Grizzlies"
     }
   ]
 }
