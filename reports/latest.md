@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-25
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 25 Dec 02:38 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Fri 25 Dec 12:24 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 141 |
-| Events with fresh odds | 90 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 88 |
-| Markets evaluated | 613 |
-| Events passing all rules | 3 |
+| Events discovered | 151 |
+| Events with fresh odds | 89 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 53 |
+| Markets evaluated | 399 |
+| Events passing all rules | 1 |
 | Published today | **5** |
 | Highest estimated EV | -0.6% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Aston Villa v Leeds (E0) | 1X2 H | 2.31 1xBet | 45.1% | +4.2% | +4.2% | ok |
-| Club Brugge v Charleroi (B1) | 1X2 H | 1.42 Bwin | 73.1% | +3.8% | +3.8% | ok |
 | Coventry v Brentford (E0) | 1X2 H | 4.26 1xBet | 24.1% | +2.8% | +2.8% | EV below threshold |
 | Crystal Palace v Arsenal (E0) | 1X2 A | 1.48 1xBet | 69.2% | +2.4% | +2.4% | EV below threshold |
 | Tottenham v Brighton (E0) | 1X2 H | 2.73 1xBet | 37.4% | +2.2% | +2.2% | EV below threshold |
-| Fulham v Brighton (E0) | 1X2 A | 1.97 1xBet | 51.6% | +1.6% | +1.6% | EV below threshold |
 | Aston Villa v Liverpool (E0) | 1X2 D | 4.10 Unibet | 24.8% | +1.5% | +1.5% | EV below threshold |
 | Middlesbrough v Bolton (E1) | 1X2 H | 1.28 GTbets | 79.2% | +1.4% | +1.4% | odds outside range |
-| Celtic v Motherwell (SC0) | 1X2 H | 1.22 Bwin | 83.0% | +1.2% | +1.2% | odds outside range |
 | Coventry v Chelsea (E0) | 1X2 D | 4.60 Unibet | 22.0% | +1.2% | +1.2% | EV below threshold |
+| Mechelen v Waregem (B1) | 1X2 H | 3.10 Tipico | 32.6% | +1.1% | +1.1% | EV below threshold |
+| Ipswich v Chelsea (E0) | 1X2 A | 1.76 1xBet | 57.3% | +0.8% | +0.8% | EV below threshold |
+| Coventry v Chelsea (E0) | 1X2 A | 1.72 1xBet | 58.6% | +0.8% | +0.8% | EV below threshold |
+| Newcastle v Nott'm Forest (E0) | 1X2 D | 3.80 Unibet | 26.5% | +0.7% | +0.7% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

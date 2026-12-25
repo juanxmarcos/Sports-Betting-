@@ -1,22 +1,7 @@
 {
-  "generated": "2026-12-25T07:40:24+00:00",
+  "generated": "2026-12-25T17:25:58+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "f50c3ec6c2f571ef",
-      "event_id": "nba:NBA:20261225:401909097",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-25T17:00:00+00:00",
-      "home": "New York Knicks",
-      "away": "San Antonio Spurs",
-      "market": "TOTAL",
-      "selection": "under",
-      "line": 213.5,
-      "odds": 1.91,
-      "bookmaker": "consensus",
-      "final_prob": 0.5203964245119862,
-      "ev": -0.006042829182106413
-    },
     {
       "rec_id": "49764f862f81db42",
       "event_id": "nfl:NFL:20261225:401873141",
@@ -79,13 +64,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "nba:NBA:20261225:401909097",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-25T17:00:00+00:00",
-      "home": "New York Knicks",
-      "away": "San Antonio Spurs"
-    },
     {
       "event_id": "nfl:NFL:20261225:401873141",
       "league": "NFL",
@@ -407,6 +385,55 @@
       "kickoff_utc": "2026-12-27T03:30:00+00:00",
       "home": "LA Clippers",
       "away": "Memphis Grizzlies"
+    },
+    {
+      "event_id": "football:SC0:20261227:hearts:hibernian",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-27T12:00:00+00:00",
+      "home": "Hearts",
+      "away": "Hibernian"
+    },
+    {
+      "event_id": "football:B1:20261227:anderlecht:st-truiden",
+      "league": "B1",
+      "kickoff_utc": "2026-12-27T12:30:00+00:00",
+      "home": "Anderlecht",
+      "away": "St Truiden"
+    },
+    {
+      "event_id": "football:E0:20261227:coventry:chelsea",
+      "league": "E0",
+      "kickoff_utc": "2026-12-27T14:00:00+00:00",
+      "home": "Coventry",
+      "away": "Chelsea"
+    },
+    {
+      "event_id": "football:B1:20261227:genk:lommel-sk",
+      "league": "B1",
+      "kickoff_utc": "2026-12-27T15:00:00+00:00",
+      "home": "Genk",
+      "away": "Lommel SK"
+    },
+    {
+      "event_id": "football:INT:fifa.friendly:20261227:401931475",
+      "league": "INT:fifa.friendly",
+      "kickoff_utc": "2026-12-27T15:00:00+00:00",
+      "home": "Saudi Arabia",
+      "away": "Qatar"
+    },
+    {
+      "event_id": "football:P1:20261227:santa-clara:estrela",
+      "league": "P1",
+      "kickoff_utc": "2026-12-27T15:30:00+00:00",
+      "home": "Santa Clara",
+      "away": "Estrela"
+    },
+    {
+      "event_id": "football:E0:20261227:man-united:nott-m-forest",
+      "league": "E0",
+      "kickoff_utc": "2026-12-27T16:30:00+00:00",
+      "home": "Man United",
+      "away": "Nott'm Forest"
     }
   ]
 }
