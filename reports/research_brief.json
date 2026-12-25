@@ -1,22 +1,7 @@
 {
-  "generated": "2026-12-25T17:25:58+00:00",
+  "generated": "2026-12-25T19:48:02+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "49764f862f81db42",
-      "event_id": "nfl:NFL:20261225:401873141",
-      "league": "NFL",
-      "kickoff_utc": "2026-12-25T18:00:00+00:00",
-      "home": "Chicago Bears",
-      "away": "Green Bay Packers",
-      "market": "SPREAD",
-      "selection": "away",
-      "line": -3.5,
-      "odds": 1.795,
-      "bookmaker": "consensus",
-      "final_prob": 0.5336877134097522,
-      "ev": -0.04203055442949488
-    },
     {
       "rec_id": "80401934df814c99",
       "event_id": "nfl:NFL:20261225:401873142",
@@ -64,20 +49,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "nfl:NFL:20261225:401873141",
-      "league": "NFL",
-      "kickoff_utc": "2026-12-25T18:00:00+00:00",
-      "home": "Chicago Bears",
-      "away": "Green Bay Packers"
-    },
-    {
-      "event_id": "nba:NBA:20261225:401909098",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-25T19:30:00+00:00",
-      "home": "Boston Celtics",
-      "away": "Miami Heat"
-    },
     {
       "event_id": "nfl:NFL:20261225:401873142",
       "league": "NFL",
@@ -434,6 +405,69 @@
       "kickoff_utc": "2026-12-27T16:30:00+00:00",
       "home": "Man United",
       "away": "Nott'm Forest"
+    },
+    {
+      "event_id": "football:B1:20261227:gent:antwerp",
+      "league": "B1",
+      "kickoff_utc": "2026-12-27T17:30:00+00:00",
+      "home": "Gent",
+      "away": "Antwerp"
+    },
+    {
+      "event_id": "nfl:NFL:20261227:401873146",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home": "Atlanta Falcons",
+      "away": "Tampa Bay Buccaneers"
+    },
+    {
+      "event_id": "nfl:NFL:20261227:401873150",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home": "Miami Dolphins",
+      "away": "Los Angeles Chargers"
+    },
+    {
+      "event_id": "nfl:NFL:20261227:401873148",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home": "New Orleans Saints",
+      "away": "Arizona Cardinals"
+    },
+    {
+      "event_id": "nfl:NFL:20261227:401873151",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home": "New York Jets",
+      "away": "New England Patriots"
+    },
+    {
+      "event_id": "nfl:NFL:20261227:401873144",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home": "Pittsburgh Steelers",
+      "away": "Carolina Panthers"
+    },
+    {
+      "event_id": "nfl:NFL:20261227:401873149",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-27T18:00:00+00:00",
+      "home": "Baltimore Ravens",
+      "away": "Cleveland Browns"
+    },
+    {
+      "event_id": "football:B1:20261227:mechelen:waregem",
+      "league": "B1",
+      "kickoff_utc": "2026-12-27T18:15:00+00:00",
+      "home": "Mechelen",
+      "away": "Waregem"
+    },
+    {
+      "event_id": "football:E0:20261227:crystal-palace:arsenal",
+      "league": "E0",
+      "kickoff_utc": "2026-12-27T19:00:00+00:00",
+      "home": "Crystal Palace",
+      "away": "Arsenal"
     }
   ]
 }
