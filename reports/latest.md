@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-26
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sat 26 Dec 02:13 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sat 26 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -80,7 +80,10 @@ Sources:
 price (1.60). The
 model rates this outcome 6.5 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · suspension · against] Sports Mole preview (24 Dec 2026) says Brentford goalkeeper Caoimhin Kelleher is suspended after his red card vs Newcastle and Brentford are also without Collins, Hickey, Henry, Wilson and Schuster (injured) for the 26 Dec 2026 game at Ipswich. ([source](https://sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html), 2026-12-26T14:03:12+00:00)
+- [verified_fact · injury · supports] Sports Mole preview (24 Dec 2026) lists Ipswich's Palacios (hamstring) and Furlong (knee) as out, with Davis and Philogene doubts, for the 26 Dec 2026 home game vs Brentford. ([source](https://sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html), 2026-12-26T14:03:12+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -111,7 +114,10 @@ Sources:
 price (1.70). The
 model rates this outcome 6.1 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · supports] Sports Mole preview (24 Dec 2026) rules out Sunderland's Brobbey, Xhaka, Talbi, Alderete and Browne at Everton on 26 Dec 2026, with Le Fee, Isidor, Rigg, Ballard and Mundle fitness checks; fewer attackers may favour the under. ([source](https://sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html), 2026-12-26T14:03:12+00:00)
+- [verified_fact · suspension · neutral] Sports Mole preview (24 Dec 2026) says Everton's James Garner is suspended and Christian Norgaard is out (Achilles) vs Sunderland on 26 Dec 2026. ([source](https://sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html), 2026-12-26T14:03:12+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -173,7 +179,9 @@ Sources:
 price (1.75). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · neutral] Sports Mole preview (updated 25 Dec 2026) lists Kilmarnock's Joe Hugill out (ankle) and Rangers' Dan Neil (collarbone), Daisuke Yokota (groin) and Youssef Chermiti (knee) out for the 26 Dec 2026 game at Rugby Park. ([source](https://sportsmole.co.uk/football/kilmarnock/preview/kilmarnock-vs-rangers-prediction-team-news-lineups_611779.html), 2026-12-26T14:03:13+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +195,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Aston Villa v Liverpool (E0) | 1X2 D | 4.20 Unibet | 24.9% | +4.5% | +4.5% | ok |
-| Rangers v Dundee (SC0) | 1X2 A | 20.00 Betsson | 5.2% | +3.4% | +3.4% | odds outside range |
-| Coventry v Brentford (E0) | 1X2 H | 4.26 1xBet | 24.1% | +2.8% | +2.8% | EV below threshold |
-| Stoke v Wrexham (E1) | 1X2 D | 3.25 LeoVegas | 31.5% | +2.2% | +2.2% | EV below threshold |
-| Crystal Palace v Arsenal (E0) | 1X2 A | 1.46 GTbets | 69.9% | +2.0% | +2.0% | EV below threshold |
-| Crystal Palace v Arsenal (E0) | 1X2 H | 9.00 Unibet | 11.3% | +1.8% | +1.8% | odds outside range |
-| Preston v Derby (E1) | 1X2 A | 2.85 LeoVegas | 35.5% | +1.1% | +1.1% | EV below threshold |
-| Ipswich v Chelsea (E0) | 1X2 A | 1.73 Unibet | 58.4% | +1.1% | +1.1% | EV below threshold |
-| Hull v Liverpool (E0) | 1X2 A | 1.54 1xBet | 65.6% | +1.1% | +1.1% | EV below threshold |
-| Aston Villa v Liverpool (E0) | 1X2 A | 2.47 1xBet | 40.9% | +0.9% | +0.9% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
