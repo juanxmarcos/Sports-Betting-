@@ -1,15 +1,84 @@
 {
-  "generated": "2026-12-26T02:42:27+00:00",
+  "generated": "2026-12-26T07:14:59+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
-  "upcoming_events": [
+  "open_selections": [
     {
-      "event_id": "nba:NBA:20261226:401909101",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-26T03:30:00+00:00",
-      "home": "Golden State Warriors",
-      "away": "Denver Nuggets"
+      "rec_id": "c280dca5d8840c71",
+      "event_id": "football:E0:20261226:ipswich:brentford",
+      "league": "E0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Ipswich",
+      "away": "Brentford",
+      "market": "1X2",
+      "selection": "A",
+      "line": null,
+      "odds": 1.6897,
+      "bookmaker": "consensus",
+      "final_prob": 0.6248154532401555,
+      "ev": 0.055750671339890756
     },
+    {
+      "rec_id": "d104f146e83fad04",
+      "event_id": "football:E0:20261226:everton:sunderland",
+      "league": "E0",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Everton",
+      "away": "Sunderland",
+      "market": "OU",
+      "selection": "under",
+      "line": 2.5,
+      "odds": 1.6667,
+      "bookmaker": "consensus",
+      "final_prob": 0.589949753804844,
+      "ev": -0.016730745333466412
+    },
+    {
+      "rec_id": "9c5d65ccb0f02f9b",
+      "event_id": "football:E1:20261226:lincoln:west-brom",
+      "league": "E1",
+      "kickoff_utc": "2026-12-26T15:00:00+00:00",
+      "home": "Lincoln",
+      "away": "West Brom",
+      "market": "OU",
+      "selection": "under",
+      "line": 2.5,
+      "odds": 1.625,
+      "bookmaker": "consensus",
+      "final_prob": 0.5899152708867835,
+      "ev": -0.04138768480897681
+    },
+    {
+      "rec_id": "0388fee3bc52149d",
+      "event_id": "football:SC0:20261226:kilmarnock:rangers",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-26T17:45:00+00:00",
+      "home": "Kilmarnock",
+      "away": "Rangers",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.6452,
+      "bookmaker": "consensus",
+      "final_prob": 0.5708142463307773,
+      "ev": -0.06089640193660528
+    },
+    {
+      "rec_id": "7e91b608267fa7bf",
+      "event_id": "nba:NBA:20261227:401910192",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-27T01:00:00+00:00",
+      "home": "Chicago Bulls",
+      "away": "Detroit Pistons",
+      "market": "ML",
+      "selection": "away",
+      "line": null,
+      "odds": 1.625,
+      "bookmaker": "consensus",
+      "final_prob": 0.6397500327916001,
+      "ev": 0.039593803286350315
+    }
+  ],
+  "upcoming_events": [
     {
       "event_id": "football:E0:20261226:aston-villa:leeds",
       "league": "E0",

@@ -1,47 +1,202 @@
-# Sports Betting Doyen — Daily Report, 2026-12-25
+# Sports Betting Doyen — Daily Report, 2026-12-26
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 25 Dec 21:40 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sat 26 Dec 02:13 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 153 |
-| Events with fresh odds | 80 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 67 |
-| Markets evaluated | 439 |
-| Events passing all rules | 4 |
-| Published today | **0** |
-| Highest estimated EV | — |
+| Events discovered | 152 |
+| Events with fresh odds | 100 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 92 |
+| Markets evaluated | 507 |
+| Events passing all rules | 1 |
+| Published today | **5** |
+| Highest estimated EV | +5.6% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
 
 
 
-## No qualifying opportunities today
+## Ranked selections
 
-Nothing passed the selection rules (minimum EV 3%, positive EV at
-the pessimistic 10th-percentile probability, at least 3 bookmakers, odds
-1.3–6.0, at least 12 matches per team, fresh odds).
-No pick is better than a weak pick.
+Ranking: by **pessimistic EV** (EV computed with the 10th-percentile model probability from
+parameter uncertainty), so that thinly estimated edges rank below robust ones.
+
+
+### 1. Detroit Pistons to win — Chicago Bulls v Detroit Pistons
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Sat 26 Dec 20:00 EST |
+| Market / selection | ML — **Detroit Pistons to win** |
+| Best price | **1.62** @ consensus |
+| Model probability (raw) | 64.0% |
+| Market no-vig probability | 59.7% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 64.0% |
+| Fair odds | 1.56 |
+| Expected value | **+4.0%** (pessimistic +4.0%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Sat 26 Dec 02:14 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.62) exceeds the estimated fair
+price (1.56). The
+model rates this outcome 4.3 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 2. Brentford to win — Ipswich v Brentford
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E0 |
+| Kick-off | Sat 26 Dec 10:00 EST |
+| Market / selection | 1X2 — **Brentford to win** |
+| Best price | **1.69** @ consensus |
+| Model probability (raw) | 64.0% |
+| Market no-vig probability | 57.5% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 62.5% |
+| Fair odds | 1.60 |
+| Expected value | **+5.6%** (pessimistic +5.6%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Sat 26 Dec 02:14 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.69) exceeds the estimated fair
+price (1.60). The
+model rates this outcome 6.5 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 3. Under 2.5 goals — Everton v Sunderland
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E0 |
+| Kick-off | Sat 26 Dec 10:00 EST |
+| Market / selection | OU — **Under 2.5 goals** |
+| Best price | **1.67** @ consensus |
+| Model probability (raw) | 63.6% |
+| Market no-vig probability | 57.5% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 59.0% |
+| Fair odds | 1.70 |
+| Expected value | **-1.7%** (pessimistic -1.7%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Sat 26 Dec 02:13 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.67) exceeds the estimated fair
+price (1.70). The
+model rates this outcome 6.1 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 4. Under 2.5 goals — Lincoln v West Brom
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E1 |
+| Kick-off | Sat 26 Dec 10:00 EST |
+| Market / selection | OU — **Under 2.5 goals** |
+| Best price | **1.62** @ consensus |
+| Model probability (raw) | 59.6% |
+| Market no-vig probability | 58.8% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 59.0% |
+| Fair odds | 1.70 |
+| Expected value | **-4.1%** (pessimistic -4.1%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Sat 26 Dec 02:13 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.62) exceeds the estimated fair
+price (1.70). The
+model rates this outcome 0.7 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 5. Under 3.5 goals — Kilmarnock v Rangers
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — SC0 |
+| Kick-off | Sat 26 Dec 12:45 EST |
+| Market / selection | OU — **Under 3.5 goals** |
+| Best price | **1.65** @ consensus |
+| Model probability (raw) | 56.1% |
+| Market no-vig probability | 57.4% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 57.1% |
+| Fair odds | 1.75 |
+| Expected value | **-6.1%** (pessimistic -6.1%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Sat 26 Dec 02:13 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.65) exceeds the estimated fair
+price (1.75). The edge
+comes mainly from the price being out of line with the consensus of other bookmakers.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
 
 
 ## Closest candidates (transparency)
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Everton v Sunderland (E0) | 1X2 A | 4.80 Unibet | 21.9% | +5.3% | +5.3% | ok |
 | Aston Villa v Liverpool (E0) | 1X2 D | 4.20 Unibet | 24.9% | +4.5% | +4.5% | ok |
-| Fulham v Brighton (E0) | 1X2 A | 1.97 1xBet | 52.5% | +3.4% | +3.4% | ok |
+| Rangers v Dundee (SC0) | 1X2 A | 20.00 Betsson | 5.2% | +3.4% | +3.4% | odds outside range |
 | Coventry v Brentford (E0) | 1X2 H | 4.26 1xBet | 24.1% | +2.8% | +2.8% | EV below threshold |
+| Stoke v Wrexham (E1) | 1X2 D | 3.25 LeoVegas | 31.5% | +2.2% | +2.2% | EV below threshold |
 | Crystal Palace v Arsenal (E0) | 1X2 A | 1.46 GTbets | 69.9% | +2.0% | +2.0% | EV below threshold |
 | Crystal Palace v Arsenal (E0) | 1X2 H | 9.00 Unibet | 11.3% | +1.8% | +1.8% | odds outside range |
+| Preston v Derby (E1) | 1X2 A | 2.85 LeoVegas | 35.5% | +1.1% | +1.1% | EV below threshold |
 | Ipswich v Chelsea (E0) | 1X2 A | 1.73 Unibet | 58.4% | +1.1% | +1.1% | EV below threshold |
 | Hull v Liverpool (E0) | 1X2 A | 1.54 1xBet | 65.6% | +1.1% | +1.1% | EV below threshold |
 | Aston Villa v Liverpool (E0) | 1X2 A | 2.47 1xBet | 40.9% | +0.9% | +0.9% | EV below threshold |
-| Ipswich v Brentford (E0) | 1X2 D | 4.40 Winamax | 22.9% | +0.8% | +0.8% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -65,8 +220,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 209 · W 95 / L 112 / P 2 ·
-profit -25.28u · yield -12.1%
-(95% CI -25.4% to +2.1%) ·
+Settled 210 · W 95 / L 113 / P 2 ·
+profit -26.28u · yield -12.5%
+(95% CI -26.1% to +1.1%) ·
 avg CLV -2.1% · max drawdown 30.43u.
-*Only 209 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 210 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
