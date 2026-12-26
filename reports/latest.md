@@ -1,17 +1,17 @@
 # Sports Betting Doyen — Daily Report, 2026-12-26
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sat 26 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sat 26 Dec 11:40 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 152 |
-| Events with fresh odds | 100 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 92 |
-| Markets evaluated | 507 |
+| Events discovered | 146 |
+| Events with fresh odds | 83 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 60 |
+| Markets evaluated | 370 |
 | Events passing all rules | 1 |
 | Published today | **5** |
 | Highest estimated EV | +5.6% |
@@ -80,10 +80,7 @@ Sources:
 price (1.60). The
 model rates this outcome 6.5 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · suspension · against] Sports Mole preview (24 Dec 2026) says Brentford goalkeeper Caoimhin Kelleher is suspended after his red card vs Newcastle and Brentford are also without Collins, Hickey, Henry, Wilson and Schuster (injured) for the 26 Dec 2026 game at Ipswich. ([source](https://sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html), 2026-12-26T14:03:12+00:00)
-- [verified_fact · injury · supports] Sports Mole preview (24 Dec 2026) lists Ipswich's Palacios (hamstring) and Furlong (knee) as out, with Davis and Philogene doubts, for the 26 Dec 2026 home game vs Brentford. ([source](https://sportsmole.co.uk/football/ipswich-town/preview/ipswich-vs-brentford-prediction-team-news-lineups_611724.html), 2026-12-26T14:03:12+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -114,10 +111,7 @@ Sources:
 price (1.70). The
 model rates this outcome 6.1 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · supports] Sports Mole preview (24 Dec 2026) rules out Sunderland's Brobbey, Xhaka, Talbi, Alderete and Browne at Everton on 26 Dec 2026, with Le Fee, Isidor, Rigg, Ballard and Mundle fitness checks; fewer attackers may favour the under. ([source](https://sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html), 2026-12-26T14:03:12+00:00)
-- [verified_fact · suspension · neutral] Sports Mole preview (24 Dec 2026) says Everton's James Garner is suspended and Christian Norgaard is out (Achilles) vs Sunderland on 26 Dec 2026. ([source](https://sportsmole.co.uk/football/everton/relegation-battle/preview/everton-vs-sunderland-prediction-team-news-lineups_611715.html), 2026-12-26T14:03:12+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -179,9 +173,7 @@ Sources:
 price (1.75). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** 
-- [verified_fact · injury · neutral] Sports Mole preview (updated 25 Dec 2026) lists Kilmarnock's Joe Hugill out (ankle) and Rangers' Dan Neil (collarbone), Daisuke Yokota (groin) and Youssef Chermiti (knee) out for the 26 Dec 2026 game at Rugby Park. ([source](https://sportsmole.co.uk/football/kilmarnock/preview/kilmarnock-vs-rangers-prediction-team-news-lineups_611779.html), 2026-12-26T14:03:13+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -195,11 +187,21 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Aston Villa v Liverpool (E0) | 1X2 D | 4.20 Unibet | 24.9% | +4.5% | +4.5% | ok |
+| Rangers v Dundee (SC0) | 1X2 A | 20.00 Betsson | 5.2% | +3.4% | +3.4% | odds outside range |
+| Coventry v Brentford (E0) | 1X2 H | 4.26 1xBet | 24.1% | +2.8% | +2.8% | EV below threshold |
+| Ipswich v Chelsea (E0) | 1X2 A | 1.73 Unibet | 58.4% | +1.1% | +1.1% | EV below threshold |
+| Aston Villa v Liverpool (E0) | 1X2 A | 2.47 1xBet | 40.9% | +0.9% | +0.9% | EV below threshold |
+| Middlesbrough v Bolton (E1) | 1X2 H | 1.28 GTbets | 78.8% | +0.8% | +0.8% | odds outside range |
+| Newcastle v Nott'm Forest (E0) | 1X2 D | 3.80 Unibet | 26.5% | +0.7% | +0.7% | EV below threshold |
+| Newcastle v Nott'm Forest (E0) | 1X2 H | 2.24 1xBet | 45.0% | +0.7% | +0.7% | EV below threshold |
+| Fulham v Arsenal (E0) | 1X2 A | 1.64 Unibet | 61.4% | +0.7% | +0.7% | EV below threshold |
+| Everton v Man City (E0) | 1X2 D | 4.37 1xBet | 23.0% | +0.6% | +0.6% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
 
-1 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
+2 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
 trained on 50097 internationals; 0 with multi-bookmaker odds).
 The model's gaps against bookmakers are **monitoring signals, not selections**: no free historical international
 odds exist to validate the model against the market, so it has weight 0. Real (paper) international selections
@@ -209,6 +211,7 @@ de-vigged consensus under the standard rules.
 | Kick-off | Competition | Match | Model H/D/A | Book H/D/A (no-vig) | Largest model–book gap |
 |---|---|---|---|---|---|
 | Sun 27 Dec 10:00 EST | International Friendly | Saudi Arabia v Qatar | 56/27/17 | — |  |
+| Sat 02 Jan 10:00 EST | International Friendly | Saudi Arabia v Jordan | 41/30/29 | — |  |
 
 ⚠ bias = the model is backing an underdog against a heavy bookmaker favourite (>70%). Out of sample the model
 is underconfident on heavy favourites, so these gaps are most likely model error, not value.
