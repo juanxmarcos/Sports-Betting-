@@ -1,22 +1,7 @@
 {
-  "generated": "2026-12-27T07:08:50+00:00",
+  "generated": "2026-12-27T17:09:52+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "0292595c3e114c02",
-      "event_id": "football:E0:20261227:coventry:chelsea",
-      "league": "E0",
-      "kickoff_utc": "2026-12-27T14:00:00+00:00",
-      "home": "Coventry",
-      "away": "Chelsea",
-      "market": "OU",
-      "selection": "over",
-      "line": 2.5,
-      "odds": 1.6667,
-      "bookmaker": "consensus",
-      "final_prob": 0.599615063504247,
-      "ev": -0.0006215736574715081
-    },
     {
       "rec_id": "b883eb92dcb6ad5e",
       "event_id": "nfl:NFL:20261227:401873152",
@@ -79,55 +64,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:SC0:20261227:hearts:hibernian",
-      "league": "SC0",
-      "kickoff_utc": "2026-12-27T12:00:00+00:00",
-      "home": "Hearts",
-      "away": "Hibernian"
-    },
-    {
-      "event_id": "football:B1:20261227:anderlecht:st-truiden",
-      "league": "B1",
-      "kickoff_utc": "2026-12-27T12:30:00+00:00",
-      "home": "Anderlecht",
-      "away": "St Truiden"
-    },
-    {
-      "event_id": "football:E0:20261227:coventry:chelsea",
-      "league": "E0",
-      "kickoff_utc": "2026-12-27T14:00:00+00:00",
-      "home": "Coventry",
-      "away": "Chelsea"
-    },
-    {
-      "event_id": "football:B1:20261227:genk:lommel-sk",
-      "league": "B1",
-      "kickoff_utc": "2026-12-27T15:00:00+00:00",
-      "home": "Genk",
-      "away": "Lommel SK"
-    },
-    {
-      "event_id": "football:INT:fifa.friendly:20261227:401931475",
-      "league": "INT:fifa.friendly",
-      "kickoff_utc": "2026-12-27T15:00:00+00:00",
-      "home": "Saudi Arabia",
-      "away": "Qatar"
-    },
-    {
-      "event_id": "football:P1:20261227:santa-clara:estrela",
-      "league": "P1",
-      "kickoff_utc": "2026-12-27T15:30:00+00:00",
-      "home": "Santa Clara",
-      "away": "Estrela"
-    },
-    {
-      "event_id": "football:E0:20261227:man-united:nott-m-forest",
-      "league": "E0",
-      "kickoff_utc": "2026-12-27T16:30:00+00:00",
-      "home": "Man United",
-      "away": "Nott'm Forest"
-    },
     {
       "event_id": "football:B1:20261227:gent:antwerp",
       "league": "B1",
