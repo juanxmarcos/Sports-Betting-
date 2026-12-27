@@ -1,4 +1,4 @@
-# Parlay candidates (shadow) — 2026-12-26 11:40 New York
+# Parlay candidates (shadow) — 2026-12-26 20:58 New York
 
 Developer-only. **Nothing here is published.** Prices are computed products of single-market quotes (`computed_product_not_a_quote`), not bookmaker combined quotes. Method `parlay-fullslate-shadow-v1`; no network request, no API credit.
 
@@ -6,18 +6,16 @@ Developer-only. **Nothing here is published.** Prices are computed products of s
 
 | Measure | Stage-1 (published picks) | Full-slate engine |
 |---|---|---|
-| Legs considered today | 0 picks | 16 events |
-| Usable legs | 0 | 1 (candidate legs 18, events with a leg 10) |
+| Legs considered today | 0 picks | 1 events |
+| Usable legs | 0 | 0 (candidate legs 0, events with a leg 0) |
 | Combinations checked | 0 | 0 (bounded; truncated: False) |
 | Passed leg/combination screens | 0 | 0 |
 
 | Sport | Events today | Fresh prices | Stored model prob | Events with candidate legs |
 |---|---|---|---|---|
-| nba | 8 | 8 | 8 | 7 |
-| nfl | 2 | 2 | 2 | 0 |
-| soccer | 6 | 6 | 6 | 3 |
+| nba | 1 | 1 | 1 | 0 |
 
-Excluded: {"event: probability outside research band": 1, "event: too few independent bookmakers": 5, "leg: no bookmaker at or above fair value": 9}
+Excluded: {"event: probability outside research band": 1, "leg: no bookmaker at or above fair value": 0}
 
 | Legs | Combinations evaluated | Kept (positive computed EV, beam-capped) |
 |---|---|---|
@@ -27,7 +25,7 @@ Excluded: {"event: probability outside research band": 1, "event: too few indepe
 | 5 | 0 | 0 |
 | 6 | 0 | 0 |
 
-The Odds API (read from job log, not called here): last run 2026-12-26T16:41:47+00:00, spent 4, remaining 100.
+The Odds API (read from job log, not called here): last run 2026-12-27T02:00:10+00:00, spent 10, remaining 90.
 
 ## 2. Shadow shortlist (not shown on the homepage)
 
@@ -42,6 +40,6 @@ The Odds API (read from job log, not called here): last run 2026-12-26T16:41:47+
 ## 4. Why not 3–5 recommended parlays today
 
 - No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.
-- Only 1 leg(s) are at or above fair value at any bookmaker.
+- Only 0 leg(s) are at or above fair value at any bookmaker.
 - Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.
 - Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only).
