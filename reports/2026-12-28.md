@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-28
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 28 Dec 03:00 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 28 Dec 09:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -142,7 +142,10 @@ Sources:
 price (1.96). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] SI (25 Dec 2026) reports Lions WR Amon-Ra St. Brown (ribs, possible punctured lung) did not practice Thursday, intends to play Monday 28 Dec v Giants but may be a game-day decision; T Blake Miller (knee) did not practice; Friday statuses were projections. ([source](https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp), 2026-12-28T14:03:51+00:00)
+- [verified_fact · injury · supports] SI (25 Dec 2026) reports Giants CBs Paulson Adebo (shoulder) and Deonte Banks (concussion), WR Darnell Mooney (knee) and G Jon Runyan (knee) did not practice Thursday ahead of Monday 28 Dec at Detroit; Friday statuses were projections, no official game statuses yet. ([source](https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp), 2026-12-28T14:03:51+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +190,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Middlesbrough v Bolton (E1) | 1X2 A | 9.00 LeoVegas | 12.1% | +8.8% | +8.8% | odds outside range |
-| Dundee United v Celtic (SC0) | 1X2 H | 6.25 Unibet | 16.8% | +5.0% | +5.0% | odds outside range |
-| Norwich v Charlton (E1) | 1X2 A | 6.75 LeoVegas | 15.5% | +4.6% | +4.6% | odds outside range |
-| Brighton v Man United (E0) | 1X2 A | 4.92 1xBet | 21.2% | +4.5% | +4.5% | ok |
-| Le Mans v Lyon (F1) | 1X2 H | 4.42 1xBet | 23.6% | +4.2% | +4.2% | ok |
-| Leeds v Everton (E0) | 1X2 D | 3.74 1xBet | 27.8% | +4.1% | +4.1% | ok |
-| Real Madrid v Getafe (SP1) | 1X2 A | 28.00 1xBet | 3.7% | +3.8% | +3.8% | odds outside range |
-| Rangers v Celtic (SC0) | 1X2 H | 1.95 William Hill | 53.2% | +3.8% | +3.8% | ok |
-| Roma v Frosinone (I1) | 1X2 A | 6.38 1xBet | 16.2% | +3.4% | +3.4% | odds outside range |
-| Rangers v Dundee (SC0) | 1X2 A | 20.00 Betsson | 5.2% | +3.4% | +3.4% | odds outside range |
 
 
 ## International fixtures — model monitoring (not recommendations)
