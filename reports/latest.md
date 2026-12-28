@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-28
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Mon 28 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Mon 28 Dec 16:10 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 257 |
-| Events with fresh odds | 110 |
+| Events discovered | 256 |
+| Events with fresh odds | 109 |
 | Events fully evaluated (3+ independent bookmakers, complete history) | 101 |
-| Markets evaluated | 552 |
-| Events passing all rules | 8 |
+| Markets evaluated | 619 |
+| Events passing all rules | 9 |
 | Published today | **5** |
 | Highest estimated EV | +3.9% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -142,10 +142,7 @@ Sources:
 price (1.96). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** 
-- [verified_fact · injury · against] SI (25 Dec 2026) reports Lions WR Amon-Ra St. Brown (ribs, possible punctured lung) did not practice Thursday, intends to play Monday 28 Dec v Giants but may be a game-day decision; T Blake Miller (knee) did not practice; Friday statuses were projections. ([source](https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp), 2026-12-28T14:03:51+00:00)
-- [verified_fact · injury · supports] SI (25 Dec 2026) reports Giants CBs Paulson Adebo (shoulder) and Deonte Banks (concussion), WR Darnell Mooney (knee) and G Jon Runyan (knee) did not practice Thursday ahead of Monday 28 Dec at Detroit; Friday statuses were projections, no official game statuses yet. ([source](https://www.si.com/nfl/giants/onsi/giants-lions-injury-report-amon-ra-st-brown-ribs-01maqjstd8xp), 2026-12-28T14:03:51+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -190,6 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Moreirense v Academico Viseu (P1) | 1X2 D | 3.29 Pinnacle | 31.9% | +5.0% | +5.0% | ok |
+| Dundee United v Celtic (SC0) | 1X2 H | 6.25 Unibet | 16.8% | +5.0% | +5.0% | odds outside range |
+| Brighton v Man United (E0) | 1X2 A | 4.92 1xBet | 21.2% | +4.5% | +4.5% | ok |
+| Le Mans v Lyon (F1) | 1X2 H | 4.42 1xBet | 23.6% | +4.2% | +4.2% | ok |
+| Leeds v Everton (E0) | 1X2 D | 3.74 1xBet | 27.8% | +4.1% | +4.1% | ok |
+| Real Madrid v Getafe (SP1) | 1X2 A | 28.00 1xBet | 3.7% | +3.8% | +3.8% | odds outside range |
+| Rangers v Celtic (SC0) | 1X2 H | 1.95 William Hill | 53.2% | +3.8% | +3.8% | ok |
+| Roma v Frosinone (I1) | 1X2 A | 6.38 1xBet | 16.2% | +3.4% | +3.4% | odds outside range |
+| Rangers v Dundee (SC0) | 1X2 A | 20.00 Betsson | 5.2% | +3.4% | +3.4% | odds outside range |
+| Ipswich v Chelsea (E0) | 1X2 A | 1.66 1xBet | 62.2% | +3.2% | +3.2% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -213,8 +220,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 220 · W 102 / L 116 / P 2 ·
-profit -24.69u · yield -11.2%
-(95% CI -23.8% to +1.5%) ·
+Settled 221 · W 103 / L 116 / P 2 ·
+profit -24.04u · yield -10.9%
+(95% CI -24.1% to +2.1%) ·
 avg CLV -2.1% · max drawdown 30.43u.
-*Only 220 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 221 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*

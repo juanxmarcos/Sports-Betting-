@@ -1,22 +1,7 @@
 {
-  "generated": "2026-12-28T14:03:25+00:00",
+  "generated": "2026-12-28T21:13:07+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "f8009f9636eb7616",
-      "event_id": "football:P1:20261228:maritimo:sp-braga",
-      "league": "P1",
-      "kickoff_utc": "2026-12-28T18:00:00+00:00",
-      "home": "Maritimo",
-      "away": "Sp Braga",
-      "market": "1X2",
-      "selection": "A",
-      "line": null,
-      "odds": 1.6476,
-      "bookmaker": "consensus",
-      "final_prob": 0.6303528609426127,
-      "ev": 0.03856937368904867
-    },
     {
       "rec_id": "0fb74daee7ef7cf4",
       "event_id": "nba:NBA:20261229:401910208",
@@ -79,27 +64,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:P1:20261228:maritimo:sp-braga",
-      "league": "P1",
-      "kickoff_utc": "2026-12-28T18:00:00+00:00",
-      "home": "Maritimo",
-      "away": "Sp Braga"
-    },
-    {
-      "event_id": "football:P1:20261228:gil-vicente:arouca",
-      "league": "P1",
-      "kickoff_utc": "2026-12-28T18:45:00+00:00",
-      "home": "Gil Vicente",
-      "away": "Arouca"
-    },
-    {
-      "event_id": "football:P1:20261228:porto:nacional",
-      "league": "P1",
-      "kickoff_utc": "2026-12-28T20:45:00+00:00",
-      "home": "Porto",
-      "away": "Nacional"
-    },
     {
       "event_id": "nba:NBA:20261229:401910207",
       "league": "NBA",
@@ -309,6 +273,104 @@
       "kickoff_utc": "2026-12-30T03:30:00+00:00",
       "home": "Los Angeles Lakers",
       "away": "Houston Rockets"
+    },
+    {
+      "event_id": "football:E0:20261230:coventry:brentford",
+      "league": "E0",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "home": "Coventry",
+      "away": "Brentford"
+    },
+    {
+      "event_id": "football:E0:20261230:crystal-palace:bournemouth",
+      "league": "E0",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "home": "Crystal Palace",
+      "away": "Bournemouth"
+    },
+    {
+      "event_id": "football:E0:20261230:fulham:arsenal",
+      "league": "E0",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "home": "Fulham",
+      "away": "Arsenal"
+    },
+    {
+      "event_id": "football:E0:20261230:man-united:sunderland",
+      "league": "E0",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "home": "Man United",
+      "away": "Sunderland"
+    },
+    {
+      "event_id": "football:E0:20261230:newcastle:nott-m-forest",
+      "league": "E0",
+      "kickoff_utc": "2026-12-30T19:30:00+00:00",
+      "home": "Newcastle",
+      "away": "Nott'm Forest"
+    },
+    {
+      "event_id": "football:SC0:20261230:aberdeen:motherwell",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-30T19:45:00+00:00",
+      "home": "Aberdeen",
+      "away": "Motherwell"
+    },
+    {
+      "event_id": "football:SC0:20261230:dundee-united:celtic",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-30T19:45:00+00:00",
+      "home": "Dundee United",
+      "away": "Celtic"
+    },
+    {
+      "event_id": "football:SC0:20261230:hibernian:st-mirren",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-30T19:45:00+00:00",
+      "home": "Hibernian",
+      "away": "St Mirren"
+    },
+    {
+      "event_id": "football:SC0:20261230:kilmarnock:falkirk",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-30T19:45:00+00:00",
+      "home": "Kilmarnock",
+      "away": "Falkirk"
+    },
+    {
+      "event_id": "football:SC0:20261230:rangers:dundee",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-30T19:45:00+00:00",
+      "home": "Rangers",
+      "away": "Dundee"
+    },
+    {
+      "event_id": "football:SC0:20261230:st-johnstone:hearts",
+      "league": "SC0",
+      "kickoff_utc": "2026-12-30T19:45:00+00:00",
+      "home": "St Johnstone",
+      "away": "Hearts"
+    },
+    {
+      "event_id": "football:E0:20261230:aston-villa:liverpool",
+      "league": "E0",
+      "kickoff_utc": "2026-12-30T20:15:00+00:00",
+      "home": "Aston Villa",
+      "away": "Liverpool"
+    },
+    {
+      "event_id": "football:E0:20261230:ipswich:chelsea",
+      "league": "E0",
+      "kickoff_utc": "2026-12-30T20:15:00+00:00",
+      "home": "Ipswich",
+      "away": "Chelsea"
+    },
+    {
+      "event_id": "football:P1:20261230:estoril:alverca",
+      "league": "P1",
+      "kickoff_utc": "2026-12-30T20:15:00+00:00",
+      "home": "Estoril",
+      "away": "Alverca"
     }
   ]
 }
