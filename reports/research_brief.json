@@ -1,7 +1,83 @@
 {
-  "generated": "2026-12-28T02:28:15+00:00",
+  "generated": "2026-12-28T08:02:22+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "f8009f9636eb7616",
+      "event_id": "football:P1:20261228:maritimo:sp-braga",
+      "league": "P1",
+      "kickoff_utc": "2026-12-28T18:00:00+00:00",
+      "home": "Maritimo",
+      "away": "Sp Braga",
+      "market": "1X2",
+      "selection": "A",
+      "line": null,
+      "odds": 1.6476,
+      "bookmaker": "consensus",
+      "final_prob": 0.6303528609426127,
+      "ev": 0.03856937368904867
+    },
+    {
+      "rec_id": "0fb74daee7ef7cf4",
+      "event_id": "nba:NBA:20261229:401910208",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-29T01:00:00+00:00",
+      "home": "Boston Celtics",
+      "away": "Cleveland Cavaliers",
+      "market": "SPREAD",
+      "selection": "away",
+      "line": -10.5,
+      "odds": 1.8696,
+      "bookmaker": "consensus",
+      "final_prob": 0.5116044544982731,
+      "ev": -0.04350431187002868
+    },
+    {
+      "rec_id": "7e4afcb2f4ad4d4f",
+      "event_id": "nfl:NFL:20261229:401873155",
+      "league": "NFL",
+      "kickoff_utc": "2026-12-29T01:15:00+00:00",
+      "home": "Detroit Lions",
+      "away": "New York Giants",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": -6.5,
+      "odds": 1.8772,
+      "bookmaker": "consensus",
+      "final_prob": 0.510480978780867,
+      "ev": -0.041725106632556574
+    },
+    {
+      "rec_id": "b4ed8842f4fe8cfd",
+      "event_id": "nba:NBA:20261229:401910209",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-29T02:00:00+00:00",
+      "home": "Phoenix Suns",
+      "away": "Golden State Warriors",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": -9.5,
+      "odds": 1.8621,
+      "bookmaker": "consensus",
+      "final_prob": 0.5139271135118444,
+      "ev": -0.04301632192959448
+    },
+    {
+      "rec_id": "0d16739804c17e15",
+      "event_id": "nba:NBA:20261229:401910210",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-29T03:30:00+00:00",
+      "home": "Denver Nuggets",
+      "away": "Minnesota Timberwolves",
+      "market": "SPREAD",
+      "selection": "home",
+      "line": -4.5,
+      "odds": 1.885,
+      "bookmaker": "consensus",
+      "final_prob": 0.5069613880060632,
+      "ev": -0.04437778360857092
+    }
+  ],
   "upcoming_events": [
     {
       "event_id": "football:P1:20261228:maritimo:sp-braga",
@@ -212,6 +288,27 @@
       "kickoff_utc": "2026-12-30T01:00:00+00:00",
       "home": "Oklahoma City Thunder",
       "away": "Milwaukee Bucks"
+    },
+    {
+      "event_id": "nba:NBA:20261230:401910217",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-30T03:00:00+00:00",
+      "home": "Portland Trail Blazers",
+      "away": "Brooklyn Nets"
+    },
+    {
+      "event_id": "nba:NBA:20261230:401910218",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-30T03:00:00+00:00",
+      "home": "Sacramento Kings",
+      "away": "Philadelphia 76ers"
+    },
+    {
+      "event_id": "nba:NBA:20261230:401910219",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-30T03:30:00+00:00",
+      "home": "Los Angeles Lakers",
+      "away": "Houston Rockets"
     }
   ]
 }
