@@ -1,202 +1,47 @@
 # Sports Betting Doyen — Daily Report, 2026-12-27
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sun 27 Dec 12:07 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sun 27 Dec 21:26 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 191 |
-| Events with fresh odds | 109 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 61 |
-| Markets evaluated | 448 |
-| Events passing all rules | 4 |
-| Published today | **5** |
-| Highest estimated EV | +5.4% |
+| Events discovered | 193 |
+| Events with fresh odds | 105 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 83 |
+| Markets evaluated | 496 |
+| Events passing all rules | 7 |
+| Published today | **0** |
+| Highest estimated EV | — |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
 
 
 
-## Ranked selections
+## No qualifying opportunities today
 
-Ranking: by **pessimistic EV** (EV computed with the 10th-percentile model probability from
-parameter uncertainty), so that thinly estimated edges rank below robust ones.
-
-
-### 1. Detroit Pistons to win — Detroit Pistons v Portland Trail Blazers
-
-| Field | Value |
-|---|---|
-| Sport / competition | NBA — NBA |
-| Kick-off | Sun 27 Dec 19:00 EST |
-| Market / selection | ML — **Detroit Pistons to win** |
-| Best price | **1.66** @ consensus |
-| Model probability (raw) | 62.0% |
-| Market no-vig probability | 58.2% (Doyen model (shrunk and capped toward the market)) |
-| Final probability (blend) | 62.0% |
-| Fair odds | 1.61 |
-| Expected value | **+3.1%** (pessimistic +3.1%) |
-| Stake (paper) | 1.0 unit |
-| Bookmakers quoting | 1 |
-| Odds snapshot | Sun 27 Dec 02:08 EST |
-
-**Statistical evidence.** No further model detail is stored for this pick.
-
-**Why it may be value.** The best available price (1.66) exceeds the estimated fair
-price (1.61). The
-model rates this outcome 3.8 pp above the de-vigged consensus.
-
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
-
-**Reasons this could be wrong.**
-- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
-
-Sources: 
-
-
-### 2. Over 2.5 goals — Coventry v Chelsea
-
-| Field | Value |
-|---|---|
-| Sport / competition | Football — E0 |
-| Kick-off | Sun 27 Dec 09:00 EST |
-| Market / selection | OU — **Over 2.5 goals** |
-| Best price | **1.67** @ consensus |
-| Model probability (raw) | 67.4% |
-| Market no-vig probability | 57.5% (Doyen model (shrunk and capped toward the market)) |
-| Final probability (blend) | 60.0% |
-| Fair odds | 1.67 |
-| Expected value | **-0.1%** (pessimistic -0.1%) |
-| Stake (paper) | 1.0 unit |
-| Bookmakers quoting | 1 |
-| Odds snapshot | Sun 27 Dec 02:07 EST |
-
-**Statistical evidence.** No further model detail is stored for this pick.
-
-**Why it may be value.** The best available price (1.67) exceeds the estimated fair
-price (1.67). The
-model rates this outcome 10.0 pp above the de-vigged consensus.
-
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
-
-**Reasons this could be wrong.**
-- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
-
-Sources: 
-
-
-### 3. Las Vegas Raiders to win — Las Vegas Raiders v Tennessee Titans
-
-| Field | Value |
-|---|---|
-| Sport / competition | NFL — NFL |
-| Kick-off | Sun 27 Dec 16:05 EST |
-| Market / selection | ML — **Las Vegas Raiders to win** |
-| Best price | **1.64** @ consensus |
-| Model probability (raw) | 58.6% |
-| Market no-vig probability | 59.3% (Doyen model (shrunk and capped toward the market)) |
-| Final probability (blend) | 58.6% |
-| Fair odds | 1.71 |
-| Expected value | **-4.0%** (pessimistic -4.0%) |
-| Stake (paper) | 1.0 unit |
-| Bookmakers quoting | 1 |
-| Odds snapshot | Sun 27 Dec 02:08 EST |
-
-**Statistical evidence.** No further model detail is stored for this pick.
-
-**Why it may be value.** The best available price (1.64) exceeds the estimated fair
-price (1.71). The edge
-comes mainly from the price being out of line with the consensus of other bookmakers.
-
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
-
-**Reasons this could be wrong.**
-- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
-
-Sources: 
-
-
-### 4. Minnesota Timberwolves to win — Golden State Warriors v Minnesota Timberwolves
-
-| Field | Value |
-|---|---|
-| Sport / competition | NBA — NBA |
-| Kick-off | Sun 27 Dec 20:30 EST |
-| Market / selection | ML — **Minnesota Timberwolves to win** |
-| Best price | **1.81** @ consensus |
-| Model probability (raw) | 59.0% |
-| Market no-vig probability | 53.1% (Doyen model (shrunk and capped toward the market)) |
-| Final probability (blend) | 58.1% |
-| Fair odds | 1.72 |
-| Expected value | **+5.4%** (pessimistic +5.4%) |
-| Stake (paper) | 1.0 unit |
-| Bookmakers quoting | 1 |
-| Odds snapshot | Sun 27 Dec 02:08 EST |
-
-**Statistical evidence.** No further model detail is stored for this pick.
-
-**Why it may be value.** The best available price (1.81) exceeds the estimated fair
-price (1.72). The
-model rates this outcome 5.9 pp above the de-vigged consensus.
-
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
-
-**Reasons this could be wrong.**
-- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
-
-Sources: 
-
-
-### 5. Utah Jazz to win — Sacramento Kings v Utah Jazz
-
-| Field | Value |
-|---|---|
-| Sport / competition | NBA — NBA |
-| Kick-off | Sun 27 Dec 18:00 EST |
-| Market / selection | ML — **Utah Jazz to win** |
-| Best price | **1.70** @ consensus |
-| Model probability (raw) | 57.7% |
-| Market no-vig probability | 56.6% (Doyen model (shrunk and capped toward the market)) |
-| Final probability (blend) | 57.7% |
-| Fair odds | 1.73 |
-| Expected value | **-1.6%** (pessimistic -1.6%) |
-| Stake (paper) | 1.0 unit |
-| Bookmakers quoting | 1 |
-| Odds snapshot | Sun 27 Dec 02:08 EST |
-
-**Statistical evidence.** No further model detail is stored for this pick.
-
-**Why it may be value.** The best available price (1.70) exceeds the estimated fair
-price (1.73). The
-model rates this outcome 1.1 pp above the de-vigged consensus.
-
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
-
-**Reasons this could be wrong.**
-- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
-
-Sources: 
-
-
+Nothing passed the selection rules (minimum EV 3%, positive EV at
+the pessimistic 10th-percentile probability, at least 3 bookmakers, odds
+1.3–6.0, at least 12 matches per team, fresh odds).
+No pick is better than a weak pick.
 
 
 ## Closest candidates (transparency)
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Gent v Antwerp (B1) | 1X2 A | 5.25 DraftKings | 21.5% | +12.7% | +12.7% | ok |
-| Middlesbrough v Bolton (E1) | 1X2 A | 9.00 LeoVegas | 12.5% | +12.2% | +12.2% | odds outside range |
-| Crystal Palace v Arsenal (E0) | 1X2 H | 8.50 DraftKings | 12.5% | +6.5% | +6.5% | odds outside range |
+| Middlesbrough v Bolton (E1) | 1X2 A | 9.00 LeoVegas | 12.1% | +8.8% | +8.8% | odds outside range |
 | Roma v Frosinone (I1) | 1X2 A | 6.40 Unibet | 16.6% | +6.4% | +6.4% | odds outside range |
 | Espanol v Barcelona (SP1) | 1X2 A | 1.26 1xBet | 83.0% | +4.6% | +4.6% | odds outside range |
-| Birmingham v Cardiff (E1) | 1X2 A | 4.10 LeoVegas | 25.5% | +4.4% | +4.4% | ok |
+| Norwich v Charlton (E1) | 1X2 A | 6.75 LeoVegas | 15.5% | +4.6% | +4.6% | odds outside range |
+| Brighton v Man United (E0) | 1X2 A | 4.92 1xBet | 21.2% | +4.5% | +4.5% | ok |
+| Rangers v Celtic (SC0) | 1X2 H | 1.95 William Hill | 53.4% | +4.1% | +4.1% | ok |
+| Leeds v Everton (E0) | 1X2 D | 3.74 1xBet | 27.8% | +4.1% | +4.1% | ok |
 | Vallecano v Ath Madrid (SP1) | 1X2 A | 1.82 1xBet | 56.7% | +3.3% | +3.3% | ok |
-| Coventry v Brentford (E0) | 1X2 H | 4.26 1xBet | 24.2% | +3.2% | +3.2% | ok |
-| Torino v Venezia (I1) | 1X2 D | 3.50 Unibet | 29.3% | +2.6% | +2.6% | EV below threshold |
-| Fulham v Arsenal (E0) | 1X2 A | 1.56 1xBet | 65.5% | +2.2% | +2.2% | EV below threshold |
+| Ipswich v Chelsea (E0) | 1X2 A | 1.66 1xBet | 62.2% | +3.2% | +3.2% | ok |
+| Man United v Sunderland (E0) | 1X2 A | 6.00 Betfair Exchange | 17.9% | +3.0% | +3.0% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -220,8 +65,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 216 · W 99 / L 115 / P 2 ·
-profit -25.70u · yield -11.9%
-(95% CI -24.9% to +1.4%) ·
+Settled 218 · W 101 / L 115 / P 2 ·
+profit -24.35u · yield -11.2%
+(95% CI -24.2% to +3.1%) ·
 avg CLV -2.1% · max drawdown 30.43u.
-*Only 216 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 218 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27T17:07:54+00:00",
+ "generated": "2026-12-28T02:26:19+00:00",
  "date": "2026-12-27",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,31 +15,13 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 24,
-  "by_sport": {
-   "nba": {
-    "events": 12,
-    "fresh_prices": 12,
-    "stored_model": 12
-   },
-   "nfl": {
-    "events": 9,
-    "fresh_prices": 9,
-    "stored_model": 9
-   },
-   "soccer": {
-    "events": 3,
-    "fresh_prices": 3,
-    "stored_model": 3,
-    "events_with_candidate_legs": 3
-   }
-  },
-  "candidate_legs": 4,
-  "events_with_candidate_legs": 3,
+  "events_today": 0,
+  "by_sport": {},
+  "candidate_legs": 0,
+  "events_with_candidate_legs": 0,
   "pool_legs": 0,
   "excluded": {
-   "event: too few independent bookmakers": 21,
-   "leg: no bookmaker at or above fair value": 3
+   "leg: no bookmaker at or above fair value": 0
   }
  },
  "search": {
@@ -71,24 +53,24 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-27T17:09:35+00:00",
-  "credits_spent_last_run": 0,
-  "credits_remaining": "83"
+  "at": "2026-12-28T02:27:56+00:00",
+  "credits_spent_last_run": 10,
+  "credits_remaining": "73"
  },
  "ledger_rows_added": 0,
  "shadow_settlement": {
   "rows": 38,
   "won": 9,
-  "lost": 27,
+  "lost": 28,
   "void": 0,
-  "open": 2,
-  "expected_wins_settled": 8.773,
+  "open": 1,
+  "expected_wins_settled": 9.342,
   "by_legs": {
    "2": {
     "won": 8,
-    "lost": 19,
+    "lost": 20,
     "void": 0,
-    "open": 2
+    "open": 1
    },
    "3": {
     "won": 1,
