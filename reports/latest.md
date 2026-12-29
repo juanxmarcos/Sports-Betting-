@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-29
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 29 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 29 Dec 13:18 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 274 |
-| Events with fresh odds | 114 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 101 |
-| Markets evaluated | 643 |
-| Events passing all rules | 6 |
+| Events discovered | 276 |
+| Events with fresh odds | 116 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 94 |
+| Markets evaluated | 695 |
+| Events passing all rules | 8 |
 | Published today | **5** |
 | Highest estimated EV | +5.4% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -49,9 +49,7 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.75). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** 
-- [interpretation · injury · supports] Sports Mole preview (29 Dec 2026) reports Middlesbrough striker Will Lankshear still absent, with Kyle Joseph expected to lead the line, and Bolton's John McAtee not expected to be ready; thinner attacking options mildly favour the under 3.5. ([source](https://www.sportsmole.co.uk/football/middlesbrough/preview/middlesbrough-vs-bolton-prediction-team-news-lineups_611869.html), 2026-12-29T14:03:04+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -113,9 +111,7 @@ Sources:
 price (1.80). The
 model rates this outcome 5.4 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [interpretation · injury · supports] Sports Mole preview (29 Dec 2026) reports Cardiff without Will Fish (muscle) and Dylan Lawlor (hamstring) and head coach Barry-Murphy back after illness; Birmingham's Phil Neumann likely to return after illness, no other Birmingham absences listed. ([source](https://www.sportsmole.co.uk/football/birmingham-city/preview/birmingham-vs-cardiff-prediction-team-news-lineups_611916.html), 2026-12-29T14:03:05+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -146,9 +142,7 @@ Sources:
 price (1.82). The
 model rates this outcome 2.5 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [interpretation · injury · supports] Sports Mole preview (29 Dec 2026) lists Millwall without Kelly, Luongo and Coburn (Taylor doubtful, Sturge a fitness call) and Portsmouth without Colby Bishop, Josh Murphy, Keshi Anderson and others, with goalkeeper Schmid doubtful after going off at half-time vs Watford; depleted attacks mildly favour the under 2.5, though a backup keeper adds some variance. ([source](https://www.sportsmole.co.uk/football/millwall/preview/millwall-vs-portsmouth-prediction-team-news-lineups_611882.html), 2026-12-29T14:03:05+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -193,6 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Southampton v Cardiff (E1) | 1X2 A | 3.95 Unibet | 26.6% | +5.2% | +5.2% | ok |
+| Moreirense v Academico Viseu (P1) | 1X2 D | 3.29 Pinnacle | 31.9% | +5.0% | +5.0% | ok |
+| Real Madrid v Getafe (SP1) | 1X2 A | 28.00 1xBet | 3.7% | +3.8% | +3.8% | odds outside range |
+| Birmingham v Cardiff (E1) | 1X2 H | 2.05 DraftKings | 50.5% | +3.6% | +3.6% | ok |
+| Bournemouth v Aston Villa (E0) | 1X2 A | 3.17 1xBet | 32.6% | +3.5% | +3.5% | ok |
+| Leeds v Everton (E0) | 1X2 D | 3.74 1xBet | 27.7% | +3.5% | +3.5% | ok |
+| Burnley v Lincoln (E1) | 1X2 H | 2.40 DraftKings | 43.0% | +3.2% | +3.2% | ok |
+| Espanol v Barcelona (SP1) | 1X2 A | 1.24 1xBet | 83.0% | +2.9% | +2.9% | odds outside range |
+| Fiorentina v Lazio (I1) | 1X2 A | 2.15 1xBet | 47.7% | +2.6% | +2.6% | EV below threshold |
+| Derby v Blackburn (E1) | 1X2 H | 2.28 Unibet | 45.0% | +2.5% | +2.5% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

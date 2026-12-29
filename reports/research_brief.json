@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-29T14:02:39+00:00",
+  "generated": "2026-12-29T18:20:42+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -80,11 +80,11 @@
   ],
   "upcoming_events": [
     {
-      "event_id": "football:E1:20261229:wrexham:blackburn",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T18:00:00+00:00",
-      "home": "Wrexham",
-      "away": "Blackburn"
+      "event_id": "football:P1:20261229:casa-pia:famalicao",
+      "league": "P1",
+      "kickoff_utc": "2026-12-29T18:45:00+00:00",
+      "home": "Casa Pia",
+      "away": "Famalicao"
     },
     {
       "event_id": "football:E0:20261229:hull:leeds",
@@ -393,6 +393,13 @@
       "kickoff_utc": "2026-12-31T03:00:00+00:00",
       "home": "Golden State Warriors",
       "away": "Houston Rockets"
+    },
+    {
+      "event_id": "nba:NBA:20261231:401910226",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-31T18:00:00+00:00",
+      "home": "Charlotte Hornets",
+      "away": "San Antonio Spurs"
     }
   ]
 }

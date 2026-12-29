@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T08:16:14+00:00",
+ "generated": "2026-12-29T18:18:52+00:00",
  "date": "2026-12-29",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -20,29 +20,28 @@
    "nba": {
     "events": 9,
     "fresh_prices": 9,
-    "stored_model": 9,
-    "events_with_candidate_legs": 9
+    "stored_model": 9
    },
    "soccer": {
     "events": 16,
     "fresh_prices": 16,
     "stored_model": 16,
-    "events_with_candidate_legs": 13
+    "events_with_candidate_legs": 14
    }
   },
-  "candidate_legs": 30,
-  "events_with_candidate_legs": 22,
-  "pool_legs": 5,
+  "candidate_legs": 15,
+  "events_with_candidate_legs": 14,
+  "pool_legs": 4,
   "excluded": {
-   "event: probability outside research band": 1,
-   "event: too few independent bookmakers": 2,
-   "leg: no bookmaker at or above fair value": 17
+   "event: probability outside research band": 2,
+   "event: too few independent bookmakers": 9,
+   "leg: no bookmaker at or above fair value": 10
   }
  },
  "search": {
-  "evaluated": 1,
+  "evaluated": 6,
   "by_size": {
-   "2": 1,
+   "2": 6,
    "3": 0,
    "4": 0,
    "5": 0,
@@ -55,21 +54,21 @@
    "5": 0,
    "6": 0
   },
-  "rejected_linked": 1,
+  "rejected_linked": 6,
   "truncated": false,
   "bookmakers": 1
  },
  "candidates_found": 0,
  "shortlist": [],
  "baseline_straight_picks": {
-  "straight_picks_seen": 5,
-  "usable_legs_today": 5,
-  "combinations_checked": 26,
-  "passed_leg_screens": 3
+  "straight_picks_seen": 0,
+  "usable_legs_today": 0,
+  "combinations_checked": 0,
+  "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-29T08:17:27+00:00",
-  "credits_spent_last_run": 6,
+  "at": "2026-12-29T18:20:27+00:00",
+  "credits_spent_last_run": 0,
   "credits_remaining": "50"
  },
  "ledger_rows_added": 0,
