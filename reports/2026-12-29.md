@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-29
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Tue 29 Dec 13:18 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Tue 29 Dec 15:16 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 276 |
-| Events with fresh odds | 116 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 94 |
-| Markets evaluated | 695 |
-| Events passing all rules | 8 |
+| Events discovered | 267 |
+| Events with fresh odds | 102 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 88 |
+| Markets evaluated | 663 |
+| Events passing all rules | 5 |
 | Published today | **5** |
 | Highest estimated EV | +5.4% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Moreirense v Academico Viseu (P1) | 1X2 D | 3.29 Pinnacle | 32.3% | +6.2% | +6.2% | ok |
+| Rangers v Dundee (SC0) | 1X2 A | 21.00 Betfair Exchange | 5.3% | +5.8% | +5.8% | odds outside range |
+| Brentford v Crystal Palace (E0) | 1X2 A | 5.40 Unibet | 19.5% | +5.2% | +5.2% | ok |
 | Southampton v Cardiff (E1) | 1X2 A | 3.95 Unibet | 26.6% | +5.2% | +5.2% | ok |
-| Moreirense v Academico Viseu (P1) | 1X2 D | 3.29 Pinnacle | 31.9% | +5.0% | +5.0% | ok |
 | Real Madrid v Getafe (SP1) | 1X2 A | 28.00 1xBet | 3.7% | +3.8% | +3.8% | odds outside range |
-| Birmingham v Cardiff (E1) | 1X2 H | 2.05 DraftKings | 50.5% | +3.6% | +3.6% | ok |
-| Bournemouth v Aston Villa (E0) | 1X2 A | 3.17 1xBet | 32.6% | +3.5% | +3.5% | ok |
-| Leeds v Everton (E0) | 1X2 D | 3.74 1xBet | 27.7% | +3.5% | +3.5% | ok |
-| Burnley v Lincoln (E1) | 1X2 H | 2.40 DraftKings | 43.0% | +3.2% | +3.2% | ok |
 | Espanol v Barcelona (SP1) | 1X2 A | 1.24 1xBet | 83.0% | +2.9% | +2.9% | odds outside range |
 | Fiorentina v Lazio (I1) | 1X2 A | 2.15 1xBet | 47.7% | +2.6% | +2.6% | EV below threshold |
 | Derby v Blackburn (E1) | 1X2 H | 2.28 Unibet | 45.0% | +2.5% | +2.5% | EV below threshold |
+| Liverpool v Coventry (E0) | 1X2 H | 1.30 1xBet | 78.8% | +2.5% | +2.5% | EV below threshold |
+| Aston Villa v Liverpool (E0) | 1X2 D | 4.06 1xBet | 25.2% | +2.5% | +2.5% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

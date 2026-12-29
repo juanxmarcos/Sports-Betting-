@@ -1,52 +1,7 @@
 {
-  "generated": "2026-12-29T18:20:42+00:00",
+  "generated": "2026-12-29T20:18:29+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "0c8c48f9bf9033d9",
-      "event_id": "football:E1:20261229:middlesbrough:bolton",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Middlesbrough",
-      "away": "Bolton",
-      "market": "OU",
-      "selection": "under",
-      "line": 3.5,
-      "odds": 1.6667,
-      "bookmaker": "consensus",
-      "final_prob": 0.5710365693451835,
-      "ev": -0.0482533498723825
-    },
-    {
-      "rec_id": "167f06a16ace447d",
-      "event_id": "football:E1:20261229:millwall:portsmouth",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Millwall",
-      "away": "Portsmouth",
-      "market": "OU",
-      "selection": "under",
-      "line": 2.5,
-      "odds": 1.7407,
-      "bookmaker": "consensus",
-      "final_prob": 0.5509479825825182,
-      "ev": -0.04096484671861056
-    },
-    {
-      "rec_id": "d07d85be2200e72d",
-      "event_id": "football:E1:20261229:birmingham:cardiff",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T20:00:00+00:00",
-      "home": "Birmingham",
-      "away": "Cardiff",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.83,
-      "bookmaker": "consensus",
-      "final_prob": 0.5553382797332623,
-      "ev": 0.016269051911870003
-    },
     {
       "rec_id": "678ae37f608ae972",
       "event_id": "nba:NBA:20261230:401910214",
@@ -79,111 +34,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:P1:20261229:casa-pia:famalicao",
-      "league": "P1",
-      "kickoff_utc": "2026-12-29T18:45:00+00:00",
-      "home": "Casa Pia",
-      "away": "Famalicao"
-    },
-    {
-      "event_id": "football:E0:20261229:hull:leeds",
-      "league": "E0",
-      "kickoff_utc": "2026-12-29T19:30:00+00:00",
-      "home": "Hull",
-      "away": "Leeds"
-    },
-    {
-      "event_id": "football:E0:20261229:tottenham:brighton",
-      "league": "E0",
-      "kickoff_utc": "2026-12-29T19:30:00+00:00",
-      "home": "Tottenham",
-      "away": "Brighton"
-    },
-    {
-      "event_id": "football:E1:20261229:bristol-city:stoke",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Bristol City",
-      "away": "Stoke"
-    },
-    {
-      "event_id": "football:E1:20261229:burnley:lincoln",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Burnley",
-      "away": "Lincoln"
-    },
-    {
-      "event_id": "football:E1:20261229:derby:sheffield-united",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Derby",
-      "away": "Sheffield United"
-    },
-    {
-      "event_id": "football:E1:20261229:middlesbrough:bolton",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Middlesbrough",
-      "away": "Bolton"
-    },
-    {
-      "event_id": "football:E1:20261229:millwall:portsmouth",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Millwall",
-      "away": "Portsmouth"
-    },
-    {
-      "event_id": "football:E1:20261229:norwich:charlton",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Norwich",
-      "away": "Charlton"
-    },
-    {
-      "event_id": "football:E1:20261229:swansea:qpr",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Swansea",
-      "away": "QPR"
-    },
-    {
-      "event_id": "football:E1:20261229:watford:wolves",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "Watford",
-      "away": "Wolves"
-    },
-    {
-      "event_id": "football:E1:20261229:west-brom:preston",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T19:45:00+00:00",
-      "home": "West Brom",
-      "away": "Preston"
-    },
-    {
-      "event_id": "football:E1:20261229:birmingham:cardiff",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T20:00:00+00:00",
-      "home": "Birmingham",
-      "away": "Cardiff"
-    },
-    {
-      "event_id": "football:E0:20261229:everton:man-city",
-      "league": "E0",
-      "kickoff_utc": "2026-12-29T20:15:00+00:00",
-      "home": "Everton",
-      "away": "Man City"
-    },
-    {
-      "event_id": "football:E1:20261229:southampton:west-ham",
-      "league": "E1",
-      "kickoff_utc": "2026-12-29T20:15:00+00:00",
-      "home": "Southampton",
-      "away": "West Ham"
-    },
     {
       "event_id": "football:P1:20261229:benfica:sp-lisbon",
       "league": "P1",
@@ -400,6 +250,27 @@
       "kickoff_utc": "2026-12-31T18:00:00+00:00",
       "home": "Charlotte Hornets",
       "away": "San Antonio Spurs"
+    },
+    {
+      "event_id": "nba:NBA:20261231:401910227",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-31T20:00:00+00:00",
+      "home": "Atlanta Hawks",
+      "away": "Milwaukee Bucks"
+    },
+    {
+      "event_id": "nba:NBA:20261231:401910228",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-31T20:00:00+00:00",
+      "home": "Cleveland Cavaliers",
+      "away": "LA Clippers"
+    },
+    {
+      "event_id": "nba:NBA:20261231:401910229",
+      "league": "NBA",
+      "kickoff_utc": "2026-12-31T20:00:00+00:00",
+      "home": "Indiana Pacers",
+      "away": "Orlando Magic"
     }
   ]
 }
