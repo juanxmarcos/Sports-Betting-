@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29T20:16:53+00:00",
+ "generated": "2026-12-30T03:03:45+00:00",
  "date": "2026-12-29",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,27 +15,20 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 10,
+  "events_today": 1,
   "by_sport": {
    "nba": {
-    "events": 9,
-    "fresh_prices": 9,
-    "stored_model": 9,
-    "events_with_candidate_legs": 8
-   },
-   "soccer": {
     "events": 1,
     "fresh_prices": 1,
-    "stored_model": 1
+    "stored_model": 1,
+    "events_with_candidate_legs": 1
    }
   },
-  "candidate_legs": 13,
-  "events_with_candidate_legs": 8,
+  "candidate_legs": 2,
+  "events_with_candidate_legs": 1,
   "pool_legs": 1,
   "excluded": {
-   "event: model and market disagree strongly": 1,
-   "event: probability outside research band": 1,
-   "leg: no bookmaker at or above fair value": 7
+   "leg: no bookmaker at or above fair value": 0
   }
  },
  "search": {
@@ -67,9 +60,9 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-29T20:18:04+00:00",
+  "at": "2026-12-30T03:05:18+00:00",
   "credits_spent_last_run": 6,
-  "credits_remaining": "44"
+  "credits_remaining": "38"
  },
  "ledger_rows_added": 0,
  "shadow_settlement": {
