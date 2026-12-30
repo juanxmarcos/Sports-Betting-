@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-30
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Wed 30 Dec 09:03 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 30 Dec 13:04 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 298 |
-| Events with fresh odds | 100 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 73 |
-| Markets evaluated | 620 |
-| Events passing all rules | 5 |
+| Events discovered | 302 |
+| Events with fresh odds | 104 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 44 |
+| Markets evaluated | 522 |
+| Events passing all rules | 6 |
 | Published today | **5** |
 | Highest estimated EV | -1.2% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -49,9 +49,7 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.69). The
 model rates this outcome 1.0 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · against] Sports Mole's injury list (updated 28 Dec 2026) has Chelsea's Joao Pedro (knee) as a major doubt for the Ipswich match, with Reece James, Hato, Emegha and Anselmino out. ([source](https://www.sportsmole.co.uk/football/chelsea/injury-news/injuries-and-suspensions/joao-pedro-knee-scare-chelsea-injury-suspension-list-vs-ipswich_611928.html), 2026-12-30T14:03:06+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -82,10 +80,7 @@ Sources:
 price (1.75). The
 model rates this outcome 3.5 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · against] Sports Mole's 30 Dec 2026 preview lists Hibernian without Ante Suto, Felix Passlack, Kanayochukwu Megwa and Rocky Bushiri, with Nathan Lowe doubtful (foot). ([source](https://www.sportsmole.co.uk/football/hibernian/preview/hibernian-vs-st-mirren-prediction-team-news-lineups_611965.html), 2026-12-30T14:03:06+00:00)
-- [verified_fact · injury · supports] Sports Mole's 30 Dec 2026 preview says St Mirren are without Chris Mochrie, Keanu Baccus, Jonah Ayunga and Malik Dijksteel through injury. ([source](https://www.sportsmole.co.uk/football/hibernian/preview/hibernian-vs-st-mirren-prediction-team-news-lineups_611965.html), 2026-12-30T14:03:06+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -116,10 +111,7 @@ Sources:
 price (1.79). The
 model rates this outcome 0.2 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · against] Sports Mole's 30 Dec 2026 preview lists Brentford without Jannik Schuster (ankle), Nathan Collins (knee), Aaron Hickey (thigh), Callum Wilson (thigh) and Rico Henry (hip) for the Coventry match. ([source](https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html), 2026-12-30T14:03:06+00:00)
-- [verified_fact · suspension · supports] Sports Mole's 30 Dec 2026 preview says Coventry's Caleb Yirenkyi is suspended (fifth yellow vs Chelsea) and Awoniyi (foot), Eccles (ankle) and Wright (thigh) remain injured. ([source](https://www.sportsmole.co.uk/football/coventry-city/relegation-battle/preview/coventry-vs-brentford-prediction-team-news-lineups_611967.html), 2026-12-30T14:03:06+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -150,9 +142,7 @@ Sources:
 price (1.81). The
 model rates this outcome 1.3 pp above the de-vigged consensus.
 
-**Context / research flags.** 
-- [verified_fact · injury · neutral] Sports Mole's 30 Dec 2026 preview lists Palace without Mateta, Sarr, Riad, Ahanor, Timber, Chilwell, Doucoure and Tomiyasu, and Bournemouth's Adrien Truffert suspended plus Juanlu Sanchez and Alex Toth injured. ([source](https://www.sportsmole.co.uk/football/crystal-palace/relegation-battle/preview/crystal-palace-vs-bournemouth-prediction-team-news-lineups_611972.html), 2026-12-30T14:03:06+00:00)
-
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -197,6 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Sp Lisbon v Santa Clara (P1) | 1X2 A | 8.80 Marathon Bet | 12.7% | +11.8% | +11.8% | odds outside range |
+| Moreirense v Academico Viseu (P1) | 1X2 D | 3.29 Pinnacle | 32.0% | +5.3% | +5.3% | ok |
+| West Brom v Stoke (E1) | 1X2 H | 2.25 DraftKings | 46.8% | +5.3% | +5.3% | ok |
+| Bristol City v West Ham (E1) | 1X2 A | 1.70 GTbets | 61.5% | +4.5% | +4.5% | ok |
+| Man City v Tottenham (E0) | 1X2 A | 5.20 Unibet | 20.0% | +3.9% | +3.9% | ok |
+| Brentford v Crystal Palace (E0) | 1X2 A | 5.40 Unibet | 19.2% | +3.8% | +3.8% | ok |
+| Sunderland v Hull (E0) | 1X2 H | 2.12 1xBet | 48.4% | +2.6% | +2.6% | EV below threshold |
+| Nott'm Forest v Fulham (E0) | 1X2 D | 3.73 1xBet | 27.4% | +2.3% | +2.3% | EV below threshold |
+| Liverpool v Coventry (E0) | 1X2 H | 1.30 1xBet | 78.4% | +1.9% | +1.9% | EV below threshold |
+| Southampton v Cardiff (E1) | 1X2 A | 3.50 Unibet | 29.0% | +1.5% | +1.5% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
