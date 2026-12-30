@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-30
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Wed 30 Dec 13:04 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Wed 30 Dec 14:48 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 302 |
-| Events with fresh odds | 104 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 44 |
-| Markets evaluated | 522 |
-| Events passing all rules | 6 |
+| Events discovered | 295 |
+| Events with fresh odds | 94 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 53 |
+| Markets evaluated | 536 |
+| Events passing all rules | 5 |
 | Published today | **5** |
 | Highest estimated EV | -1.2% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Sp Lisbon v Santa Clara (P1) | 1X2 A | 8.80 Marathon Bet | 12.7% | +11.8% | +11.8% | odds outside range |
-| Moreirense v Academico Viseu (P1) | 1X2 D | 3.29 Pinnacle | 32.0% | +5.3% | +5.3% | ok |
 | West Brom v Stoke (E1) | 1X2 H | 2.25 DraftKings | 46.8% | +5.3% | +5.3% | ok |
 | Bristol City v West Ham (E1) | 1X2 A | 1.70 GTbets | 61.5% | +4.5% | +4.5% | ok |
-| Man City v Tottenham (E0) | 1X2 A | 5.20 Unibet | 20.0% | +3.9% | +3.9% | ok |
-| Brentford v Crystal Palace (E0) | 1X2 A | 5.40 Unibet | 19.2% | +3.8% | +3.8% | ok |
-| Sunderland v Hull (E0) | 1X2 H | 2.12 1xBet | 48.4% | +2.6% | +2.6% | EV below threshold |
+| Sunderland v Hull (E0) | 1X2 H | 2.12 1xBet | 48.6% | +2.9% | +2.9% | EV below threshold |
+| Brentford v Crystal Palace (E0) | 1X2 D | 4.37 1xBet | 23.5% | +2.8% | +2.8% | EV below threshold |
+| Brighton v Man United (E0) | 1X2 A | 4.78 1xBet | 21.5% | +2.5% | +2.5% | EV below threshold |
 | Nott'm Forest v Fulham (E0) | 1X2 D | 3.73 1xBet | 27.4% | +2.3% | +2.3% | EV below threshold |
-| Liverpool v Coventry (E0) | 1X2 H | 1.30 1xBet | 78.4% | +1.9% | +1.9% | EV below threshold |
+| Aston Villa v Liverpool (E0) | 1X2 A | 2.69 1xBet | 37.8% | +1.6% | +1.6% | EV below threshold |
+| Brighton v Man United (E0) | 1X2 D | 4.42 1xBet | 23.0% | +1.5% | +1.5% | EV below threshold |
 | Southampton v Cardiff (E1) | 1X2 A | 3.50 Unibet | 29.0% | +1.5% | +1.5% | EV below threshold |
+| Liverpool v Coventry (E0) | 1X2 H | 1.30 1xBet | 77.8% | +1.2% | +1.2% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
