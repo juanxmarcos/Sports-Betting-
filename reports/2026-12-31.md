@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2026-12-31
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 31 Dec 02:55 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 31 Dec 09:04 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -80,7 +80,9 @@ Sources:
 price (1.92). The edge
 comes mainly from the price being out of line with the consensus of other bookmakers.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · supports] 12/31/2026 report: Sacramento lists Gabe Vincent and Ben Simmons out, Keegan Murray and De'Andre Hunter day-to-day; Brooklyn lists only Nolan Traore out. ([source](https://foxsportsam1280.iheart.com/content/2026-12-31-nets-vs-kings-injury-report-dec-31/), 2026-12-31T14:04:03+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -111,7 +113,10 @@ Sources:
 price (1.95). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · against] San Antonio's 12/31/2026 injury report lists De'Aaron Fox (hamstring), Keldon Johnson (hamstring) and Jayden Quaintance (knee) as out vs Charlotte. ([source](https://sports.iheart.com/content/2026-12-31-spurs-vs-hornets-injury-report-dec-31/), 2026-12-31T14:04:03+00:00)
+- [verified_fact · injury · supports] Charlotte's 12/31/2026 injury report lists Kon Knueppel (hamstring) and Coby White (groin) as out vs San Antonio. ([source](https://sports.iheart.com/content/2026-12-31-spurs-vs-hornets-injury-report-dec-31/), 2026-12-31T14:04:03+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -142,7 +147,9 @@ Sources:
 price (1.95). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · supports] 12/31/2026 reports list Atlanta's Jalen Johnson (ankle) and Milwaukee's Myles Turner (knee) as out, with further Hawks and Bucks absences, for the Bucks at Hawks game. ([source](https://973thegame.iheart.com/content/2026-12-31-bucks-vs-hawks-injury-report-dec-31/), 2026-12-31T14:04:03+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -173,7 +180,9 @@ Sources:
 price (1.95). The
 model rates this outcome 0.0 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · supports] Timberwolves list Anthony Edwards (knee) and Jonathan Kuminga (shoulder) out and Nuggets list Rui Hachimura and Derrick Jones Jr. out for the 12/31/2026 game; Jokic and Murray are not on the report. ([source](https://kxno.iheart.com/content/2026-12-31-nuggets-vs-timberwolves-injury-report-dec-31/), 2026-12-31T14:04:03+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +196,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Brighton v Man United (E0) | 1X2 A | 4.56 BetOnline.ag | 24.3% | +10.8% | +10.8% | ok |
-| Real Madrid v Getafe (SP1) | 1X2 A | 33.00 1xBet | 3.3% | +7.3% | +7.3% | odds outside range |
-| Santander v Ath Bilbao (SP1) | 1X2 A | 1.81 1xBet | 57.5% | +4.1% | +4.1% | ok |
-| Leeds v Man City (E0) | 1X2 A | 2.31 1xBet | 44.5% | +2.8% | +2.8% | EV below threshold |
-| Bristol City v West Ham (E1) | 1X2 A | 1.70 GTbets | 60.4% | +2.7% | +2.7% | EV below threshold |
-| Bologna v Juventus (I1) | 1X2 A | 2.09 1xBet | 49.1% | +2.5% | +2.5% | EV below threshold |
-| Troyes v Rennes (F1) | 1X2 H | 3.77 1xBet | 27.2% | +2.4% | +2.4% | EV below threshold |
-| Genoa v Monza (I1) | 1X2 A | 3.30 Unibet | 31.0% | +2.3% | +2.3% | EV below threshold |
-| Udinese v Atalanta (I1) | 1X2 A | 2.16 1xBet | 47.3% | +2.1% | +2.1% | EV below threshold |
-| Levante v Valencia (SP1) | 1X2 A | 2.91 1xBet | 35.1% | +2.0% | +2.0% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
