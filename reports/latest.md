@@ -1,17 +1,17 @@
 # Sports Betting Doyen — Daily Report, 2026-12-31
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 31 Dec 09:04 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 31 Dec 13:14 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 321 |
+| Events discovered | 322 |
 | Events with fresh odds | 103 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 98 |
-| Markets evaluated | 630 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 87 |
+| Markets evaluated | 563 |
 | Events passing all rules | 2 |
 | Published today | **5** |
 | Highest estimated EV | +3.1% |
@@ -196,11 +196,21 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
+| Brighton v Man United (E0) | 1X2 A | 4.56 BetOnline.ag | 24.3% | +10.8% | +10.8% | ok |
+| Real Madrid v Getafe (SP1) | 1X2 A | 33.00 1xBet | 3.3% | +7.3% | +7.3% | odds outside range |
+| Santander v Ath Bilbao (SP1) | 1X2 A | 1.81 1xBet | 57.5% | +4.1% | +4.1% | ok |
+| Leeds v Man City (E0) | 1X2 H | 3.45 DraftKings | 29.8% | +3.0% | +3.0% | EV below threshold |
+| Leeds v Man City (E0) | 1X2 A | 2.31 1xBet | 44.5% | +2.8% | +2.8% | EV below threshold |
+| Bologna v Juventus (I1) | 1X2 A | 2.09 1xBet | 49.1% | +2.5% | +2.5% | EV below threshold |
+| Troyes v Rennes (F1) | 1X2 H | 3.77 1xBet | 27.2% | +2.4% | +2.4% | EV below threshold |
+| Genoa v Monza (I1) | 1X2 A | 3.30 Unibet | 31.0% | +2.3% | +2.3% | EV below threshold |
+| Udinese v Atalanta (I1) | 1X2 A | 2.16 1xBet | 47.3% | +2.1% | +2.1% | EV below threshold |
+| Levante v Valencia (SP1) | 1X2 A | 2.91 1xBet | 35.1% | +2.0% | +2.0% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
 
-1 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
+2 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
 trained on 50097 internationals; 0 with multi-bookmaker odds).
 The model's gaps against bookmakers are **monitoring signals, not selections**: no free historical international
 odds exist to validate the model against the market, so it has weight 0. Real (paper) international selections
@@ -210,6 +220,7 @@ de-vigged consensus under the standard rules.
 | Kick-off | Competition | Match | Model H/D/A | Book H/D/A (no-vig) | Largest model–book gap |
 |---|---|---|---|---|---|
 | Sat 02 Jan 10:00 EST | International Friendly | Saudi Arabia v Jordan | 41/30/29 | — |  |
+| Thu 07 Jan 12:00 EST | AFC Asian Cup | Saudi Arabia v Palestine | 50/29/20 | — |  |
 
 ⚠ bias = the model is backing an underdog against a heavy bookmaker favourite (>70%). Out of sample the model
 is underconfident on heavy favourites, so these gaps are most likely model error, not value.
