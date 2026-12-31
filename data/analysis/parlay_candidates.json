@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30T19:48:24+00:00",
+ "generated": "2026-12-31T03:08:37+00:00",
  "date": "2026-12-30",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,32 +15,19 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 9,
-  "by_sport": {
-   "nba": {
-    "events": 6,
-    "fresh_prices": 6,
-    "stored_model": 6,
-    "events_with_candidate_legs": 6
-   },
-   "soccer": {
-    "events": 3,
-    "fresh_prices": 3,
-    "stored_model": 3,
-    "events_with_candidate_legs": 3
-   }
-  },
-  "candidate_legs": 13,
-  "events_with_candidate_legs": 9,
-  "pool_legs": 2,
+  "events_today": 0,
+  "by_sport": {},
+  "candidate_legs": 0,
+  "events_with_candidate_legs": 0,
+  "pool_legs": 0,
   "excluded": {
-   "leg: no bookmaker at or above fair value": 7
+   "leg: no bookmaker at or above fair value": 0
   }
  },
  "search": {
-  "evaluated": 1,
+  "evaluated": 0,
   "by_size": {
-   "2": 1,
+   "2": 0,
    "3": 0,
    "4": 0,
    "5": 0,
@@ -53,9 +40,9 @@
    "5": 0,
    "6": 0
   },
-  "rejected_linked": 1,
+  "rejected_linked": 0,
   "truncated": false,
-  "bookmakers": 1
+  "bookmakers": 0
  },
  "candidates_found": 0,
  "shortlist": [],
@@ -66,9 +53,9 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2026-12-30T19:49:40+00:00",
-  "credits_spent_last_run": 5,
-  "credits_remaining": "29"
+  "at": "2026-12-31T03:10:21+00:00",
+  "credits_spent_last_run": 11,
+  "credits_remaining": "18"
  },
  "ledger_rows_added": 0,
  "shadow_settlement": {
@@ -107,6 +94,7 @@
  },
  "why_not_3_to_5": [
   "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
+  "Only 0 leg(s) are at or above fair value at any bookmaker.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]
