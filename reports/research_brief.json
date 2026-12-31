@@ -1,22 +1,7 @@
 {
-  "generated": "2026-12-31T18:16:14+00:00",
+  "generated": "2026-12-31T20:05:48+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "4762e11b3a2e7512",
-      "event_id": "nba:NBA:20261231:401910227",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-31T20:00:00+00:00",
-      "home": "Atlanta Hawks",
-      "away": "Milwaukee Bucks",
-      "market": "TOTAL",
-      "selection": "under",
-      "line": 229.5,
-      "odds": 1.8696,
-      "bookmaker": "consensus",
-      "final_prob": 0.5116044544982731,
-      "ev": -0.04350431187002868
-    },
     {
       "rec_id": "a7b820c7db8a9301",
       "event_id": "nba:NBA:20261231:401910230",
@@ -64,27 +49,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "nba:NBA:20261231:401910227",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-31T20:00:00+00:00",
-      "home": "Atlanta Hawks",
-      "away": "Milwaukee Bucks"
-    },
-    {
-      "event_id": "nba:NBA:20261231:401910228",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-31T20:00:00+00:00",
-      "home": "Cleveland Cavaliers",
-      "away": "LA Clippers"
-    },
-    {
-      "event_id": "nba:NBA:20261231:401910229",
-      "league": "NBA",
-      "kickoff_utc": "2026-12-31T20:00:00+00:00",
-      "home": "Indiana Pacers",
-      "away": "Orlando Magic"
-    },
     {
       "event_id": "nba:NBA:20261231:401910230",
       "league": "NBA",
@@ -532,6 +496,48 @@
       "kickoff_utc": "2027-01-02T18:00:00+00:00",
       "home": "Charlotte Hornets",
       "away": "Cleveland Cavaliers"
+    },
+    {
+      "event_id": "football:I1:20270102:monza:milan",
+      "league": "I1",
+      "kickoff_utc": "2027-01-02T19:45:00+00:00",
+      "home": "Monza",
+      "away": "Milan"
+    },
+    {
+      "event_id": "football:SP1:20270102:espanol:barcelona",
+      "league": "SP1",
+      "kickoff_utc": "2027-01-02T20:00:00+00:00",
+      "home": "Espanol",
+      "away": "Barcelona"
+    },
+    {
+      "event_id": "football:F1:20270102:monaco:nice",
+      "league": "F1",
+      "kickoff_utc": "2027-01-02T20:00:00+00:00",
+      "home": "Monaco",
+      "away": "Nice"
+    },
+    {
+      "event_id": "football:F1:20270102:lorient:auxerre",
+      "league": "F1",
+      "kickoff_utc": "2027-01-02T20:00:00+00:00",
+      "home": "Lorient",
+      "away": "Auxerre"
+    },
+    {
+      "event_id": "football:F1:20270102:toulouse:angers",
+      "league": "F1",
+      "kickoff_utc": "2027-01-02T20:00:00+00:00",
+      "home": "Toulouse",
+      "away": "Angers"
+    },
+    {
+      "event_id": "football:F1:20270102:troyes:rennes",
+      "league": "F1",
+      "kickoff_utc": "2027-01-02T20:00:00+00:00",
+      "home": "Troyes",
+      "away": "Rennes"
     }
   ]
 }

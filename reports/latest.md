@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2026-12-31
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 31 Dec 13:14 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Thu 31 Dec 15:03 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 322 |
-| Events with fresh odds | 103 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 87 |
-| Markets evaluated | 563 |
-| Events passing all rules | 2 |
+| Events discovered | 321 |
+| Events with fresh odds | 102 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 98 |
+| Markets evaluated | 601 |
+| Events passing all rules | 4 |
 | Published today | **5** |
 | Highest estimated EV | +3.1% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -196,16 +196,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Brighton v Man United (E0) | 1X2 A | 4.56 BetOnline.ag | 24.3% | +10.8% | +10.8% | ok |
 | Real Madrid v Getafe (SP1) | 1X2 A | 33.00 1xBet | 3.3% | +7.3% | +7.3% | odds outside range |
+| Monza v Milan (I1) | 1X2 H | 5.10 Unibet | 20.9% | +6.5% | +6.5% | ok |
+| Genoa v Monza (I1) | 1X2 A | 3.40 Unibet | 30.9% | +5.0% | +5.0% | ok |
 | Santander v Ath Bilbao (SP1) | 1X2 A | 1.81 1xBet | 57.5% | +4.1% | +4.1% | ok |
-| Leeds v Man City (E0) | 1X2 H | 3.45 DraftKings | 29.8% | +3.0% | +3.0% | EV below threshold |
-| Leeds v Man City (E0) | 1X2 A | 2.31 1xBet | 44.5% | +2.8% | +2.8% | EV below threshold |
-| Bologna v Juventus (I1) | 1X2 A | 2.09 1xBet | 49.1% | +2.5% | +2.5% | EV below threshold |
-| Troyes v Rennes (F1) | 1X2 H | 3.77 1xBet | 27.2% | +2.4% | +2.4% | EV below threshold |
-| Genoa v Monza (I1) | 1X2 A | 3.30 Unibet | 31.0% | +2.3% | +2.3% | EV below threshold |
-| Udinese v Atalanta (I1) | 1X2 A | 2.16 1xBet | 47.3% | +2.1% | +2.1% | EV below threshold |
-| Levante v Valencia (SP1) | 1X2 A | 2.91 1xBet | 35.1% | +2.0% | +2.0% | EV below threshold |
+| Roma v Frosinone (I1) | 1X2 A | 6.50 Unibet | 16.0% | +3.8% | +3.8% | odds outside range |
+| Leeds v Everton (E0) | 1X2 D | 3.78 1xBet | 27.2% | +2.8% | +2.8% | EV below threshold |
+| Atalanta v Como (I1) | 1X2 H | 3.29 1xBet | 31.2% | +2.6% | +2.6% | EV below threshold |
+| Lazio v Inter (I1) | 1X2 H | 2.88 1xBet | 35.6% | +2.6% | +2.6% | EV below threshold |
+| Frosinone v Bologna (I1) | 1X2 H | 2.50 1xBet | 41.0% | +2.5% | +2.5% | EV below threshold |
+| Venezia v Roma (I1) | 1X2 A | 1.57 1xBet | 65.3% | +2.4% | +2.4% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
