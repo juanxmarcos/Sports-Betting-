@@ -1,52 +1,7 @@
 {
-  "generated": "2027-01-01T14:04:09+00:00",
+  "generated": "2027-01-01T18:35:22+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "0b5529d68a6c5103",
-      "event_id": "football:E1:20270101:norwich:lincoln",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Norwich",
-      "away": "Lincoln",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.655,
-      "bookmaker": "consensus",
-      "final_prob": 0.6140952285224851,
-      "ev": 0.016327603204712826
-    },
-    {
-      "rec_id": "25a4550b5da5dd92",
-      "event_id": "football:E1:20270101:west-brom:stoke",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "West Brom",
-      "away": "Stoke",
-      "market": "OU",
-      "selection": "under",
-      "line": 2.5,
-      "odds": 1.6897,
-      "bookmaker": "consensus",
-      "final_prob": 0.5784734158636611,
-      "ev": -0.022553469215171873
-    },
-    {
-      "rec_id": "d68f849a9f24a2a8",
-      "event_id": "football:E1:20270101:southampton:cardiff",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Southampton",
-      "away": "Cardiff",
-      "market": "1X2",
-      "selection": "H",
-      "line": null,
-      "odds": 1.95,
-      "bookmaker": "consensus",
-      "final_prob": 0.543250397710573,
-      "ev": 0.059338275535617324
-    },
     {
       "rec_id": "3264730715726709",
       "event_id": "football:E0:20270101:leeds:everton",
@@ -79,83 +34,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:E1:20270101:birmingham:portsmouth",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Birmingham",
-      "away": "Portsmouth"
-    },
-    {
-      "event_id": "football:E1:20270101:bristol-city:west-ham",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Bristol City",
-      "away": "West Ham"
-    },
-    {
-      "event_id": "football:E1:20270101:derby:blackburn",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Derby",
-      "away": "Blackburn"
-    },
-    {
-      "event_id": "football:E1:20270101:middlesbrough:preston",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Middlesbrough",
-      "away": "Preston"
-    },
-    {
-      "event_id": "football:E1:20270101:norwich:lincoln",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Norwich",
-      "away": "Lincoln"
-    },
-    {
-      "event_id": "football:E1:20270101:southampton:cardiff",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Southampton",
-      "away": "Cardiff"
-    },
-    {
-      "event_id": "football:E1:20270101:swansea:charlton",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Swansea",
-      "away": "Charlton"
-    },
-    {
-      "event_id": "football:E1:20270101:watford:qpr",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Watford",
-      "away": "QPR"
-    },
-    {
-      "event_id": "football:E1:20270101:west-brom:stoke",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "West Brom",
-      "away": "Stoke"
-    },
-    {
-      "event_id": "football:E1:20270101:wrexham:bolton",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T15:00:00+00:00",
-      "home": "Wrexham",
-      "away": "Bolton"
-    },
-    {
-      "event_id": "football:E1:20270101:burnley:sheffield-united",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T17:30:00+00:00",
-      "home": "Burnley",
-      "away": "Sheffield United"
-    },
     {
       "event_id": "football:E0:20270101:leeds:everton",
       "league": "E0",
@@ -227,6 +105,27 @@
       "away": "TBD"
     },
     {
+      "event_id": "tennis:ATP:20270102:189006",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T00:00:00+00:00",
+      "home": "Stefano Travaglia",
+      "away": "Toby Samuel"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189009",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T00:00:00+00:00",
+      "home": "Max Purcell",
+      "away": "Marco Trungelliti"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189010",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T00:00:00+00:00",
+      "home": "Henrique Rocha",
+      "away": "SoonWoo Kwon"
+    },
+    {
       "event_id": "nba:NBA:20270102:401910236",
       "league": "NBA",
       "kickoff_utc": "2027-01-02T00:30:00+00:00",
@@ -290,6 +189,27 @@
       "away": "TBD"
     },
     {
+      "event_id": "tennis:ATP:20270102:189002",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T01:30:00+00:00",
+      "home": "Alexandre Muller",
+      "away": "Jacob Fearnley"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189004",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T01:30:00+00:00",
+      "home": "Grigor Dimitrov",
+      "away": "Zachary Svajda"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189007",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T01:30:00+00:00",
+      "home": "Bu Yunchaokete",
+      "away": "Cruz Hewitt"
+    },
+    {
       "event_id": "nba:NBA:20270102:401910240",
       "league": "NBA",
       "kickoff_utc": "2027-01-02T02:30:00+00:00",
@@ -330,6 +250,48 @@
       "kickoff_utc": "2027-01-02T03:00:00+00:00",
       "home": "TBD",
       "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189005",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T03:00:00+00:00",
+      "home": "Lloyd Harris",
+      "away": "Dane Sweeny"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189011",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T03:00:00+00:00",
+      "home": "Benjamin Bonzi",
+      "away": "Aidan Mayo"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189000",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T04:30:00+00:00",
+      "home": "Otto Virtanen",
+      "away": "Borna Gojo"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189001",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T04:30:00+00:00",
+      "home": "Nishesh Basavareddy",
+      "away": "Sho Shimabukuro"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189003",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T04:30:00+00:00",
+      "home": "Casey Hoole",
+      "away": "Ethan Quinn"
+    },
+    {
+      "event_id": "tennis:ATP:20270102:189008",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-02T04:30:00+00:00",
+      "home": "Philip Sekulic",
+      "away": "Titouan Droguet"
     },
     {
       "event_id": "football:I1:20270102:cagliari:genoa",
@@ -871,6 +833,48 @@
       "away": "TBD"
     },
     {
+      "event_id": "tennis:ATP:20270103:189012",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-03T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270103:189013",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-03T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270103:189014",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-03T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270103:189015",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-03T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270103:189016",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-03T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270103:189017",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-03T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
       "event_id": "football:I1:20270103:inter:sassuolo",
       "league": "I1",
       "kickoff_utc": "2027-01-03T11:30:00+00:00",
@@ -918,6 +922,125 @@
       "kickoff_utc": "2027-01-03T14:00:00+00:00",
       "home": "Le Mans",
       "away": "Lyon"
+    },
+    {
+      "event_id": "football:SC0:20270103:st-mirren:aberdeen",
+      "league": "SC0",
+      "kickoff_utc": "2027-01-03T14:30:00+00:00",
+      "home": "St Mirren",
+      "away": "Aberdeen"
+    },
+    {
+      "event_id": "football:SP1:20270103:real-madrid:getafe",
+      "league": "SP1",
+      "kickoff_utc": "2027-01-03T15:15:00+00:00",
+      "home": "Real Madrid",
+      "away": "Getafe"
+    },
+    {
+      "event_id": "football:P1:20270103:moreirense:academico-viseu",
+      "league": "P1",
+      "kickoff_utc": "2027-01-03T15:30:00+00:00",
+      "home": "Moreirense",
+      "away": "Academico Viseu"
+    },
+    {
+      "event_id": "football:F1:20270103:lille:strasbourg",
+      "league": "F1",
+      "kickoff_utc": "2027-01-03T16:15:00+00:00",
+      "home": "Lille",
+      "away": "Strasbourg"
+    },
+    {
+      "event_id": "football:F1:20270103:paris-fc:le-havre",
+      "league": "F1",
+      "kickoff_utc": "2027-01-03T16:15:00+00:00",
+      "home": "Paris FC",
+      "away": "Le Havre"
+    },
+    {
+      "event_id": "football:E0:20270103:man-city:tottenham",
+      "league": "E0",
+      "kickoff_utc": "2027-01-03T16:30:00+00:00",
+      "home": "Man City",
+      "away": "Tottenham"
+    },
+    {
+      "event_id": "football:I1:20270103:parma:napoli",
+      "league": "I1",
+      "kickoff_utc": "2027-01-03T17:00:00+00:00",
+      "home": "Parma",
+      "away": "Napoli"
+    },
+    {
+      "event_id": "football:SP1:20270103:malaga:elche",
+      "league": "SP1",
+      "kickoff_utc": "2027-01-03T17:30:00+00:00",
+      "home": "Malaga",
+      "away": "Elche"
+    },
+    {
+      "event_id": "football:SP1:20270103:santander:ath-bilbao",
+      "league": "SP1",
+      "kickoff_utc": "2027-01-03T17:30:00+00:00",
+      "home": "Santander",
+      "away": "Ath Bilbao"
+    },
+    {
+      "event_id": "nfl:NFL:20270103:401873164",
+      "league": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home": "Atlanta Falcons",
+      "away": "New Orleans Saints"
+    },
+    {
+      "event_id": "nfl:NFL:20270103:401873162",
+      "league": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home": "Cleveland Browns",
+      "away": "Indianapolis Colts"
+    },
+    {
+      "event_id": "nfl:NFL:20270103:401873165",
+      "league": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home": "Dallas Cowboys",
+      "away": "New York Giants"
+    },
+    {
+      "event_id": "nfl:NFL:20270103:401873166",
+      "league": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home": "Tennessee Titans",
+      "away": "Pittsburgh Steelers"
+    },
+    {
+      "event_id": "nfl:NFL:20270103:401873161",
+      "league": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home": "Miami Dolphins",
+      "away": "Buffalo Bills"
+    },
+    {
+      "event_id": "nfl:NFL:20270103:401873163",
+      "league": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home": "New York Jets",
+      "away": "Minnesota Vikings"
+    },
+    {
+      "event_id": "nfl:NFL:20270103:401873159",
+      "league": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home": "Tampa Bay Buccaneers",
+      "away": "Los Angeles Rams"
+    },
+    {
+      "event_id": "nfl:NFL:20270103:401873167",
+      "league": "NFL",
+      "kickoff_utc": "2027-01-03T18:00:00+00:00",
+      "home": "Carolina Panthers",
+      "away": "Seattle Seahawks"
     }
   ]
 }
