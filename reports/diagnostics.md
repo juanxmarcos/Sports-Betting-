@@ -1,51 +1,51 @@
-# Sports Betting Doyen — diagnostics (2026-12-31 20:05 UTC)
+# Sports Betting Doyen — diagnostics (2027-01-01 03:21 UTC)
 
 ## Opportunity funnel (next 7 days)
 
-**SOCCER**: events discovered 83 → complete history 83 → valid forecast 83 → fresh odds available 81 → stale odds only 0 → three plus bookmakers 77 → fully evaluated 77 → markets evaluated 293 → markets positive ev 65 → events positive ev 54 → events passing all rules 3 → final recommendations 0
-  - market rejections: EV below threshold (198), too few bookmakers (62), odds outside range (30)
-  - primary blocker per event: prices are in line with the sharp market (66), value only at long odds outside the allowed range (8), too few bookmakers price these markets (4), qualified (3), no bookmaker prices yet (2)
+**SOCCER**: events discovered 83 → complete history 83 → valid forecast 83 → fresh odds available 81 → stale odds only 0 → three plus bookmakers 81 → fully evaluated 81 → markets evaluated 495 → markets positive ev 67 → events positive ev 56 → events passing all rules 5 → final recommendations 0
+  - market rejections: too few bookmakers (242), EV below threshold (218), odds outside range (30)
+  - primary blocker per event: prices are in line with the sharp market (61), value only at long odds outside the allowed range (8), too few bookmakers price these markets (7), qualified (5), no bookmaker prices yet (2)
 
-**NFL**: events discovered 16 → complete history 16 → valid forecast 16 → fresh odds available 16 → stale odds only 0 → three plus bookmakers 16 → fully evaluated 16 → markets evaluated 214 → markets positive ev 19 → events positive ev 9 → events passing all rules 0 → final recommendations 0
-  - market rejections: EV below threshold (130), too few bookmakers (78), odds outside range (6)
-  - primary blocker per event: prices are in line with the sharp market (13), value only at long odds outside the allowed range (2), too few bookmakers price these markets (1)
+**NFL**: events discovered 15 → complete history 15 → valid forecast 15 → fresh odds available 15 → stale odds only 0 → three plus bookmakers 15 → fully evaluated 15 → markets evaluated 164 → markets positive ev 9 → events positive ev 6 → events passing all rules 0 → final recommendations 0
+  - market rejections: EV below threshold (91), too few bookmakers (68), odds outside range (5)
+  - primary blocker per event: prices are in line with the sharp market (13), value only at long odds outside the allowed range (2)
 
-**NBA**: events discovered 49 → complete history 49 → valid forecast 49 → fresh odds available 5 → stale odds only 0 → three plus bookmakers 5 → fully evaluated 5 → markets evaluated 94 → markets positive ev 5 → events positive ev 2 → events passing all rules 1 → final recommendations 3
-  - market rejections: EV below threshold (67), too few bookmakers (24), odds outside range (1)
-  - primary blocker per event: no bookmaker prices yet (44), prices are in line with the sharp market (3), value only at long odds outside the allowed range (1), qualified (1)
+**NBA**: events discovered 56 → complete history 56 → valid forecast 56 → fresh odds available 3 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 18 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
+  - market rejections: too few bookmakers (18)
+  - primary blocker per event: no bookmaker prices yet (53), too few bookmakers price these markets (3)
 
-**TENNIS**: events discovered 173 → complete history 8 → valid forecast 173 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
-  - primary blocker per event: no bookmaker prices yet (173)
+**TENNIS**: events discovered 148 → complete history 24 → valid forecast 148 → fresh odds available 0 → stale odds only 0 → three plus bookmakers 0 → fully evaluated 0 → markets evaluated 0 → markets positive ev 0 → events positive ev 0 → events passing all rules 0 → final recommendations 0
+  - primary blocker per event: no bookmaker prices yet (148)
 
 ## Odds freshness (events in next 48h)
 
-- soccer: {'events_with_odds': 81, 'median_odds_age_h': 0.0, 'median_bookmakers': 20, 'share_3plus_books': 0.95}
-- nfl: {'events_with_odds': 16, 'median_odds_age_h': 0.0, 'median_bookmakers': 22.0, 'share_3plus_books': 1.0}
-- nba: {'events_with_odds': 5, 'median_odds_age_h': 0.0, 'median_bookmakers': 23, 'share_3plus_books': 1.0}
+- soccer: {'events_with_odds': 81, 'median_odds_age_h': 0.0, 'median_bookmakers': 27, 'share_3plus_books': 1.0}
+- nfl: {'events_with_odds': 15, 'median_odds_age_h': 0.0, 'median_bookmakers': 22, 'share_3plus_books': 1.0}
+- nba: {'events_with_odds': 3, 'median_odds_age_h': 0.0, 'median_bookmakers': 1, 'share_3plus_books': 0.0}
 - tennis: {'events_with_odds': 0, 'median_odds_age_h': None, 'median_bookmakers': None, 'share_3plus_books': None}
 
 ## The Odds API
 
-{'skipped': None, 'credits_remaining_after': '0', 'credits_spent': 9, 'fetched': ['basketball_nba', 'americanfootball_nfl', 'soccer_efl_champ', 'soccer_epl', 'soccer_italy_serie_a'], 'matched': 74, 'unmatched': ['soccer_efl_champ: Millwall v Wolverhampton Wanderers', 'soccer_efl_champ: Watford v Queens Park Rangers'], 'skipped_no_matching_event': [], 'bookmakers_requested': None, 'bookmakers_ignored': None, 'cost_mismatch': None}
+{'skipped': None, 'credits_remaining_after': '500', 'credits_spent': 0, 'fetched': [], 'matched': 0, 'unmatched': [], 'skipped_no_matching_event': [], 'bookmakers_requested': None, 'bookmakers_ignored': None, 'cost_mismatch': None}
 
 ## Providers
 
-- football-data:fixtures: last success 2026-12-31T20:03:33+00:00
-- football-data:E0: last success 2026-12-31T20:03:33+00:00
-- football-data:E1: last success 2026-12-31T20:03:33+00:00
-- football-data:SP1: last success 2026-12-31T20:03:33+00:00
-- football-data:D1: last success 2026-12-31T20:03:33+00:00
-- football-data:I1: last success 2026-12-31T20:03:33+00:00
-- football-data:F1: last success 2026-12-31T20:03:33+00:00
-- football-data:N1: last success 2026-12-31T20:03:34+00:00
-- football-data:P1: last success 2026-12-31T20:03:34+00:00
-- football-data:B1: last success 2026-12-31T20:03:34+00:00
-- football-data:SC0: last success 2026-12-31T20:03:34+00:00
-- espn:international: last success 2026-12-31T20:05:03+00:00
-- the-odds-api: last success 2026-12-31T20:05:31+00:00 · last error 2026-12-16T10:00:39+00:00 The Odds API quota/rate limit reached (HTTP 429)
-- espn:nfl: last success 2026-12-31T20:05:04+00:00
-- espn:nba: last success 2026-12-31T20:05:06+00:00
-- espn:tennis: last success 2026-12-31T20:05:39+00:00
+- football-data:fixtures: last success 2027-01-01T03:18:43+00:00
+- football-data:E0: last success 2027-01-01T03:18:44+00:00
+- football-data:E1: last success 2027-01-01T03:18:45+00:00
+- football-data:SP1: last success 2027-01-01T03:18:46+00:00
+- football-data:D1: last success 2027-01-01T03:18:47+00:00
+- football-data:I1: last success 2027-01-01T03:18:49+00:00
+- football-data:F1: last success 2027-01-01T03:18:50+00:00
+- football-data:N1: last success 2027-01-01T03:18:51+00:00
+- football-data:P1: last success 2027-01-01T03:18:52+00:00
+- football-data:B1: last success 2027-01-01T03:18:53+00:00
+- football-data:SC0: last success 2027-01-01T03:18:54+00:00
+- espn:international: last success 2027-01-01T03:20:31+00:00
+- the-odds-api: last success 2027-01-01T03:20:58+00:00 · last error 2026-12-16T10:00:39+00:00 The Odds API quota/rate limit reached (HTTP 429)
+- espn:nfl: last success 2027-01-01T03:20:32+00:00
+- espn:nba: last success 2027-01-01T03:20:34+00:00
+- espn:tennis: last success 2027-01-01T03:21:11+00:00
 - espn:golf: last success 2026-11-12T20:55:40+00:00
-- espn:context: last success 2026-12-31T20:05:24+00:00
-- espn:club-fixtures: last success 2026-12-31T20:04:11+00:00
+- espn:context: last success 2027-01-01T03:20:52+00:00
+- espn:club-fixtures: last success 2027-01-01T03:19:35+00:00
