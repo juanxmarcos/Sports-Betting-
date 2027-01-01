@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-01T03:18:41+00:00",
- "date": "2026-12-31",
+ "generated": "2027-01-01T08:09:29+00:00",
+ "date": "2027-01-01",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
  "price_kind": "computed_product_not_a_quote",
@@ -15,31 +15,44 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 3,
+  "events_today": 37,
   "by_sport": {
+   "nba": {
+    "events": 6,
+    "fresh_prices": 6,
+    "stored_model": 6,
+    "events_with_candidate_legs": 3
+   },
+   "soccer": {
+    "events": 13,
+    "fresh_prices": 13,
+    "stored_model": 13,
+    "events_with_candidate_legs": 12
+   },
    "tennis": {
-    "events": 3
+    "events": 18
    }
   },
-  "candidate_legs": 0,
-  "events_with_candidate_legs": 0,
-  "pool_legs": 0,
+  "candidate_legs": 18,
+  "events_with_candidate_legs": 15,
+  "pool_legs": 3,
   "excluded": {
-   "event: no fresh result-market prices": 3,
-   "leg: no bookmaker at or above fair value": 0
+   "event: no fresh result-market prices": 18,
+   "event: probability outside research band": 4,
+   "leg: no bookmaker at or above fair value": 12
   }
  },
  "search": {
-  "evaluated": 0,
+  "evaluated": 1,
   "by_size": {
-   "2": 0,
+   "2": 1,
    "3": 0,
    "4": 0,
    "5": 0,
    "6": 0
   },
   "passing_by_size": {
-   "2": 0,
+   "2": 1,
    "3": 0,
    "4": 0,
    "5": 0,
@@ -47,35 +60,77 @@
   },
   "rejected_linked": 0,
   "truncated": false,
-  "bookmakers": 0
+  "bookmakers": 1
  },
- "candidates_found": 0,
- "shortlist": [],
+ "candidates_found": 1,
+ "shortlist": [
+  {
+   "id": "pc-f7af7b505fb0",
+   "bookmaker": "1xBet",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 6.023,
+   "joint_prob_independent": 0.167723,
+   "computed_ev": 0.010198,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:E0:20270101:leeds:everton",
+     "sport": "soccer",
+     "league": "E0",
+     "title": "Leeds v Everton",
+     "market": "1X2",
+     "selection": "H",
+     "start_utc": "2027-01-01T20:00:00+00:00",
+     "price": 1.9,
+     "fair_prob_ex_book": 0.528078,
+     "model_prob": 0.535215,
+     "odds_updated": "2027-01-01T08:10:48+00:00"
+    },
+    {
+     "event_id": "nba:NBA:20270102:401910236",
+     "sport": "nba",
+     "league": "NBA",
+     "title": "Detroit Pistons v Orlando Magic",
+     "market": "ML",
+     "selection": "away",
+     "start_utc": "2027-01-02T00:30:00+00:00",
+     "price": 3.17,
+     "fair_prob_ex_book": 0.317611,
+     "model_prob": 0.361022,
+     "odds_updated": "2027-01-01T08:10:49+00:00"
+    }
+   ]
+  }
+ ],
  "baseline_straight_picks": {
-  "straight_picks_seen": 0,
-  "usable_legs_today": 0,
-  "combinations_checked": 0,
-  "passed_leg_screens": 0
+  "straight_picks_seen": 5,
+  "usable_legs_today": 5,
+  "combinations_checked": 26,
+  "passed_leg_screens": 3
  },
  "quota": {
-  "at": "2027-01-01T03:20:56+00:00",
-  "credits_spent_last_run": 0,
-  "credits_remaining": "500"
+  "at": "2027-01-01T08:10:48+00:00",
+  "credits_spent_last_run": 7,
+  "credits_remaining": "493"
  },
- "ledger_rows_added": 0,
+ "ledger_rows_added": 1,
  "shadow_settlement": {
-  "rows": 38,
+  "rows": 39,
   "won": 9,
   "lost": 29,
   "void": 0,
-  "open": 0,
+  "open": 1,
   "expected_wins_settled": 9.587,
   "by_legs": {
    "2": {
     "won": 8,
     "lost": 21,
     "void": 0,
-    "open": 0
+    "open": 1
    },
    "3": {
     "won": 1,
@@ -98,8 +153,7 @@
   }
  },
  "why_not_3_to_5": [
-  "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
-  "Only 0 leg(s) are at or above fair value at any bookmaker.",
+  "Legs cluster in few competitions, and two legs from one competition are never combined.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]

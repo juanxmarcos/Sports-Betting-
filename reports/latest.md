@@ -1,47 +1,202 @@
-# Sports Betting Doyen — Daily Report, 2026-12-31
+# Sports Betting Doyen — Daily Report, 2027-01-01
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Thu 31 Dec 22:18 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Fri 01 Jan 03:09 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 302 |
-| Events with fresh odds | 99 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 96 |
-| Markets evaluated | 677 |
-| Events passing all rules | 5 |
-| Published today | **0** |
-| Highest estimated EV | — |
+| Events discovered | 331 |
+| Events with fresh odds | 102 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 102 |
+| Markets evaluated | 765 |
+| Events passing all rules | 8 |
+| Published today | **5** |
+| Highest estimated EV | +5.9% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
 
 
 
 
-## No qualifying opportunities today
+## Ranked selections
 
-Nothing passed the selection rules (minimum EV 3%, positive EV at
-the pessimistic 10th-percentile probability, at least 3 bookmakers, odds
-1.3–6.0, at least 12 matches per team, fresh odds).
-No pick is better than a weak pick.
+Ranking: by **pessimistic EV** (EV computed with the 10th-percentile model probability from
+parameter uncertainty), so that thinly estimated edges rank below robust ones.
+
+
+### 1. Norwich to win — Norwich v Lincoln
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E1 |
+| Kick-off | Fri 01 Jan 10:00 EST |
+| Market / selection | 1X2 — **Norwich to win** |
+| Best price | **1.66** @ consensus |
+| Model probability (raw) | 61.4% |
+| Market no-vig probability | 57.3% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 61.4% |
+| Fair odds | 1.63 |
+| Expected value | **+1.6%** (pessimistic +1.6%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 18 |
+| Odds snapshot | Fri 01 Jan 03:10 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.66) exceeds the estimated fair
+price (1.63). The
+model rates this outcome 4.1 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 2. Under 2.5 goals — West Brom v Stoke
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E1 |
+| Kick-off | Fri 01 Jan 10:00 EST |
+| Market / selection | OU — **Under 2.5 goals** |
+| Best price | **1.69** @ consensus |
+| Model probability (raw) | 61.8% |
+| Market no-vig probability | 56.5% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 57.8% |
+| Fair odds | 1.73 |
+| Expected value | **-2.3%** (pessimistic -2.3%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Fri 01 Jan 03:09 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.69) exceeds the estimated fair
+price (1.73). The
+model rates this outcome 5.3 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 3. Under 2.5 goals — Leeds v Everton
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E0 |
+| Kick-off | Fri 01 Jan 15:00 EST |
+| Market / selection | OU — **Under 2.5 goals** |
+| Best price | **1.69** @ consensus |
+| Model probability (raw) | 61.2% |
+| Market no-vig probability | 56.5% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 57.7% |
+| Fair odds | 1.73 |
+| Expected value | **-2.5%** (pessimistic -2.5%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Fri 01 Jan 03:09 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.69) exceeds the estimated fair
+price (1.73). The
+model rates this outcome 4.6 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 4. Southampton to win — Southampton v Cardiff
+
+| Field | Value |
+|---|---|
+| Sport / competition | Football — E1 |
+| Kick-off | Fri 01 Jan 10:00 EST |
+| Market / selection | 1X2 — **Southampton to win** |
+| Best price | **1.95** @ consensus |
+| Model probability (raw) | 59.4% |
+| Market no-vig probability | 49.3% (Doyen model (shrunk and capped toward the market)) |
+| Final probability (blend) | 54.3% |
+| Fair odds | 1.84 |
+| Expected value | **+5.9%** (pessimistic +5.9%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 18 |
+| Odds snapshot | Fri 01 Jan 03:10 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.95) exceeds the estimated fair
+price (1.84). The
+model rates this outcome 10.1 pp above the de-vigged consensus.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
+### 5. Boston Celtics -6.5 — Utah Jazz v Boston Celtics
+
+| Field | Value |
+|---|---|
+| Sport / competition | NBA — NBA |
+| Kick-off | Fri 01 Jan 21:30 EST |
+| Market / selection | SPREAD — **Boston Celtics -6.5** |
+| Best price | **1.79** @ consensus |
+| Model probability (raw) | 53.3% |
+| Market no-vig probability | 53.3% (bookmakers' consensus (margin removed)) |
+| Final probability (blend) | 53.3% |
+| Fair odds | 1.88 |
+| Expected value | **-4.7%** (pessimistic -4.7%) |
+| Stake (paper) | 1.0 unit |
+| Bookmakers quoting | 1 |
+| Odds snapshot | Fri 01 Jan 03:09 EST |
+
+**Statistical evidence.** No further model detail is stored for this pick.
+
+**Why it may be value.** The best available price (1.79) exceeds the estimated fair
+price (1.88). The edge
+comes mainly from the price being out of line with the consensus of other bookmakers.
+
+**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+
+**Reasons this could be wrong.**
+- Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
+
+Sources: 
+
+
 
 
 ## Closest candidates (transparency)
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Monza v Milan (I1) | 1X2 H | 5.10 Unibet | 20.9% | +6.5% | +6.5% | ok |
-| Genoa v Monza (I1) | 1X2 A | 3.40 Unibet | 30.9% | +5.0% | +5.0% | ok |
-| Real Madrid v Getafe (SP1) | 1X2 A | 33.00 1xBet | 3.2% | +4.7% | +4.7% | odds outside range |
-| St Mirren v Aberdeen (SC0) | 1X2 A | 3.03 Pinnacle | 34.4% | +4.1% | +4.1% | ok |
-| Roma v Frosinone (I1) | 1X2 A | 6.50 Unibet | 16.0% | +3.8% | +3.8% | odds outside range |
-| Santander v Ath Bilbao (SP1) | 1X2 A | 1.81 1xBet | 57.3% | +3.7% | +3.7% | ok |
-| Inter v Sassuolo (I1) | 1X2 A | 13.00 Paddy Power | 8.0% | +3.4% | +3.4% | odds outside range |
-| Bologna v Juventus (I1) | 1X2 A | 2.09 1xBet | 49.3% | +3.1% | +3.1% | ok |
-| Leeds v Everton (E0) | 1X2 D | 3.78 1xBet | 27.2% | +2.8% | +2.8% | EV below threshold |
-| Atalanta v Como (I1) | 1X2 H | 3.29 1xBet | 31.2% | +2.6% | +2.6% | EV below threshold |
+| Roma v Frosinone (I1) | 1X2 A | 6.50 Unibet | 16.5% | +7.1% | +7.1% | odds outside range |
+| Inter v Sassuolo (I1) | 1X2 A | 13.00 Paddy Power | 8.2% | +6.1% | +6.1% | odds outside range |
+| Chelsea v Newcastle (E0) | 1X2 A | 4.70 Unibet | 22.4% | +5.4% | +5.4% | ok |
+| Frosinone v Bologna (I1) | 1X2 H | 2.50 1xBet | 41.9% | +4.8% | +4.8% | ok |
+| Lazio v Inter (I1) | 1X2 H | 2.88 1xBet | 36.1% | +4.1% | +4.1% | ok |
+| Genoa v Monza (I1) | 1X2 A | 3.40 Unibet | 30.6% | +3.9% | +3.9% | ok |
+| Brighton v Man United (E0) | 1X2 A | 4.30 1xBet | 24.1% | +3.7% | +3.7% | ok |
+| Monza v Milan (I1) | 1X2 H | 4.80 Unibet | 21.6% | +3.6% | +3.6% | ok |
+| Cagliari v Genoa (I1) | 1X2 D | 3.20 Unibet | 32.3% | +3.2% | +3.2% | ok |
+| Leeds v Man City (E0) | 1X2 H | 3.60 Unibet | 28.7% | +3.2% | +3.2% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)
@@ -66,8 +221,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 239 · W 110 / L 127 / P 2 ·
-profit -29.33u · yield -12.3%
-(95% CI -25.1% to +0.6%) ·
+Settled 240 · W 110 / L 128 / P 2 ·
+profit -30.33u · yield -12.6%
+(95% CI -25.1% to -0.4%) ·
 avg CLV -2.5% · max drawdown 30.43u.
-*Only 239 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 240 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
