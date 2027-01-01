@@ -1,18 +1,18 @@
 # Sports Betting Doyen — Daily Report, 2027-01-01
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 01 Jan 13:33 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Fri 01 Jan 15:14 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 340 |
-| Events with fresh odds | 90 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 81 |
-| Markets evaluated | 599 |
-| Events passing all rules | 8 |
+| Events discovered | 342 |
+| Events with fresh odds | 92 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 89 |
+| Markets evaluated | 687 |
+| Events passing all rules | 4 |
 | Published today | **5** |
 | Highest estimated EV | +5.9% |
 | Blend weight on model (1X2/OU/AH) | 0.00/0.00/0.00 |
@@ -187,16 +187,16 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Roma v Frosinone (I1) | 1X2 A | 6.50 Unibet | 16.5% | +7.1% | +7.1% | odds outside range |
-| Inter v Sassuolo (I1) | 1X2 A | 13.00 Paddy Power | 8.2% | +6.1% | +6.1% | odds outside range |
-| Chelsea v Newcastle (E0) | 1X2 A | 4.70 Unibet | 22.4% | +5.4% | +5.4% | ok |
-| Frosinone v Bologna (I1) | 1X2 H | 2.50 1xBet | 41.9% | +4.8% | +4.8% | ok |
-| Lazio v Inter (I1) | 1X2 H | 2.88 1xBet | 36.1% | +4.1% | +4.1% | ok |
-| Genoa v Monza (I1) | 1X2 A | 3.40 Unibet | 30.6% | +3.9% | +3.9% | ok |
-| Brighton v Man United (E0) | 1X2 A | 4.30 1xBet | 24.1% | +3.7% | +3.7% | ok |
-| Monza v Milan (I1) | 1X2 H | 4.80 Unibet | 21.6% | +3.6% | +3.6% | ok |
-| Cagliari v Genoa (I1) | 1X2 D | 3.20 Unibet | 32.3% | +3.2% | +3.2% | ok |
-| Leeds v Man City (E0) | 1X2 H | 3.60 Unibet | 28.7% | +3.2% | +3.2% | ok |
+| Inter v Sassuolo (I1) | 1X2 A | 13.00 Paddy Power | 8.4% | +9.4% | +9.4% | odds outside range |
+| Monza v Milan (I1) | 1X2 H | 4.75 Bet365 | 22.0% | +4.4% | +4.4% | ok |
+| Crystal Palace v Chelsea (E0) | 1X2 A | 1.89 GTbets | 54.9% | +3.7% | +3.7% | ok |
+| Frosinone v Bologna (I1) | 1X2 H | 2.50 1xBet | 41.3% | +3.2% | +3.2% | ok |
+| Atalanta v Como (I1) | 1X2 H | 3.29 1xBet | 31.3% | +3.1% | +3.1% | ok |
+| Nott'm Forest v Fulham (E0) | 1X2 D | 3.73 1xBet | 27.6% | +2.9% | +2.9% | EV below threshold |
+| Venezia v Roma (I1) | 1X2 A | 1.57 1xBet | 65.4% | +2.7% | +2.7% | EV below threshold |
+| Man United v Newcastle (E0) | 1X2 H | 2.12 1xBet | 48.3% | +2.5% | +2.5% | EV below threshold |
+| Arsenal v Ipswich (E0) | 1X2 D | 9.80 1xBet | 10.4% | +2.2% | +2.2% | odds outside range |
+| Nott'm Forest v Hull (E0) | 1X2 H | 1.65 GTbets | 61.9% | +2.1% | +2.1% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)

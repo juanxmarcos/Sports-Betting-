@@ -1,22 +1,7 @@
 {
-  "generated": "2027-01-01T18:35:22+00:00",
+  "generated": "2027-01-01T20:15:47+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
-    {
-      "rec_id": "3264730715726709",
-      "event_id": "football:E0:20270101:leeds:everton",
-      "league": "E0",
-      "kickoff_utc": "2027-01-01T20:00:00+00:00",
-      "home": "Leeds",
-      "away": "Everton",
-      "market": "OU",
-      "selection": "under",
-      "line": 2.5,
-      "odds": 1.6897,
-      "bookmaker": "consensus",
-      "final_prob": 0.5767553960734337,
-      "ev": -0.025456407254718982
-    },
     {
       "rec_id": "54b091a01a9dedb4",
       "event_id": "nba:NBA:20270102:401910240",
@@ -34,13 +19,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:E0:20270101:leeds:everton",
-      "league": "E0",
-      "kickoff_utc": "2027-01-01T20:00:00+00:00",
-      "home": "Leeds",
-      "away": "Everton"
-    },
     {
       "event_id": "nba:NBA:20270101:401910235",
       "league": "NBA",
@@ -1041,6 +1019,27 @@
       "kickoff_utc": "2027-01-03T18:00:00+00:00",
       "home": "Carolina Panthers",
       "away": "Seattle Seahawks"
+    },
+    {
+      "event_id": "football:I1:20270103:bologna:juventus",
+      "league": "I1",
+      "kickoff_utc": "2027-01-03T19:45:00+00:00",
+      "home": "Bologna",
+      "away": "Juventus"
+    },
+    {
+      "event_id": "football:F1:20270103:lens:paris-sg",
+      "league": "F1",
+      "kickoff_utc": "2027-01-03T19:45:00+00:00",
+      "home": "Lens",
+      "away": "Paris SG"
+    },
+    {
+      "event_id": "football:SP1:20270103:celta:la-coruna",
+      "league": "SP1",
+      "kickoff_utc": "2027-01-03T20:00:00+00:00",
+      "home": "Celta",
+      "away": "La Coruna"
     }
   ]
 }
