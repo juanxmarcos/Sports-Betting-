@@ -1,7 +1,7 @@
 # Sports Betting Doyen — Daily Report, 2027-01-01
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Fri 01 Jan 03:09 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Fri 01 Jan 09:04 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
@@ -49,7 +49,10 @@ parameter uncertainty), so that thinly estimated edges rank below robust ones.
 price (1.63). The
 model rates this outcome 4.1 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · suspension · against] Per Sports Mole's 30 Dec 2026 preview, Norwich's Kenny McLean serves the last game of a three-match ban and Ben Slimane, Schwartau and Toure are injured for the 1 Jan 2027 home game v Lincoln. ([source](https://www.sportsmole.co.uk/football/norwich-city/preview/norwich-vs-lincoln-prediction-team-news-lineups_612060.html), 2027-01-01T14:04:34+00:00)
+- [verified_fact · injury · supports] Per Sports Mole's 30 Dec 2026 preview, Lincoln are missing Darikwa, Elerewe, Oyegoke and McGrandles (injured) for the 1 Jan 2027 trip to Norwich. ([source](https://www.sportsmole.co.uk/football/norwich-city/preview/norwich-vs-lincoln-prediction-team-news-lineups_612060.html), 2027-01-01T14:04:34+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -80,7 +83,9 @@ Sources:
 price (1.73). The
 model rates this outcome 5.3 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · injury · neutral] Per Sports Mole's preview, West Brom's Whitwell, Molumby and Phillips went off injured in the 6-0 Preston loss with fitness for 1 Jan 2027 v Stoke unconfirmed; Stoke are without Soumare, Cisse, Bocat and Ampah, with McGlynn a major doubt. ([source](https://www.sportsmole.co.uk/football/west-brom-albion/preview/west-brom-vs-stoke-prediction-team-news-lineups_612114.html), 2027-01-01T14:04:34+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -142,7 +147,9 @@ Sources:
 price (1.84). The
 model rates this outcome 10.1 pp above the de-vigged consensus.
 
-**Context / research flags.** No contextual research recorded yet (team news is not modelled — check before acting).
+**Context / research flags.** 
+- [verified_fact · suspension · supports] Per Sports Mole's preview, Cardiff's Yousef Salech is suspended (red card v Birmingham) and Chambers, Lawlor and Osho are out for the 1 Jan 2027 game at Southampton; Southampton lack Bree, Welington and Downes. ([source](https://www.sportsmole.co.uk/football/southampton/preview/southampton-vs-cardiff-prediction-team-news-lineups_612061.html), 2027-01-01T14:04:34+00:00)
+
 
 **Reasons this could be wrong.**
 - Typical odds (issue #112): the price is the median across sportsbooks and includes their margin, so the estimated value is usually slightly negative; picks are chosen by likelihood, and your sportsbook's price may differ slightly.
@@ -187,16 +194,6 @@ Sources:
 
 | Match | Market | Odds | Final p | EV | Pess. EV | Status |
 |---|---|---|---|---|---|---|
-| Roma v Frosinone (I1) | 1X2 A | 6.50 Unibet | 16.5% | +7.1% | +7.1% | odds outside range |
-| Inter v Sassuolo (I1) | 1X2 A | 13.00 Paddy Power | 8.2% | +6.1% | +6.1% | odds outside range |
-| Chelsea v Newcastle (E0) | 1X2 A | 4.70 Unibet | 22.4% | +5.4% | +5.4% | ok |
-| Frosinone v Bologna (I1) | 1X2 H | 2.50 1xBet | 41.9% | +4.8% | +4.8% | ok |
-| Lazio v Inter (I1) | 1X2 H | 2.88 1xBet | 36.1% | +4.1% | +4.1% | ok |
-| Genoa v Monza (I1) | 1X2 A | 3.40 Unibet | 30.6% | +3.9% | +3.9% | ok |
-| Brighton v Man United (E0) | 1X2 A | 4.30 1xBet | 24.1% | +3.7% | +3.7% | ok |
-| Monza v Milan (I1) | 1X2 H | 4.80 Unibet | 21.6% | +3.6% | +3.6% | ok |
-| Cagliari v Genoa (I1) | 1X2 D | 3.20 Unibet | 32.3% | +3.2% | +3.2% | ok |
-| Leeds v Man City (E0) | 1X2 H | 3.60 Unibet | 28.7% | +3.2% | +3.2% | ok |
 
 
 ## International fixtures — model monitoring (not recommendations)

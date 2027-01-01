@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01T08:11:15+00:00",
+  "generated": "2027-01-01T14:04:09+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
   "open_selections": [
     {
@@ -79,13 +79,6 @@
     }
   ],
   "upcoming_events": [
-    {
-      "event_id": "football:E1:20270101:millwall:wolves",
-      "league": "E1",
-      "kickoff_utc": "2027-01-01T12:30:00+00:00",
-      "home": "Millwall",
-      "away": "Wolves"
-    },
     {
       "event_id": "football:E1:20270101:birmingham:portsmouth",
       "league": "E1",
@@ -876,6 +869,55 @@
       "kickoff_utc": "2027-01-03T05:00:00+00:00",
       "home": "TBD",
       "away": "TBD"
+    },
+    {
+      "event_id": "football:I1:20270103:inter:sassuolo",
+      "league": "I1",
+      "kickoff_utc": "2027-01-03T11:30:00+00:00",
+      "home": "Inter",
+      "away": "Sassuolo"
+    },
+    {
+      "event_id": "football:SC0:20270103:rangers:celtic",
+      "league": "SC0",
+      "kickoff_utc": "2027-01-03T12:00:00+00:00",
+      "home": "Rangers",
+      "away": "Celtic"
+    },
+    {
+      "event_id": "football:SP1:20270103:villarreal:sevilla",
+      "league": "SP1",
+      "kickoff_utc": "2027-01-03T13:00:00+00:00",
+      "home": "Villarreal",
+      "away": "Sevilla"
+    },
+    {
+      "event_id": "football:E0:20270103:chelsea:newcastle",
+      "league": "E0",
+      "kickoff_utc": "2027-01-03T14:00:00+00:00",
+      "home": "Chelsea",
+      "away": "Newcastle"
+    },
+    {
+      "event_id": "football:I1:20270103:como:lecce",
+      "league": "I1",
+      "kickoff_utc": "2027-01-03T14:00:00+00:00",
+      "home": "Como",
+      "away": "Lecce"
+    },
+    {
+      "event_id": "football:I1:20270103:udinese:atalanta",
+      "league": "I1",
+      "kickoff_utc": "2027-01-03T14:00:00+00:00",
+      "home": "Udinese",
+      "away": "Atalanta"
+    },
+    {
+      "event_id": "football:F1:20270103:le-mans:lyon",
+      "league": "F1",
+      "kickoff_utc": "2027-01-03T14:00:00+00:00",
+      "home": "Le Mans",
+      "away": "Lyon"
     }
   ]
 }
