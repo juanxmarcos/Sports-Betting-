@@ -1,6 +1,6 @@
 {
- "generated": "2027-01-02T02:57:39+00:00",
- "date": "2027-01-01",
+ "generated": "2027-01-02T07:41:52+00:00",
+ "date": "2027-01-02",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
  "price_kind": "computed_product_not_a_quote",
@@ -15,65 +15,127 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 9,
+  "events_today": 47,
   "by_sport": {
+   "nba": {
+    "events": 10,
+    "fresh_prices": 10,
+    "stored_model": 10,
+    "events_with_candidate_legs": 9
+   },
+   "nfl": {
+    "events": 2,
+    "fresh_prices": 2,
+    "stored_model": 2,
+    "events_with_candidate_legs": 2
+   },
+   "soccer": {
+    "events": 27,
+    "fresh_prices": 26,
+    "stored_model": 27,
+    "events_with_candidate_legs": 3
+   },
    "tennis": {
-    "events": 9
+    "events": 8
    }
   },
-  "candidate_legs": 0,
-  "events_with_candidate_legs": 0,
-  "pool_legs": 0,
+  "candidate_legs": 21,
+  "events_with_candidate_legs": 14,
+  "pool_legs": 5,
   "excluded": {
    "event: no fresh result-market prices": 9,
-   "leg: no bookmaker at or above fair value": 0
+   "event: probability outside research band": 3,
+   "event: too few independent bookmakers": 21,
+   "leg: no bookmaker at or above fair value": 9
   }
  },
  "search": {
-  "evaluated": 0,
+  "evaluated": 4,
   "by_size": {
-   "2": 0,
+   "2": 4,
    "3": 0,
    "4": 0,
    "5": 0,
    "6": 0
   },
   "passing_by_size": {
-   "2": 0,
+   "2": 2,
    "3": 0,
    "4": 0,
    "5": 0,
    "6": 0
   },
-  "rejected_linked": 0,
+  "rejected_linked": 2,
   "truncated": false,
-  "bookmakers": 0
+  "bookmakers": 2
  },
- "candidates_found": 0,
- "shortlist": [],
+ "candidates_found": 2,
+ "shortlist": [
+  {
+   "id": "pc-b68c4f4371b4",
+   "bookmaker": "1xBet",
+   "n_legs": 2,
+   "price_kind": "computed_product_not_a_quote",
+   "computed_product_odds": 5.6966,
+   "joint_prob_independent": 0.179907,
+   "computed_ev": 0.02486,
+   "production_blockers": [
+    "no verified bookmaker combined quote (price shown is a computed product)",
+    "joint calibration criteria not met"
+   ],
+   "legs": [
+    {
+     "event_id": "football:I1:20270102:cagliari:genoa",
+     "sport": "soccer",
+     "league": "I1",
+     "title": "Cagliari v Genoa",
+     "market": "1X2",
+     "selection": "D",
+     "start_utc": "2027-01-02T11:30:00+00:00",
+     "price": 3.13,
+     "fair_prob_ex_book": 0.326884,
+     "model_prob": 0.302606,
+     "odds_updated": "2027-01-02T07:43:03+00:00"
+    },
+    {
+     "event_id": "nba:NBA:20270103:401910250",
+     "sport": "nba",
+     "league": "NBA",
+     "title": "Portland Trail Blazers v Boston Celtics",
+     "market": "ML",
+     "selection": "away",
+     "start_utc": "2027-01-03T03:00:00+00:00",
+     "price": 1.82,
+     "fair_prob_ex_book": 0.550371,
+     "model_prob": 0.65839,
+     "odds_updated": "2027-01-02T07:43:09+00:00"
+    }
+   ]
+  }
+ ],
  "baseline_straight_picks": {
-  "straight_picks_seen": 0,
-  "usable_legs_today": 0,
-  "combinations_checked": 0,
-  "passed_leg_screens": 0
+  "straight_picks_seen": 5,
+  "usable_legs_today": 5,
+  "combinations_checked": 26,
+  "passed_leg_screens": 8
  },
  "quota": {
-  "at": "2027-01-02T02:59:10+00:00",
-  "credits_spent_last_run": 1,
-  "credits_remaining": "484"
+  "at": "2027-01-02T07:43:08+00:00",
+  "credits_spent_last_run": 7,
+  "credits_remaining": "477"
  },
- "ledger_rows_added": 0,
+ "ledger_rows_added": 1,
  "shadow_settlement": {
-  "rows": 39,
+  "rows": 40,
   "won": 9,
-  "lost": 29,
+  "lost": 30,
   "void": 0,
   "open": 1,
-  "expected_wins_settled": 9.587,
+  "expected_wins_settled": 9.754,
   "by_legs": {
    "2": {
     "won": 8,
-    "lost": 21,
+    "lost": 22,
     "void": 0,
     "open": 1
    },
@@ -98,8 +160,7 @@
   }
  },
  "why_not_3_to_5": [
-  "No combination of today's legs is priced at or above leave-one-out fair value at one bookmaker after the screens; 0 candidates is the honest result.",
-  "Only 0 leg(s) are at or above fair value at any bookmaker.",
+  "Legs cluster in few competitions, and two legs from one competition are never combined.",
   "Every candidate is shadow: no free source returns a bookmaker's own combined price, so the shown price is a computed product of single-market prices, not a quote.",
   "Joint calibration not passed (66 disjoint settled pairs of 200 required; 2-leg, six club leagues only)."
  ]

@@ -1,71 +1,84 @@
 {
-  "generated": "2027-01-02T02:59:35+00:00",
+  "generated": "2027-01-02T07:43:35+00:00",
   "instructions": "For each open selection, check team news (injuries, suspensions, expected/confirmed lineups, rotation, motivation, schedule congestion, weather, travel). Record each finding with `python -m sbi note --event <event_id> --category <cat> --evidence-type <verified_fact|interpretation|speculation> --direction <supports|against|neutral> --claim '<text>' --url <source>`. Only 'verified_fact' needs a primary/reputable source URL. Never alter probabilities or odds. Do not invent information; if nothing is found, record nothing.",
-  "open_selections": [],
+  "open_selections": [
+    {
+      "rec_id": "9f9b0010ccbf0d73",
+      "event_id": "football:E0:20270102:brighton:man-united",
+      "league": "E0",
+      "kickoff_utc": "2027-01-02T12:30:00+00:00",
+      "home": "Brighton",
+      "away": "Man United",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.6667,
+      "bookmaker": "consensus",
+      "final_prob": 0.5905103435600224,
+      "ev": -0.01579641038851065
+    },
+    {
+      "rec_id": "1fb25fe2205d6c1a",
+      "event_id": "football:I1:20270102:fiorentina:lazio",
+      "league": "I1",
+      "kickoff_utc": "2027-01-02T14:00:00+00:00",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "market": "OU",
+      "selection": "under",
+      "line": 3.5,
+      "odds": 1.625,
+      "bookmaker": "consensus",
+      "final_prob": 0.6139121147536196,
+      "ev": -0.0023928135253681315
+    },
+    {
+      "rec_id": "ff0df5bf4bd47e08",
+      "event_id": "football:E0:20270102:brentford:crystal-palace",
+      "league": "E0",
+      "kickoff_utc": "2027-01-02T15:00:00+00:00",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "market": "OU",
+      "selection": "over",
+      "line": 2.5,
+      "odds": 1.6452,
+      "bookmaker": "consensus",
+      "final_prob": 0.5929788906795368,
+      "ev": -0.024431129054026113
+    },
+    {
+      "rec_id": "b0a4da5e03973aac",
+      "event_id": "nba:NBA:20270103:401910243",
+      "league": "NBA",
+      "kickoff_utc": "2027-01-03T00:00:00+00:00",
+      "home": "Indiana Pacers",
+      "away": "Minnesota Timberwolves",
+      "market": "ML",
+      "selection": "away",
+      "line": null,
+      "odds": 1.675,
+      "bookmaker": "consensus",
+      "final_prob": 0.6098575454123487,
+      "ev": 0.02151138856568413
+    },
+    {
+      "rec_id": "7b8fece01ce8252e",
+      "event_id": "nba:NBA:20270103:401910250",
+      "league": "NBA",
+      "kickoff_utc": "2027-01-03T03:00:00+00:00",
+      "home": "Portland Trail Blazers",
+      "away": "Boston Celtics",
+      "market": "ML",
+      "selection": "away",
+      "line": null,
+      "odds": 1.78,
+      "bookmaker": "consensus",
+      "final_prob": 0.6003709551465791,
+      "ev": 0.06866030016091096
+    }
+  ],
   "upcoming_events": [
-    {
-      "event_id": "tennis:WTA:20270102:188962",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2027-01-02T03:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:WTA:20270102:188963",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2027-01-02T03:00:00+00:00",
-      "home": "TBD",
-      "away": "TBD"
-    },
-    {
-      "event_id": "tennis:ATP:20270102:189005",
-      "league": "TENNIS:ATP",
-      "kickoff_utc": "2027-01-02T03:00:00+00:00",
-      "home": "Lloyd Harris",
-      "away": "Dane Sweeny"
-    },
-    {
-      "event_id": "tennis:ATP:20270102:189011",
-      "league": "TENNIS:ATP",
-      "kickoff_utc": "2027-01-02T03:00:00+00:00",
-      "home": "Benjamin Bonzi",
-      "away": "Aidan Mayo"
-    },
-    {
-      "event_id": "tennis:WTA:20270102:188987",
-      "league": "TENNIS:WTA",
-      "kickoff_utc": "2027-01-02T03:10:00+00:00",
-      "home": "Emiliana Arango",
-      "away": "Justina Mikulskyte"
-    },
-    {
-      "event_id": "tennis:ATP:20270102:189000",
-      "league": "TENNIS:ATP",
-      "kickoff_utc": "2027-01-02T04:30:00+00:00",
-      "home": "Otto Virtanen",
-      "away": "Borna Gojo"
-    },
-    {
-      "event_id": "tennis:ATP:20270102:189001",
-      "league": "TENNIS:ATP",
-      "kickoff_utc": "2027-01-02T04:30:00+00:00",
-      "home": "Nishesh Basavareddy",
-      "away": "Sho Shimabukuro"
-    },
-    {
-      "event_id": "tennis:ATP:20270102:189003",
-      "league": "TENNIS:ATP",
-      "kickoff_utc": "2027-01-02T04:30:00+00:00",
-      "home": "Casey Hoole",
-      "away": "Ethan Quinn"
-    },
-    {
-      "event_id": "tennis:ATP:20270102:189008",
-      "league": "TENNIS:ATP",
-      "kickoff_utc": "2027-01-02T04:30:00+00:00",
-      "home": "Philip Sekulic",
-      "away": "Titouan Droguet"
-    },
     {
       "event_id": "football:I1:20270102:cagliari:genoa",
       "league": "I1",
@@ -275,6 +288,48 @@
       "kickoff_utc": "2027-01-02T22:00:00+00:00",
       "home": "Denver Nuggets",
       "away": "New York Knicks"
+    },
+    {
+      "event_id": "tennis:WTA:20270102:188994",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-02T22:00:00+00:00",
+      "home": "Elizabeth Mandlik",
+      "away": "Yeonwoo Ku"
+    },
+    {
+      "event_id": "tennis:WTA:20270102:188998",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-02T22:00:00+00:00",
+      "home": "Anna Siskova",
+      "away": "Mary Stoiana"
+    },
+    {
+      "event_id": "tennis:WTA:20270102:188999",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-02T22:00:00+00:00",
+      "home": "Mai Hontama",
+      "away": "Guiomar Maristany Zuleta De Reales"
+    },
+    {
+      "event_id": "tennis:WTA:20270102:188995",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-02T23:30:00+00:00",
+      "home": "Caroline Dolehide",
+      "away": "Oksana Selekhmeteva"
+    },
+    {
+      "event_id": "tennis:WTA:20270102:188996",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-02T23:30:00+00:00",
+      "home": "Aishi Das",
+      "away": "Lisa Pigato"
+    },
+    {
+      "event_id": "tennis:WTA:20270102:188997",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-02T23:30:00+00:00",
+      "home": "TBD",
+      "away": "Nadia Podoroska"
     },
     {
       "event_id": "nba:NBA:20270103:401910243",
@@ -933,6 +988,510 @@
       "kickoff_utc": "2027-01-04T01:20:00+00:00",
       "home": "New England Patriots",
       "away": "Denver Broncos"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187769",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187770",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187772",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187773",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187774",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187775",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187776",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187778",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187780",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187782",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187784",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187786",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187788",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187789",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187790",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187792",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188046",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188057",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188055",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188054",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188052",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188051",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188050",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188049",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188048",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188047",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188053",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188072",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188070",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188069",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188068",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188067",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187829",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187842",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187841",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187839",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187837",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187835",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187833",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187832",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187831",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187830",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187828",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187825",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187824",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187823",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187822",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:ATP:20270104:187819",
+      "league": "TENNIS:ATP",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188325",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188328",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188329",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188330",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188331",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188332",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188333",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188334",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188308",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188324",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188307",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188309",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188322",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188321",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188319",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:188315",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:187953",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "Zeynep Sonmez",
+      "away": "Peyton Stearns"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:187954",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "Katie Boulter",
+      "away": "Tatjana Maria"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:187958",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "Liudmila Samsonova",
+      "away": "Ann Li"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:187961",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "Taylah Preston",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:187965",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "Anhelina Kalinina",
+      "away": "Jasmine Paolini"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:187966",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "Lilli Tagger",
+      "away": "TBD"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:187968",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "TBD",
+      "away": "Yuliia Starodubtseva"
+    },
+    {
+      "event_id": "tennis:WTA:20270104:187973",
+      "league": "TENNIS:WTA",
+      "kickoff_utc": "2027-01-04T05:00:00+00:00",
+      "home": "Sara Bejlek",
+      "away": "Ekaterina Alexandrova"
     }
   ]
 }

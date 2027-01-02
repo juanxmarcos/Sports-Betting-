@@ -750,3 +750,11 @@ first_seen,date,legs,bookmaker,price_kind,computed_product_odds,joint_prob_indep
 2027-01-01T08:11:04+00:00,2027-01-01,"[""3264730715726709"", ""d68f849a9f24a2a8""]",DraftKings,computed_product_not_a_quote,3.3793,0.313323,0.058814
 2027-01-01T08:11:04+00:00,2027-01-01,"[""54b091a01a9dedb4"", ""d68f849a9f24a2a8""]",Unibet,computed_product_not_a_quote,3.4905,0.289362,0.010017
 2027-01-01T08:11:04+00:00,2027-01-01,"[""0b5529d68a6c5103"", ""3264730715726709""]",DraftKings,computed_product_not_a_quote,2.8549,0.354183,0.011169
+2027-01-02T07:43:26+00:00,2027-01-02,"[""1fb25fe2205d6c1a"", ""7b8fece01ce8252e""]",DraftKings,computed_product_not_a_quote,2.9355,0.368575,0.081946
+2027-01-02T07:43:26+00:00,2027-01-02,"[""7b8fece01ce8252e"", ""9f9b0010ccbf0d73""]",DraftKings,computed_product_not_a_quote,3.0108,0.354525,0.067388
+2027-01-02T07:43:26+00:00,2027-01-02,"[""7b8fece01ce8252e"", ""ff0df5bf4bd47e08""]",DraftKings,computed_product_not_a_quote,2.9719,0.356007,0.05802
+2027-01-02T07:43:26+00:00,2027-01-02,"[""1fb25fe2205d6c1a"", ""b0a4da5e03973aac""]",DraftKings,computed_product_not_a_quote,2.7304,0.374399,0.022275
+2027-01-02T07:43:26+00:00,2027-01-02,"[""9f9b0010ccbf0d73"", ""b0a4da5e03973aac""]",DraftKings,computed_product_not_a_quote,2.8005,0.360127,0.008519
+2027-01-02T07:43:26+00:00,2027-01-02,"[""1fb25fe2205d6c1a"", ""7b8fece01ce8252e"", ""9f9b0010ccbf0d73""]",DraftKings,computed_product_not_a_quote,4.8925,0.217647,0.064834
+2027-01-02T07:43:26+00:00,2027-01-02,"[""1fb25fe2205d6c1a"", ""7b8fece01ce8252e"", ""ff0df5bf4bd47e08""]",DraftKings,computed_product_not_a_quote,4.8293,0.218557,0.055488
+2027-01-02T07:43:26+00:00,2027-01-02,"[""1fb25fe2205d6c1a"", ""9f9b0010ccbf0d73"", ""b0a4da5e03973aac""]",DraftKings,computed_product_not_a_quote,4.5507,0.221086,0.006106
