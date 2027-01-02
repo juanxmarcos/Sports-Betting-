@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01T20:14:00+00:00",
+ "generated": "2027-01-02T02:57:39+00:00",
  "date": "2027-01-01",
  "timezone": "America/New_York",
  "method": "parlay-fullslate-shadow-v1",
@@ -15,25 +15,18 @@
   "max_evaluations": 250000
  },
  "coverage": {
-  "events_today": 36,
+  "events_today": 9,
   "by_sport": {
-   "nba": {
-    "events": 6,
-    "fresh_prices": 6,
-    "stored_model": 6,
-    "events_with_candidate_legs": 4
-   },
    "tennis": {
-    "events": 30
+    "events": 9
    }
   },
-  "candidate_legs": 5,
-  "events_with_candidate_legs": 4,
+  "candidate_legs": 0,
+  "events_with_candidate_legs": 0,
   "pool_legs": 0,
   "excluded": {
-   "event: no fresh result-market prices": 30,
-   "event: probability outside research band": 2,
-   "leg: no bookmaker at or above fair value": 4
+   "event: no fresh result-market prices": 9,
+   "leg: no bookmaker at or above fair value": 0
   }
  },
  "search": {
@@ -65,9 +58,9 @@
   "passed_leg_screens": 0
  },
  "quota": {
-  "at": "2027-01-01T20:15:25+00:00",
-  "credits_spent_last_run": 8,
-  "credits_remaining": "485"
+  "at": "2027-01-02T02:59:10+00:00",
+  "credits_spent_last_run": 1,
+  "credits_remaining": "484"
  },
  "ledger_rows_added": 0,
  "shadow_settlement": {
