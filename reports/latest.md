@@ -1,17 +1,17 @@
 # Sports Betting Doyen — Daily Report, 2027-01-02
 
 *Research and paper-trading only. Not financial advice. No bets are placed automatically.
-All times America/New_York. Generated Sat 02 Jan 02:41 EST. Model `dc-0.1`.*
+All times America/New_York. Generated Sat 02 Jan 12:06 EST. Model `dc-0.1`.*
 
 ## Daily overview
 
 | Item | Value |
 |---|---|
 | Period | next 7 days (rolling 168h, same as the website "This Week") |
-| Events discovered | 320 |
-| Events with fresh odds | 96 |
-| Events fully evaluated (3+ independent bookmakers, complete history) | 57 |
-| Markets evaluated | 589 |
+| Events discovered | 352 |
+| Events with fresh odds | 87 |
+| Events fully evaluated (3+ independent bookmakers, complete history) | 38 |
+| Markets evaluated | 388 |
 | Events passing all rules | 4 |
 | Published today | **5** |
 | Highest estimated EV | +6.9% |
@@ -189,19 +189,19 @@ Sources:
 |---|---|---|---|---|---|---|
 | Crystal Palace v Chelsea (E0) | 1X2 A | 1.89 GTbets | 54.9% | +3.7% | +3.7% | ok |
 | Atalanta v Como (I1) | 1X2 H | 3.29 1xBet | 31.5% | +3.5% | +3.5% | ok |
+| Nott'm Forest v Hull (E0) | 1X2 H | 1.67 DraftKings | 61.9% | +3.2% | +3.2% | ok |
 | Udinese v Atalanta (I1) | 1X2 A | 2.16 1xBet | 47.7% | +3.1% | +3.1% | ok |
-| Cagliari v Genoa (I1) | 1X2 D | 3.15 Unibet | 32.7% | +3.0% | +3.0% | EV below threshold |
 | Frosinone v Bologna (I1) | 1X2 H | 2.50 1xBet | 41.1% | +2.8% | +2.8% | EV below threshold |
 | Venezia v Roma (I1) | 1X2 A | 1.57 1xBet | 65.4% | +2.7% | +2.7% | EV below threshold |
 | Man United v Newcastle (E0) | 1X2 H | 2.12 1xBet | 48.3% | +2.5% | +2.5% | EV below threshold |
+| Lazio v Inter (I1) | 1X2 H | 2.85 DraftKings | 35.9% | +2.3% | +2.3% | EV below threshold |
 | Bologna v Juventus (I1) | 1X2 A | 2.09 GTbets | 48.9% | +2.1% | +2.1% | EV below threshold |
-| Nott'm Forest v Hull (E0) | 1X2 H | 1.65 GTbets | 61.9% | +2.1% | +2.1% | EV below threshold |
-| Torino v Venezia (I1) | 1X2 D | 3.45 Unibet | 29.6% | +2.0% | +2.0% | EV below threshold |
+| Sunderland v Liverpool (E0) | 1X2 A | 1.74 1xBet | 58.5% | +1.8% | +1.8% | EV below threshold |
 
 
 ## International fixtures — model monitoring (not recommendations)
 
-5 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
+7 national-team matches analysed in the next 48h (model `dc-intl-0.1`,
 trained on 50097 internationals; 0 with multi-bookmaker odds).
 The model's gaps against bookmakers are **monitoring signals, not selections**: no free historical international
 odds exist to validate the model against the market, so it has weight 0. Real (paper) international selections
@@ -210,11 +210,13 @@ de-vigged consensus under the standard rules.
 
 | Kick-off | Competition | Match | Model H/D/A | Book H/D/A (no-vig) | Largest model–book gap |
 |---|---|---|---|---|---|
-| Sat 02 Jan 10:00 EST | International Friendly | Saudi Arabia v Jordan | 41/30/29 | — |  |
 | Thu 07 Jan 12:00 EST | AFC Asian Cup | Saudi Arabia v Palestine | 50/29/20 | — |  |
 | Fri 08 Jan 05:30 EST | AFC Asian Cup | Bahrain v North Korea (N) | 32/30/38 | — |  |
 | Fri 08 Jan 08:30 EST | AFC Asian Cup | Kuwait v Oman (N) | 24/30/46 | — |  |
 | Fri 08 Jan 11:30 EST | AFC Asian Cup | Uzbekistan v Jordan (N) | 40/29/32 | — |  |
+| Sat 09 Jan 05:30 EST | AFC Asian Cup | Australia v Singapore (N) | 95/4/1 | — |  |
+| Sat 09 Jan 08:30 EST | AFC Asian Cup | Iran v China (N) | 79/16/5 | — |  |
+| Sat 09 Jan 11:30 EST | AFC Asian Cup | Syria v Kyrgyzstan (N) | 38/29/33 | — |  |
 
 ⚠ bias = the model is backing an underdog against a heavy bookmaker favourite (>70%). Out of sample the model
 is underconfident on heavy favourites, so these gaps are most likely model error, not value.
@@ -224,8 +226,8 @@ is underconfident on heavy favourites, so these gaps are most likely model error
 
 ## Track record (paper, fixed 1-unit stakes)
 
-Settled 245 · W 114 / L 129 / P 2 ·
-profit -28.24u · yield -11.5%
-(95% CI -23.5% to +0.2%) ·
+Settled 248 · W 115 / L 131 / P 2 ·
+profit -29.60u · yield -11.9%
+(95% CI -23.6% to +0.3%) ·
 avg CLV -2.5% · max drawdown 30.43u.
-*Only 245 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
+*Only 248 settled selections. Yield CIs are wide; at typical odds, several hundred to a few thousand bets are needed before ROI distinguishes skill from luck. CLV is the faster, more reliable early indicator.*
